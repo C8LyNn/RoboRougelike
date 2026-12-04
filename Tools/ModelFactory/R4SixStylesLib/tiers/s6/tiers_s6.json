@@ -1,0 +1,61 @@
+{
+ "style": "6",
+ "rule": "tiers = material sets over the same meshes; geometry, nodes, pivots, dimensions unchanged",
+ "remaps": {
+  "T2": {
+   "plate": [
+    [
+     0.55,
+     0.62,
+     0.68
+    ],
+    0.9,
+    0.25
+   ]
+  },
+  "T3": {
+   "plate": [
+    [
+     0.55,
+     0.62,
+     0.68
+    ],
+    0.9,
+    0.25
+   ],
+   "metal": [
+    [
+     0.8,
+     0.58,
+     0.22
+    ],
+    1.0,
+    0.2
+   ],
+   "glow": [
+    [
+     1.0,
+     0.38,
+     0.06
+    ],
+    0.0,
+    0.3,
+    2.0
+   ]
+  }
+ },
+ "renders": [
+  "R4W_Heavy_s6_T1.jpg",
+  "R4W_Heavy_s6_T2.jpg",
+  "R4W_Heavy_s6_T3.jpg",
+  "R4M_HoverEngine_s6_T1.jpg",
+  "R4M_HoverEngine_s6_T2.jpg",
+  "R4M_HoverEngine_s6_T3.jpg",
+  "R4X_RepairPulse_s6_T1.jpg",
+  "R4X_RepairPulse_s6_T2.jpg",
+  "R4X_RepairPulse_s6_T3.jpg",
+  "R4B_BigCube2_s6_T1.jpg",
+  "R4B_BigCube2_s6_T2.jpg",
+  "R4B_BigCube2_s6_T3.jpg"
+ ]
+}
