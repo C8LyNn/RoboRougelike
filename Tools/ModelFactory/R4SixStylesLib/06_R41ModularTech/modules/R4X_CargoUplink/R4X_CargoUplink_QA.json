@@ -1,0 +1,201 @@
+{
+ "id": "R4X_CargoUplink",
+ "module": "CargoUplink",
+ "catalog_number": 36,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Lacze ladunkowe",
+ "function_pl": "Przesyla zebrany ladunek do bazy.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_CargoUplink_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 936,
+   "vertices": 510,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_CargoUplink_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 400,
+  "vertices": 218,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 936,
+ "triangles_lod1": 400,
+ "shells": 21,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_green",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 936,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_green",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 936,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_green",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_CargoUplink_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_CargoUplink.blend": {
+   "sha256": "862a86c641c48591eaba3fb72e65ccedae28f00238517cf9258d5a2b2de9da6e",
+   "bytes": 111032
+  },
+  "R4X_CargoUplink.fbx": {
+   "sha256": "e5af482a91f0d16c7f0d17033d5784bf58012dce084197991376944497833fa3",
+   "bytes": 40364
+  },
+  "R4X_CargoUplink.glb": {
+   "sha256": "e765403f98ff2ce8a0fe311379e4bfe86802ab671ae4ae8348f490e112213540",
+   "bytes": 62272
+  },
+  "R4X_CargoUplink_LOD1.fbx": {
+   "sha256": "b75a3a9188708bdcb9c46551862d5e6dab6897984d31f38917fe65c431628fce",
+   "bytes": 28588
+  },
+  "R4X_CargoUplink_LOD1.glb": {
+   "sha256": "745edfd9fdb3c4bb57f2753e9586746d5fd3183a00bab16aa0ef71d771d04566",
+   "bytes": 33760
+  }
+ },
+ "seconds": 13.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

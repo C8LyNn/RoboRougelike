@@ -1,0 +1,205 @@
+{
+ "id": "R4D_ExplosiveTrap",
+ "module": "ExplosiveTrap",
+ "catalog_number": 101,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka wybuchowa",
+ "function_pl": "Wybucha, gdy wrog wejdzie w zasieg.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_ExplosiveTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1248,
+   "vertices": 650,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_ExplosiveTrap_Lamp",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 168,
+   "vertices": 86,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_ExplosiveTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 852,
+  "vertices": 454,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1416,
+ "triangles_lod1": 852,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.246,
+   -0.2163,
+   0.0
+  ],
+  [
+   0.246,
+   0.2163,
+   0.16
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Lamp": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.015,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Lamp"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_red",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_red",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_red",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_ExplosiveTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_ExplosiveTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_ExplosiveTrap.blend": {
+   "sha256": "3002df8d6e1df9ab8ec5b10e3ccc26829b8d4675ebdd07725506e593bcb265e3",
+   "bytes": 122853
+  },
+  "R4D_ExplosiveTrap.fbx": {
+   "sha256": "846a03d22dd0bd73f2e1023f9c07518ea68b944d22e0b55a00bea2d34640ec73",
+   "bytes": 77068
+  },
+  "R4D_ExplosiveTrap.glb": {
+   "sha256": "cc5f04fd2154990d48ef47f08f5c9423de0462ccb4c64b20e6e3bdeaa1d6d5ca",
+   "bytes": 71740
+  },
+  "R4D_ExplosiveTrap_LOD1.fbx": {
+   "sha256": "c9b926f21b4aac699dad0740cab9da98712f901a437dc322213b3d1d9891378d",
+   "bytes": 38924
+  },
+  "R4D_ExplosiveTrap_LOD1.glb": {
+   "sha256": "908faf5cae05bf563ec87dcc2a7a2a919a6181591c7e7ad8b5e5e55eb8a1d1be",
+   "bytes": 50840
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

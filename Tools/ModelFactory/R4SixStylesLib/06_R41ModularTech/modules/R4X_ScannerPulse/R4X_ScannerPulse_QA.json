@@ -1,0 +1,201 @@
+{
+ "id": "R4X_ScannerPulse",
+ "module": "ScannerPulse",
+ "catalog_number": 8,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Impuls skanujacy",
+ "function_pl": "Aktywny impuls wykrywajacy obiekty w poblizu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ScannerPulse_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1808,
+   "vertices": 926,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ScannerPulse_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 722,
+  "vertices": 375,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1808,
+ "triangles_lod1": 722,
+ "shells": 14,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.25
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_blue",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1808,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_blue",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1808,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_blue",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ScannerPulse_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ScannerPulse.blend": {
+   "sha256": "5435dcb0451c7a204d43d221898807fe29f83fbb0cc459c7a7e77b0b840847ea",
+   "bytes": 131232
+  },
+  "R4X_ScannerPulse.fbx": {
+   "sha256": "8e53b71681afb843317525fbf19d42dd714f7f146ef7626db82be6dbe8920e83",
+   "bytes": 56652
+  },
+  "R4X_ScannerPulse.glb": {
+   "sha256": "1c359fe97cc957b7203017bdf570d3d4a15f3ed1f3da08d969c6583547b9684f",
+   "bytes": 80512
+  },
+  "R4X_ScannerPulse_LOD1.fbx": {
+   "sha256": "edd70e6e76caa8ab26b8ef79aa589edce2cc7d32af85a7d3b2f02ab75c661da0",
+   "bytes": 36540
+  },
+  "R4X_ScannerPulse_LOD1.glb": {
+   "sha256": "d30606da962ccc92fd1f33e60e8390428d5558be259377c8944bc2b71e934dbc",
+   "bytes": 47048
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

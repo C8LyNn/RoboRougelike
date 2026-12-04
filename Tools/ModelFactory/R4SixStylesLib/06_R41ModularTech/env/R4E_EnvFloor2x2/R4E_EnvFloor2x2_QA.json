@@ -1,0 +1,158 @@
+{
+ "id": "R4E_EnvFloor2x2",
+ "module": "EnvFloor2x2",
+ "catalog_number": 901,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Plyta podlogi 2x2",
+ "function_pl": "Modul podlogi bazy (kafel 2x2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvFloor2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 500,
+   "vertices": 272,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvFloor2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 388,
+  "vertices": 208,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 500,
+ "triangles_lod1": 388,
+ "shells": 11,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.549,
+   0.0
+  ],
+  [
+   0.549,
+   0.549,
+   0.106
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.55,
+   0.0
+  ],
+  [
+   0.55,
+   0.55,
+   0.12
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 500,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 500,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvFloor2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvFloor2x2.blend": {
+   "sha256": "1a7dc3cd7502707aff8043233af608960aa88859fda38e42f463f1f92a23b026",
+   "bytes": 98926
+  },
+  "R4E_EnvFloor2x2.fbx": {
+   "sha256": "120541ffe6571d6bf3e7c78d1ea02aa5a217a359a4693501996c471e0af6b028",
+   "bytes": 26380
+  },
+  "R4E_EnvFloor2x2.glb": {
+   "sha256": "cb1414c73a17f46dcd7756f9cfa8863ccbcd7024c1edcd6315a93c7f4405284c",
+   "bytes": 36576
+  },
+  "R4E_EnvFloor2x2_LOD1.fbx": {
+   "sha256": "1396827162588aa72e60826d0afe151de3a18700a7fdc1b43ea85da2563176e2",
+   "bytes": 24524
+  },
+  "R4E_EnvFloor2x2_LOD1.glb": {
+   "sha256": "86af248c027e9997095e69b6b951ce8e2243f844292cf371c640002ce806e6b0",
+   "bytes": 30272
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

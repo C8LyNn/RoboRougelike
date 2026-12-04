@@ -1,0 +1,152 @@
+{
+ "R4B_Cube": [
+  "BLENDER_PASS",
+  [],
+  524
+ ],
+ "R4B_Wedge": [
+  "BLENDER_PASS",
+  [],
+  272
+ ],
+ "R4B_Tetra": [
+  "BLENDER_PASS",
+  [],
+  44
+ ],
+ "R4B_InnerCorner": [
+  "BLENDER_PASS",
+  [],
+  308
+ ],
+ "R4B_CornerWedge": [
+  "BLENDER_PASS",
+  [],
+  156
+ ],
+ "R4B_RoundEdge": [
+  "BLENDER_PASS",
+  [],
+  420
+ ],
+ "R4B_RoundCorner": [
+  "BLENDER_PASS",
+  [],
+  520
+ ],
+ "R4B_HalfBlock": [
+  "BLENDER_PASS",
+  [],
+  204
+ ],
+ "R4B_HalfWedge": [
+  "BLENDER_PASS",
+  [],
+  148
+ ],
+ "R4B_Cylinder": [
+  "BLENDER_PASS",
+  [],
+  1708
+ ],
+ "R4B_Beam2": [
+  "BLENDER_PASS",
+  [],
+  636
+ ],
+ "R4B_Beam3": [
+  "BLENDER_PASS",
+  [],
+  732
+ ],
+ "R4B_LongWedge": [
+  "BLENDER_PASS",
+  [],
+  292
+ ],
+ "R4B_Plate2x2": [
+  "BLENDER_PASS",
+  [],
+  204
+ ],
+ "R4B_TrussCube": [
+  "BLENDER_PASS",
+  [],
+  2412
+ ],
+ "R4B_Pyramid": [
+  "BLENDER_PASS",
+  [],
+  220
+ ],
+ "R4B_Dome": [
+  "BLENDER_PASS",
+  [],
+  2514
+ ],
+ "R4B_Cone": [
+  "BLENDER_PASS",
+  [],
+  956
+ ],
+ "R4B_HexColumn": [
+  "BLENDER_PASS",
+  [],
+  276
+ ],
+ "R4B_OctColumn": [
+  "BLENDER_PASS",
+  [],
+  316
+ ],
+ "R4B_RoundTop": [
+  "BLENDER_PASS",
+  [],
+  432
+ ],
+ "R4B_Arch": [
+  "BLENDER_PASS",
+  [],
+  792
+ ],
+ "R4B_Step": [
+  "BLENDER_PASS",
+  [],
+  364
+ ],
+ "R4B_CoveEdge": [
+  "BLENDER_PASS",
+  [],
+  328
+ ],
+ "R4B_CornerL3": [
+  "BLENDER_PASS",
+  [],
+  1220
+ ],
+ "R4B_Tee4": [
+  "BLENDER_PASS",
+  [],
+  1566
+ ],
+ "R4B_Slab2x2": [
+  "BLENDER_PASS",
+  [],
+  1324
+ ],
+ "R4B_BigCube2": [
+  "BLENDER_PASS",
+  [],
+  1964
+ ],
+ "R4B_Plate1x2": [
+  "BLENDER_PASS",
+  [],
+  160
+ ],
+ "R4B_WideWedge": [
+  "BLENDER_PASS",
+  [],
+  312
+ ]
+}

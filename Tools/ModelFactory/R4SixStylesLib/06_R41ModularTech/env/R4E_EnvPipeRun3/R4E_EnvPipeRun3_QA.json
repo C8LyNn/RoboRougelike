@@ -1,0 +1,161 @@
+{
+ "id": "R4E_EnvPipeRun3",
+ "module": "EnvPipeRun3",
+ "catalog_number": 911,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Ciag rur",
+ "function_pl": "Ciag rur na wspornikach (3 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvPipeRun3_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1828,
+   "vertices": 972,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvPipeRun3_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 644,
+  "vertices": 332,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1828,
+ "triangles_lod1": 644,
+ "shells": 32,
+ "bounds_m": [
+  [
+   -0.8,
+   -0.2,
+   0.0
+  ],
+  [
+   0.8,
+   0.2,
+   0.4483
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.8250000000000001,
+   -0.275,
+   0.0
+  ],
+  [
+   0.8250000000000001,
+   0.275,
+   0.56
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1828,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1828,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvPipeRun3_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvPipeRun3.blend": {
+   "sha256": "ea59ca0dfe45feaff503dcfbeec37072d6627026a91d69820a7f7124f195ea1a",
+   "bytes": 129298
+  },
+  "R4E_EnvPipeRun3.fbx": {
+   "sha256": "efd98011a24c360ef0c55c28acfc5ee89af2148bf1f504e8b9ad227b3f0afe2b",
+   "bytes": 52156
+  },
+  "R4E_EnvPipeRun3.glb": {
+   "sha256": "63e7df264ba019014df8ac6a303b1f333a36512d12a94a38e69bc43105442777",
+   "bytes": 102276
+  },
+  "R4E_EnvPipeRun3_LOD1.fbx": {
+   "sha256": "99fa6d799fdf8722c41f4ec85b160ce6ce0b44507cb48bfd0149193ea304474c",
+   "bytes": 29308
+  },
+  "R4E_EnvPipeRun3_LOD1.glb": {
+   "sha256": "4a72446fe2b4ef2d61c267e0b70fdd0a16b2f81f3040c3f420d084d14e366297",
+   "bytes": 46012
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
