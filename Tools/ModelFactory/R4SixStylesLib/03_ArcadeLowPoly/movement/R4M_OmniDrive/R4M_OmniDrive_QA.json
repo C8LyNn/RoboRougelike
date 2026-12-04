@@ -1,0 +1,1692 @@
+{
+ "id": "R4M_OmniDrive",
+ "kind": "R3PartKind.OmniDrive",
+ "game_name": "Nap\u0119d omni (MOV005)",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:17:57",
+ "failures": [],
+ "notes": [
+  "Rollers are separate free bodies on RollerAxle_xx empties at 45 deg; strafe = roller spin with the hub held.",
+  "S7 style library variant: S7 03 Arcade Low-Poly (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_OmniDrive_MotorPod",
+   "verts": 1447,
+   "triangles": 2866,
+   "shells": 8,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.015107,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_metal",
+    "S3_base",
+    "S3_plate",
+    "S3_team",
+    "S3_hazard",
+    "S3_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Hub",
+   "verts": 1231,
+   "triangles": 2498,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.006829,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.993,
+    0.997
+   ],
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_plate",
+    "S3_metal",
+    "S3_team"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_01",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_02",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_03",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_04",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_05",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_06",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_07",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_08",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_09",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_OmniDrive_Roller_10",
+   "verts": 270,
+   "triangles": 536,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00028,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.977
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [],
+ "triangles_total": 10724,
+ "triangles_fx": 0,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S3_dark": 0.5126,
+   "S3_plate": 0.2316,
+   "S3_base": 0.1626,
+   "S3_metal": 0.054,
+   "S3_team": 0.0211,
+   "S3_glow": 0.0104,
+   "S3_hazard": 0.0078
+  },
+  "family_share": {
+   "style_base": 0.1626,
+   "style_dark": 0.5126,
+   "style_glow": 0.0104,
+   "style_hazard": 0.0078,
+   "style_metal": 0.054,
+   "style_plate": 0.2316,
+   "style_team": 0.0211
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_OmniDrive_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "RollerAxle_01": {
+   "position_file": [
+    0.0,
+    -0.14558,
+    0.19211
+   ],
+   "forward_file": [
+    0.0,
+    0.309,
+    0.9511
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_02": {
+   "position_file": [
+    0.0,
+    -0.04458,
+    0.11873
+   ],
+   "forward_file": [
+    -0.0,
+    0.809,
+    0.5878
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_03": {
+   "position_file": [
+    0.0,
+    -0.006,
+    0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_04": {
+   "position_file": [
+    0.0,
+    -0.04458,
+    -0.11873
+   ],
+   "forward_file": [
+    0.0,
+    0.809,
+    -0.5878
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_05": {
+   "position_file": [
+    0.0,
+    -0.14558,
+    -0.19211
+   ],
+   "forward_file": [
+    -0.0,
+    0.309,
+    -0.9511
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_06": {
+   "position_file": [
+    0.0,
+    -0.27042,
+    -0.19211
+   ],
+   "forward_file": [
+    0.0,
+    -0.309,
+    -0.9511
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_07": {
+   "position_file": [
+    0.0,
+    -0.37142,
+    -0.11873
+   ],
+   "forward_file": [
+    0.0,
+    -0.809,
+    -0.5878
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_08": {
+   "position_file": [
+    0.0,
+    -0.41,
+    -0.0
+   ],
+   "forward_file": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_09": {
+   "position_file": [
+    0.0,
+    -0.37142,
+    0.11873
+   ],
+   "forward_file": [
+    -0.0,
+    -0.809,
+    0.5878
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "RollerAxle_10": {
+   "position_file": [
+    0.0,
+    -0.27042,
+    0.19211
+   ],
+   "forward_file": [
+    -0.0,
+    -0.309,
+    0.9511
+   ],
+   "parent": "R4M_OmniDrive_Hub"
+  },
+  "Wheel_Axle": {
+   "position_file": [
+    0.0,
+    -0.208,
+    -0.0
+   ],
+   "forward_file": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "parent": "R4M_OmniDrive_ROOT"
+  },
+  "Socket_Mount": {
+   "position_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_OmniDrive_ROOT"
+  },
+  "GroundProbe": {
+   "position_file": [
+    0.0,
+    -0.442,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4M_OmniDrive_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.2563,
+    -0.442,
+    -0.2563
+   ],
+   [
+    0.2633,
+    0.26,
+    0.2563
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.2563,
+    -0.3298,
+    -0.2563
+   ],
+   [
+    0.2633,
+    0.26,
+    0.2563
+   ]
+  ],
+  "housing_inside_mount_cell": false,
+  "housing_policy": "motor pod sits on the axle 0.208 m below the cell centre and reaches -0.33 m (PARTSIZE #141)",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.2563,
+     -0.4422,
+     -0.2563
+    ],
+    [
+     0.2633,
+     0.26,
+     0.2563
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "neighbour_cells_entered": [
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "frames": 67
+  },
+  "ground_contact": {
+   "runtime_y": -0.442,
+   "model_y_rest": -0.442,
+   "model_y_min_over_clips": -0.4422,
+   "deviation_mm": -0.0,
+   "tolerance_mm": 3.0,
+   "source": "R41PartGeometry.Payload omni cylinder"
+  },
+  "collision_envelope": {
+   "runtime": "Unity cylinder d 0.468, width 0.187 at (0,-0.208,0), axle X",
+   "roller_contact_radius_m": 0.2342,
+   "radius_dev_mm": 0.21,
+   "roller_half_width_m": 0.0605,
+   "PASS": true
+  },
+  "clearance_min_mm": {
+   "R4M_OmniDrive_Hub|R4M_OmniDrive_MotorPod": 2.2,
+   "R4M_OmniDrive_Roller_01|R4M_OmniDrive_MotorPod": 107.21,
+   "R4M_OmniDrive_Roller_01|R4M_OmniDrive_Hub": 20.22
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.2633,
+     -0.442,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.26,
+     0.2563
+    ]
+   ],
+   "socket_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    -0.0,
+    0.26,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_OmniDrive_MotorPod": {
+    "shells": 8,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Hub": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_01": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_02": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_03": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_04": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_05": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_06": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_07": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_08": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_09": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_OmniDrive_Roller_10": {
+    "shells": 1,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_OmniDrive_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "RollerAxle_01": {
+    "position": [
+     0.0,
+     -0.14558,
+     0.19211
+    ],
+    "z_axis": [
+     0.0,
+     0.309,
+     0.9511
+    ]
+   },
+   "RollerAxle_02": {
+    "position": [
+     0.0,
+     -0.04458,
+     0.11873
+    ],
+    "z_axis": [
+     -0.0,
+     0.809,
+     0.5878
+    ]
+   },
+   "RollerAxle_03": {
+    "position": [
+     0.0,
+     -0.006,
+     0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "RollerAxle_04": {
+    "position": [
+     0.0,
+     -0.04458,
+     -0.11873
+    ],
+    "z_axis": [
+     0.0,
+     0.809,
+     -0.5878
+    ]
+   },
+   "RollerAxle_05": {
+    "position": [
+     0.0,
+     -0.14558,
+     -0.19211
+    ],
+    "z_axis": [
+     -0.0,
+     0.309,
+     -0.9511
+    ]
+   },
+   "RollerAxle_06": {
+    "position": [
+     0.0,
+     -0.27042,
+     -0.19211
+    ],
+    "z_axis": [
+     0.0,
+     -0.309,
+     -0.9511
+    ]
+   },
+   "RollerAxle_07": {
+    "position": [
+     0.0,
+     -0.37142,
+     -0.11873
+    ],
+    "z_axis": [
+     0.0,
+     -0.809,
+     -0.5878
+    ]
+   },
+   "RollerAxle_08": {
+    "position": [
+     0.0,
+     -0.41,
+     -0.0
+    ],
+    "z_axis": [
+     -0.0,
+     -1.0,
+     0.0
+    ]
+   },
+   "RollerAxle_09": {
+    "position": [
+     0.0,
+     -0.37142,
+     0.11873
+    ],
+    "z_axis": [
+     -0.0,
+     -0.809,
+     0.5878
+    ]
+   },
+   "RollerAxle_10": {
+    "position": [
+     0.0,
+     -0.27042,
+     0.19211
+    ],
+    "z_axis": [
+     -0.0,
+     -0.309,
+     0.9511
+    ]
+   },
+   "Wheel_Axle": {
+    "position": [
+     0.0,
+     -0.208,
+     -0.0
+    ],
+    "z_axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     0.0,
+     0.26,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "GroundProbe": {
+    "position": [
+     0.0,
+     -0.442,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     -1.0,
+     -0.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 67,
+  "pairs": [
+   [
+    "R4M_OmniDrive_Hub",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_01",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_02",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_03",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_04",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_05",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_06",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_07",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_08",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_09",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_10",
+    "R4M_OmniDrive_MotorPod"
+   ],
+   [
+    "R4M_OmniDrive_Roller_01",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_02",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_03",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_04",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_05",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_06",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_07",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_08",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_09",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_10",
+    "R4M_OmniDrive_Hub"
+   ],
+   [
+    "R4M_OmniDrive_Roller_01",
+    "R4M_OmniDrive_Roller_02"
+   ],
+   [
+    "R4M_OmniDrive_Roller_02",
+    "R4M_OmniDrive_Roller_03"
+   ],
+   [
+    "R4M_OmniDrive_Roller_03",
+    "R4M_OmniDrive_Roller_04"
+   ],
+   [
+    "R4M_OmniDrive_Roller_04",
+    "R4M_OmniDrive_Roller_05"
+   ],
+   [
+    "R4M_OmniDrive_Roller_05",
+    "R4M_OmniDrive_Roller_06"
+   ],
+   [
+    "R4M_OmniDrive_Roller_06",
+    "R4M_OmniDrive_Roller_07"
+   ],
+   [
+    "R4M_OmniDrive_Roller_07",
+    "R4M_OmniDrive_Roller_08"
+   ],
+   [
+    "R4M_OmniDrive_Roller_08",
+    "R4M_OmniDrive_Roller_09"
+   ],
+   [
+    "R4M_OmniDrive_Roller_09",
+    "R4M_OmniDrive_Roller_10"
+   ],
+   [
+    "R4M_OmniDrive_Roller_10",
+    "R4M_OmniDrive_Roller_01"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_OmniDrive_34front.jpg",
+  "R4M_OmniDrive_HERO_eevee.jpg",
+  "R4M_OmniDrive_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_OmniDrive_sil_side.png",
+  "R4M_OmniDrive_sil_front.png",
+  "R4M_OmniDrive_sil_top.png",
+  "R4M_OmniDrive_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_OmniDrive_LOD1.fbx",
+  "triangles": 5360,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   33,
+   39,
+   41,
+   47,
+   53,
+   55,
+   61,
+   67
+  ],
+  "worst": {
+   "pos_mm": 0.0001,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0001,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "33": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "39": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "41": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "47": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "53": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "55": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "61": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "67": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_OmniDrive_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_OmniDrive_MotorPod": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_OmniDrive_ROOT"
+   },
+   "R4M_OmniDrive_Hub": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.208
+    ],
+    "rot_deg": [
+     36.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_OmniDrive_ROOT"
+   },
+   "RollerAxle_01": {
+    "loc": [
+     0.0,
+     -0.19211,
+     0.06242
+    ],
+    "rot_deg": [
+     65.321,
+     -42.26,
+     17.172
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_02": {
+    "loc": [
+     0.0,
+     -0.11873,
+     0.16342
+    ],
+    "rot_deg": [
+     27.192,
+     -24.559,
+     38.973
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_03": {
+    "loc": [
+     0.0,
+     -0.0,
+     0.202
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     45.0
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_04": {
+    "loc": [
+     0.0,
+     0.11873,
+     0.16342
+    ],
+    "rot_deg": [
+     -27.192,
+     24.559,
+     38.973
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_05": {
+    "loc": [
+     0.0,
+     0.19211,
+     0.06242
+    ],
+    "rot_deg": [
+     -65.321,
+     42.26,
+     17.172
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_06": {
+    "loc": [
+     0.0,
+     0.19211,
+     -0.06242
+    ],
+    "rot_deg": [
+     -114.679,
+     42.26,
+     -17.172
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_07": {
+    "loc": [
+     0.0,
+     0.11873,
+     -0.16342
+    ],
+    "rot_deg": [
+     -152.808,
+     24.559,
+     -38.973
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_08": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.202
+    ],
+    "rot_deg": [
+     180.0,
+     -0.0,
+     -45.0
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_09": {
+    "loc": [
+     0.0,
+     -0.11873,
+     -0.16342
+    ],
+    "rot_deg": [
+     152.808,
+     -24.559,
+     -38.973
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "RollerAxle_10": {
+    "loc": [
+     0.0,
+     -0.19211,
+     -0.06242
+    ],
+    "rot_deg": [
+     114.679,
+     -42.26,
+     -17.172
+    ],
+    "parent": "R4M_OmniDrive_Hub"
+   },
+   "R4M_OmniDrive_Roller_01": {
+    "loc": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     -0.0
+    ],
+    "parent": "RollerAxle_01"
+   },
+   "R4M_OmniDrive_Roller_02": {
+    "loc": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_02"
+   },
+   "R4M_OmniDrive_Roller_03": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_03"
+   },
+   "R4M_OmniDrive_Roller_04": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_04"
+   },
+   "R4M_OmniDrive_Roller_05": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_05"
+   },
+   "R4M_OmniDrive_Roller_06": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     -0.0
+    ],
+    "parent": "RollerAxle_06"
+   },
+   "R4M_OmniDrive_Roller_07": {
+    "loc": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_07"
+   },
+   "R4M_OmniDrive_Roller_08": {
+    "loc": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "rot_deg": [
+     90.0,
+     -0.0,
+     -0.0
+    ],
+    "parent": "RollerAxle_08"
+   },
+   "R4M_OmniDrive_Roller_09": {
+    "loc": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_09"
+   },
+   "R4M_OmniDrive_Roller_10": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     0.0,
+     0.0
+    ],
+    "parent": "RollerAxle_10"
+   },
+   "Wheel_Axle": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.208
+    ],
+    "rot_deg": [
+     -0.0,
+     90.0,
+     0.0
+    ],
+    "parent": "R4M_OmniDrive_ROOT"
+   },
+   "Socket_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_OmniDrive_ROOT"
+   },
+   "GroundProbe": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.442
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_OmniDrive_ROOT"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 11,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_OmniDrive.blend": {
+   "sha256": "ca8d2e29db4f5e9b50758b9084383dc983af5f4c447e3f1e21625f613f32d12a",
+   "bytes": 1717122
+  },
+  "R4M_OmniDrive.fbx": {
+   "sha256": "f7ea40cd8b5435a13a79181270597d6395f3b5e402c6a5d50801e5339ea14551",
+   "bytes": 599068
+  },
+  "R4M_OmniDrive.glb": {
+   "sha256": "7185979c331f718b1d46e44932779871dbbe8bc7d2b35ce643416054c48d1d1d",
+   "bytes": 612640
+  },
+  "R4M_OmniDrive_LOD1.fbx": {
+   "sha256": "c3319a77be53c24f772fcc516e3c83865d121260cb8e5c39f43d5fb45ff4fdda",
+   "bytes": 261004
+  },
+  "R4M_OmniDrive_colliders.glb": {
+   "sha256": "6479f2128ef0b5570ae64ff36b537f4f466effae4dd7d7ff0aeeec530cef03b1",
+   "bytes": 608984
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 11.2,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
