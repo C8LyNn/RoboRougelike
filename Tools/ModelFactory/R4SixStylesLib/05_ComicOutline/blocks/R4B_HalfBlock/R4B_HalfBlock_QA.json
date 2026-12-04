@@ -1,0 +1,273 @@
+{
+ "id": "R4B_HalfBlock",
+ "block_kind": "HalfBlock",
+ "description": "1x1x1/2 half-height block",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "top face at -0.015 m (half cell); stack-on-top is a half-cell offset, not a grid port",
+ "contact_mask_local_anchor": 59,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "center": [
+    0.26,
+    0.0,
+    -0.1375
+   ],
+   "half": [
+    0.45,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.25
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.0,
+    -0.1375
+   ],
+   "half": [
+    0.45,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.25
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "forward",
+   "kind": "partial",
+   "center": [
+    0.0,
+    -0.26,
+    -0.1375
+   ],
+   "half": [
+    0.45,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.25
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.26,
+    -0.1375
+   ],
+   "half": [
+    0.45,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.25
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "forward",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_HalfBlock",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 248,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   -0.015
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 126,
+   "empties": 7,
+   "meshes": [
+    "R4B_HalfBlock",
+    "R4B_HalfBlock_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 356,
+   "empties": 7,
+   "meshes": [
+    "R4B_HalfBlock",
+    "R4B_HalfBlock_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_HalfBlock_34front.jpg"
+ ],
+ "files": {
+  "R4B_HalfBlock.blend": {
+   "sha256": "f43c58c8dd0663651555b5d2394c8955440d330915b54d0e64e05ec2e51fbbc2",
+   "bytes": 101704
+  },
+  "R4B_HalfBlock.fbx": {
+   "sha256": "40b0cc300023bc22b4c6bc5d13eaafba40bb5e0b52147d92faa21492965133cb",
+   "bytes": 43756
+  },
+  "R4B_HalfBlock.glb": {
+   "sha256": "ca3194df3e3d9c57e426161d1dff32b459e0103865fe77de664a93b59be7ddea",
+   "bytes": 29708
+  },
+  "R4B_HalfBlock_colliders.glb": {
+   "sha256": "bb6554660f2a9718c05364ccaf577e13bf1666f28958a7de55243d821b680706",
+   "bytes": 1764
+  }
+ },
+ "seconds": 1.8,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

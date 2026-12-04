@@ -1,0 +1,219 @@
+{
+ "id": "R4X_MobilityBooster",
+ "module": "MobilityBooster",
+ "catalog_number": 20,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz mobilnosci",
+ "function_pl": "Pasywnie zwieksza predkosc i zwrotnosc.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_MobilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 776,
+   "vertices": 408,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_MobilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 776,
+ "triangles_lod1": 452,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.24
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_green",
+  "S5_ink"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 776,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_green",
+    "S5_ink"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 776,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_green",
+    "S5_ink"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_MobilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_MobilityBooster.blend": {
+   "sha256": "07565a0bbd4954e2e4d04113e30c3a6d2cd5b322cad15b6126a0e9525fd0a8ce",
+   "bytes": 116481
+  },
+  "R4X_MobilityBooster.fbx": {
+   "sha256": "5d450155a426079f97a86bd22829e61754c9007dc592a2af6796fac9222e93f4",
+   "bytes": 56220
+  },
+  "R4X_MobilityBooster.glb": {
+   "sha256": "7d7e30af9e4b62ada3d5b4a519fed1df5a8cceff33c37a7f5d5773e7bc754f38",
+   "bytes": 112220
+  },
+  "R4X_MobilityBooster_LOD1.fbx": {
+   "sha256": "111686762655eed6cfc0281932c6bce06c49828f0178670b744653caaeef3e72",
+   "bytes": 27932
+  },
+  "R4X_MobilityBooster_LOD1.glb": {
+   "sha256": "c2bdfa6265cf34d8cabf2cd9f8c5e3bdc096838710e5451a4a0ca824c57bc74f",
+   "bytes": 38980
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_MobilityBooster_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 776,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

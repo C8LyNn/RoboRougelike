@@ -1,0 +1,268 @@
+{
+ "id": "R4X_HoverEngine",
+ "module": "HoverEngine",
+ "catalog_number": 16,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Silnik poduszkowy",
+ "function_pl": "Unosi robota nad ziemia.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "up",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.18,
+    0.18
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "up",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 4,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_HoverEngine_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1184,
+   "vertices": 604,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_HoverEngine_Fan",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 348,
+   "vertices": 186,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_HoverEngine_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 908,
+  "vertices": 478,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1532,
+ "triangles_lod1": 908,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.258,
+   -0.258,
+   -0.26
+  ],
+  [
+   0.258,
+   0.258,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Fan": {
+   "pivot": [
+    0.0,
+    0.0,
+    -0.14
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 16
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Fan"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "FX_Thrust"
+ ],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_cyan",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_cyan",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_cyan",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_HoverEngine_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_HoverEngine.blend": {
+   "sha256": "d66ca254ef0eff245fd677a2b4eedbc6c9966a96f9de90fbfe09c2d22f0ab317",
+   "bytes": 145364
+  },
+  "R4X_HoverEngine.fbx": {
+   "sha256": "b67b9173e7d6d77e1d10fa2a84d76f20361f75a35208856f250514609a22bda4",
+   "bytes": 167980
+  },
+  "R4X_HoverEngine.glb": {
+   "sha256": "8dc78d5bb73b7a5168c5d3358c7dfaeec637e27985ef29e203c157d94157d6ad",
+   "bytes": 154292
+  },
+  "R4X_HoverEngine_LOD1.fbx": {
+   "sha256": "c1e0b3c569fa8fd5b5da191514ce0b96b9b3b41851b513407c498ed807d46d34",
+   "bytes": 42844
+  },
+  "R4X_HoverEngine_LOD1.glb": {
+   "sha256": "9b078784e9375ab584f6254372f893726805618a2cf49a680ed6fefbf5d888b5",
+   "bytes": 62472
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_HoverEngine_Body_Outline",
+   "R4X_HoverEngine_Fan_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1532,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

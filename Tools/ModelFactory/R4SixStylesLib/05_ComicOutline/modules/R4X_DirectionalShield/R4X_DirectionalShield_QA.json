@@ -1,0 +1,254 @@
+{
+ "id": "R4X_DirectionalShield",
+ "module": "DirectionalShield",
+ "catalog_number": 5,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Tarcza kierunkowa",
+ "function_pl": "Tarcza energetyczna oslaniajaca jeden kierunek.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "back",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.0,
+    -0.08182
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 2,
+ "contact_mask_local_proposal": 40,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DirectionalShield_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 676,
+   "vertices": 352,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DirectionalShield_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 340,
+  "vertices": 184,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 676,
+ "triangles_lod1": 340,
+ "shells": 7,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.25
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_cyan",
+  "S5_ink"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 676,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_cyan",
+    "S5_ink"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 676,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_cyan",
+    "S5_ink"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DirectionalShield_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DirectionalShield.blend": {
+   "sha256": "21fd96403c2a2cbaf64cd6a486b8e2aa7f30c95e301206130af350e90c7df046",
+   "bytes": 112955
+  },
+  "R4X_DirectionalShield.fbx": {
+   "sha256": "12d237668df22e451bc71a7ebbe7a891a0a88265c0bcef6040c206d109d864e4",
+   "bytes": 53052
+  },
+  "R4X_DirectionalShield.glb": {
+   "sha256": "04fbcce1ef21c607a703d6f3bf943efe5b90d76bd685ea8911ece85547408367",
+   "bytes": 96312
+  },
+  "R4X_DirectionalShield_LOD1.fbx": {
+   "sha256": "91dfa9a97fdf0c56a63631a7d6eb9dd868e8640499a0789785fc3a12eb2d8364",
+   "bytes": 25980
+  },
+  "R4X_DirectionalShield_LOD1.glb": {
+   "sha256": "388397da8b39c42eb7cc1067bb6cc2bc64842ae0d4bed3e1f0be1331d5c32ee2",
+   "bytes": 29984
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_DirectionalShield_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 676,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

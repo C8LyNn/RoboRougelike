@@ -1,0 +1,266 @@
+{
+ "id": "R4X_OffensiveTurretDeployer",
+ "module": "OffensiveTurretDeployer",
+ "catalog_number": 53,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik wiezyczki ofensywnej",
+ "function_pl": "Rozstawia wiezyczke atakujaca wrogow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_OffensiveTurretDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 356,
+   "vertices": 192,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_OffensiveTurretDeployer_Pod",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 884,
+   "vertices": 456,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_OffensiveTurretDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 808,
+  "vertices": 432,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1240,
+ "triangles_lod1": 808,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.07
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Pod": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": -0.03,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Pod"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_red",
+  "S5_ink",
+  "S5_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1240,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_ink",
+    "S5_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1240,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_ink",
+    "S5_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_OffensiveTurretDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_OffensiveTurretDeployer.blend": {
+   "sha256": "9216afc293c1b3651f1fcead8b46f218e8c3aca0585de72794e108ad2a681296",
+   "bytes": 134286
+  },
+  "R4X_OffensiveTurretDeployer.fbx": {
+   "sha256": "511f748868688a17d101cf34312cb7feca5805ca3645f6f66716e67883d1887a",
+   "bytes": 149580
+  },
+  "R4X_OffensiveTurretDeployer.glb": {
+   "sha256": "bc9b5937cd95b5231d12b9bbc4809da2af4130fd9e5a81513470e87144145c75",
+   "bytes": 160688
+  },
+  "R4X_OffensiveTurretDeployer_LOD1.fbx": {
+   "sha256": "ce15eccf9f8ec129bcbfacc4a5e25adcea8ef3623c6779773595bf74b0a3f633",
+   "bytes": 35996
+  },
+  "R4X_OffensiveTurretDeployer_LOD1.glb": {
+   "sha256": "cfc577a9479f0d9afc58aeac39f69138680f1f45f5de44712767568b77f2cf79",
+   "bytes": 61140
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_OffensiveTurretDeployer_Body_Outline",
+   "R4X_OffensiveTurretDeployer_Pod_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1240,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

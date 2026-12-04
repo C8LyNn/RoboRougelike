@@ -1,0 +1,179 @@
+{
+ "id": "R4E_EnvRamp2x2",
+ "module": "EnvRamp2x2",
+ "catalog_number": 904,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Rampa 2x2",
+ "function_pl": "Podjazd na wysokosc jednej komorki (2x2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvRamp2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 448,
+   "vertices": 240,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvRamp2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 340,
+  "vertices": 186,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 448,
+ "triangles_lod1": 340,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.549,
+   0.0
+  ],
+  [
+   0.549,
+   0.549,
+   0.5446
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.55,
+   0.0
+  ],
+  [
+   0.55,
+   0.55,
+   0.57
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_ink"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 448,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 448,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvRamp2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvRamp2x2.blend": {
+   "sha256": "860cf35e3b6c09cd88d87fc05208cd22a531e1c60d66b2ccb6215c8099c3705a",
+   "bytes": 106886
+  },
+  "R4E_EnvRamp2x2.fbx": {
+   "sha256": "e01c632cb5df656e3b7eaee6499c55360225d689b97e1164c9e902aed55d8280",
+   "bytes": 42908
+  },
+  "R4E_EnvRamp2x2.glb": {
+   "sha256": "95ec9c259e0955aa03bf4a6ad2855d8cc239d797c711b78ef0a20729409c3cc3",
+   "bytes": 69660
+  },
+  "R4E_EnvRamp2x2_LOD1.fbx": {
+   "sha256": "72f0b8f9bf54173e5010cba1ab5148021fd1ccc913e62722cbee3216879c3790",
+   "bytes": 26044
+  },
+  "R4E_EnvRamp2x2_LOD1.glb": {
+   "sha256": "916111d107bca2fb75b12fbdc3977f5295bd4949435045dacc32aeb2682210d0",
+   "bytes": 29844
+  }
+ },
+ "seconds": 1.1,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4E_EnvRamp2x2_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 448,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,206 @@
+{
+ "id": "R4B_Tetra",
+ "block_kind": "Tetra",
+ "description": "1x1x1 tetra corner: three right-triangle faces + slanted face",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": null,
+ "contact_mask_local_anchor": 42,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "center": [
+    -0.13,
+    0.13,
+    -0.26
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.2364,
+    -0.2364
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    -0.13,
+    0.26,
+    -0.13
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.2364,
+    -0.2364
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.13,
+    -0.13
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    -0.2364,
+    -0.2364
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Tetra",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 80,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.2404,
+   -0.26
+  ],
+  [
+   0.2404,
+   0.26,
+   0.2404
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 42,
+   "empties": 5,
+   "meshes": [
+    "R4B_Tetra",
+    "R4B_Tetra_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 126,
+   "empties": 5,
+   "meshes": [
+    "R4B_Tetra",
+    "R4B_Tetra_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Tetra_34front.jpg"
+ ],
+ "files": {
+  "R4B_Tetra.blend": {
+   "sha256": "a33ab083e3941989828b3d235f5e927569ba5d2c49aa03b88921ad4ca618de64",
+   "bytes": 94684
+  },
+  "R4B_Tetra.fbx": {
+   "sha256": "7cc723cbe38ae51c7d24cd812651cc3cc64fce0209eca7462a96939445da99fb",
+   "bytes": 30860
+  },
+  "R4B_Tetra.glb": {
+   "sha256": "c502d82f846024a130c9ceac2495d5f1f2455c150f7ed8d3f4955e72a8d78f7a",
+   "bytes": 12740
+  },
+  "R4B_Tetra_colliders.glb": {
+   "sha256": "a6978d4729f49a3000e059b51f87a3e137734b618df1d7372111348f2fe722cc",
+   "bytes": 1416
+  }
+ },
+ "seconds": 3.7,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

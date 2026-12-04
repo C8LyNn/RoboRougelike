@@ -1,0 +1,201 @@
+{
+ "id": "R4B_CornerWedge",
+ "block_kind": "CornerWedge",
+ "description": "1x1x1 corner wedge (pyramid corner): square base, apex at back-left-top",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": null,
+ "contact_mask_local_anchor": 42,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    -0.13,
+    0.26,
+    -0.13
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.2364,
+    -0.2364
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.13,
+    -0.13
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    -0.2364,
+    -0.2364
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_CornerWedge",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 192,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.2515,
+   -0.26
+  ],
+  [
+   0.2515,
+   0.26,
+   0.2333
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 98,
+   "empties": 5,
+   "meshes": [
+    "R4B_CornerWedge",
+    "R4B_CornerWedge_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 283,
+   "empties": 5,
+   "meshes": [
+    "R4B_CornerWedge",
+    "R4B_CornerWedge_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_CornerWedge_34front.jpg"
+ ],
+ "files": {
+  "R4B_CornerWedge.blend": {
+   "sha256": "b3f9ec93e1cb710d5bec72e0b378bad5fb0a20e5b6b21f4f0fdbe56b307265a3",
+   "bytes": 99705
+  },
+  "R4B_CornerWedge.fbx": {
+   "sha256": "81b3748338ff41be1c228c2beff148e80ac9dd99aa0bd2b535ea75b3c54f7250",
+   "bytes": 40204
+  },
+  "R4B_CornerWedge.glb": {
+   "sha256": "fcc35e10f6eec6e7565488f5d79683474d6f5e868a8530a1626c15fb0a5b0c94",
+   "bytes": 24096
+  },
+  "R4B_CornerWedge_colliders.glb": {
+   "sha256": "89a882d8cbf09078d517e794df8f1c02c0d549be5cc4add315a466e4950d2342",
+   "bytes": 1536
+  }
+ },
+ "seconds": 2.1,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

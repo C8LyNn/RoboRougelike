@@ -1,0 +1,232 @@
+{
+ "id": "R4B_RoundEdge",
+ "block_kind": "RoundEdge",
+ "description": "1x1x1 rounded edge (quarter cylinder)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": null,
+ "contact_mask_local_anchor": 43,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.117,
+    -0.117
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    -0.2127,
+    -0.2127
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "center": [
+    0.26,
+    0.117,
+    -0.117
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.2127,
+    -0.2127
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_RoundEdge",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 416,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.2594,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2594
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 210,
+   "empties": 6,
+   "meshes": [
+    "R4B_RoundEdge",
+    "R4B_RoundEdge_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 540,
+   "empties": 6,
+   "meshes": [
+    "R4B_RoundEdge",
+    "R4B_RoundEdge_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_RoundEdge_34front.jpg"
+ ],
+ "files": {
+  "R4B_RoundEdge.blend": {
+   "sha256": "0781f0d2d01e052f219d0396636e54cc5d447505b8bb82b1e36cfe97cb840749",
+   "bytes": 108939
+  },
+  "R4B_RoundEdge.fbx": {
+   "sha256": "62eb78ccd06b08ba2153446b30dd8bf41fea460fa828b758e8ce6a01fdc7dff9",
+   "bytes": 55260
+  },
+  "R4B_RoundEdge.glb": {
+   "sha256": "599b5a71f94d2c51b4fa1947108ed8a20e7184611f749a034a79fedbd86500c0",
+   "bytes": 43368
+  },
+  "R4B_RoundEdge_colliders.glb": {
+   "sha256": "4078d614329ff734b845d9b933f40dd5d51c7792eed4fef963ac3859d0da9d95",
+   "bytes": 4120
+  }
+ },
+ "seconds": 1.9,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

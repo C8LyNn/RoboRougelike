@@ -1,0 +1,170 @@
+{
+ "id": "R4B_Cylinder",
+ "block_kind": "Cylinder",
+ "description": "1x1x1 round column (axis up)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "round end faces: contact patch limited to the inscribed square (half 0.30 cell)",
+ "contact_mask_local_anchor": 12,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.0,
+    0.26
+   ],
+   "half": [
+    0.3,
+    0.3
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.0,
+    -0.26
+   ],
+   "half": [
+    0.3,
+    0.3
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Cylinder",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1692,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 848,
+   "empties": 4,
+   "meshes": [
+    "R4B_Cylinder",
+    "R4B_Cylinder_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 1784,
+   "empties": 4,
+   "meshes": [
+    "R4B_Cylinder",
+    "R4B_Cylinder_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Cylinder_34front.jpg"
+ ],
+ "files": {
+  "R4B_Cylinder.blend": {
+   "sha256": "3f14662f6bea7a4d1d43bd7cc02761c65cf2c15f3f2de07839fa66b93960e60c",
+   "bytes": 156368
+  },
+  "R4B_Cylinder.fbx": {
+   "sha256": "93d76bd6f959c62ef4e4f69c3ca13081bb8579a9312a923a80a85bbd96395736",
+   "bytes": 129500
+  },
+  "R4B_Cylinder.glb": {
+   "sha256": "8f2a76ad185a20dc278517f071e40a0d5b563fb547a81c2d22e8f13ec5c8cfd8",
+   "bytes": 136976
+  },
+  "R4B_Cylinder_colliders.glb": {
+   "sha256": "d82689e6a76581b6ed014be19fda7d32eeec9143191408c6251f8d499f2707b3",
+   "bytes": 3780
+  }
+ },
+ "seconds": 8.8,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,227 @@
+{
+ "id": "R4D_ExplosiveTrap",
+ "module": "ExplosiveTrap",
+ "catalog_number": 101,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka wybuchowa",
+ "function_pl": "Wybucha, gdy wrog wejdzie w zasieg.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_ExplosiveTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1392,
+   "vertices": 722,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_ExplosiveTrap_Lamp",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 168,
+   "vertices": 86,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_ExplosiveTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 852,
+  "vertices": 454,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1560,
+ "triangles_lod1": 852,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.248,
+   -0.2183,
+   0.0
+  ],
+  [
+   0.248,
+   0.2183,
+   0.16
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Lamp": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.015,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Lamp"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_red",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1560,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1560,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_ExplosiveTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_ExplosiveTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_ExplosiveTrap.blend": {
+   "sha256": "12cf258aed4d3b68b51616d4c5e0f463135498e33d5134c023d90b488fe4048a",
+   "bytes": 142035
+  },
+  "R4D_ExplosiveTrap.fbx": {
+   "sha256": "a4bfd23f000153e834a820fe4f15c87d0b0fb9ee8d67d89149bcd120dfb709d0",
+   "bytes": 138460
+  },
+  "R4D_ExplosiveTrap.glb": {
+   "sha256": "65d623ea4c9a89307fe3076b9f0d698e018e8561732d02dc59886ae8ec155cb7",
+   "bytes": 138116
+  },
+  "R4D_ExplosiveTrap_LOD1.fbx": {
+   "sha256": "ba0a6a7b15721205301170d08b8de8ea2c8ff494122363c54c19cf62cabbbf23",
+   "bytes": 38844
+  },
+  "R4D_ExplosiveTrap_LOD1.glb": {
+   "sha256": "ed63f91fa1b5f9c8ffe216f73ee38542fa5532102a3b8a321520a8a1a631d0d7",
+   "bytes": 50756
+  }
+ },
+ "seconds": 5.9,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4D_ExplosiveTrap_Body_Outline",
+   "R4D_ExplosiveTrap_Lamp_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1560,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

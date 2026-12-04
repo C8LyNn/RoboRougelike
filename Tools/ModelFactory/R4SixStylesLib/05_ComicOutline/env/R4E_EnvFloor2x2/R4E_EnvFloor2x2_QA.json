@@ -1,0 +1,182 @@
+{
+ "id": "R4E_EnvFloor2x2",
+ "module": "EnvFloor2x2",
+ "catalog_number": 901,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Plyta podlogi 2x2",
+ "function_pl": "Modul podlogi bazy (kafel 2x2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvFloor2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 540,
+   "vertices": 284,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvFloor2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 388,
+  "vertices": 208,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 540,
+ "triangles_lod1": 388,
+ "shells": 7,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.549,
+   0.0
+  ],
+  [
+   0.549,
+   0.549,
+   0.106
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.55,
+   0.0
+  ],
+  [
+   0.55,
+   0.55,
+   0.12
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_ink",
+  "S5_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 540,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink",
+    "S5_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 540,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink",
+    "S5_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvFloor2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvFloor2x2.blend": {
+   "sha256": "63e43480959b97e277760cf38177c7e62603312c5dac677397e635e9570a0d91",
+   "bytes": 106938
+  },
+  "R4E_EnvFloor2x2.fbx": {
+   "sha256": "f0b92faf5876f5bd4a8bf99b5a8868dd8db9bf2cd62f733a099f40d196ecb1d7",
+   "bytes": 44476
+  },
+  "R4E_EnvFloor2x2.glb": {
+   "sha256": "62e6e94c0739f9bda6b3872f7000638d3794f2e0d789ebc01b54cf0036d85a2e",
+   "bytes": 58732
+  },
+  "R4E_EnvFloor2x2_LOD1.fbx": {
+   "sha256": "770223bf1f553a16118934157f02b2f1dc5fab1f663ed801747aa67725fcb337",
+   "bytes": 25420
+  },
+  "R4E_EnvFloor2x2_LOD1.glb": {
+   "sha256": "4977e40e3db886705d9b983636b5954f883c02bed96bb92df5d58cdd239a1d23",
+   "bytes": 31156
+  }
+ },
+ "seconds": 1.8,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4E_EnvFloor2x2_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 540,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,260 @@
+{
+ "id": "R4X_RewardReroll",
+ "module": "RewardReroll",
+ "catalog_number": 37,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Przerzut nagrod",
+ "function_pl": "Pozwala ponownie wylosowac nagrody.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RewardReroll_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 652,
+   "vertices": 334,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_RewardReroll_Die",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1148,
+   "vertices": 596,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RewardReroll_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1000,
+  "vertices": 530,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1800,
+ "triangles_lod1": 1000,
+ "shells": 16,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2009
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Die": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.045
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Die"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_glow_violet",
+  "S5_ink",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1800,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S5_base",
+    "S5_glow_violet",
+    "S5_ink",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1800,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_glow_violet",
+    "S5_ink",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RewardReroll_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RewardReroll.blend": {
+   "sha256": "a6d95bac9623a30e3dee4f000eb9103d4a95d14d5da506bef101c5c42fd72563",
+   "bytes": 164424
+  },
+  "R4X_RewardReroll.fbx": {
+   "sha256": "0c7f4b11f3a4e17f614d21c151d5861100b1cbb75f722ceaa42075819e655233",
+   "bytes": 186428
+  },
+  "R4X_RewardReroll.glb": {
+   "sha256": "6d94072a43366a16c00fbb766ce9292893695a49a12f84d47558bc926f7422be",
+   "bytes": 184492
+  },
+  "R4X_RewardReroll_LOD1.fbx": {
+   "sha256": "c636cd8164942160ba2123da46d6f15e194fee757c2a1361fdcb6c879d926dd8",
+   "bytes": 46748
+  },
+  "R4X_RewardReroll_LOD1.glb": {
+   "sha256": "80fa74d3dd64ac52ba41f84154e0f9da416ec6fc66028c4ab19eaa515bbee1cc",
+   "bytes": 68316
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_RewardReroll_Body_Outline",
+   "R4X_RewardReroll_Die_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1800,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
