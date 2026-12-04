@@ -1,0 +1,207 @@
+{
+ "id": "R4X_WeaponDurabilityBooster",
+ "module": "WeaponDurabilityBooster",
+ "catalog_number": 38,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wytrzymalosc broni",
+ "function_pl": "Pasywnie zwieksza wytrzymalosc broni.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_WeaponDurabilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1160,
+   "vertices": 602,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_WeaponDurabilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 648,
+  "vertices": 338,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1160,
+ "triangles_lod1": 648,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.17
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_red",
+  "S2_groove",
+  "S2_metal",
+  "S2_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1160,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1160,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_WeaponDurabilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_WeaponDurabilityBooster.blend": {
+   "sha256": "f8db9b6abb3a35273b56f30045aa679d26043daa735bb6ad634e8c0d0950207f",
+   "bytes": 117768
+  },
+  "R4X_WeaponDurabilityBooster.fbx": {
+   "sha256": "1cbdd5f7bdf91e0bc30f7db1597de7f6fa595b1a15dfd279664ac97031744f3d",
+   "bytes": 47724
+  },
+  "R4X_WeaponDurabilityBooster.glb": {
+   "sha256": "38023bf9bbbec803cd6341d1903cd600b1be5e083f339899b51a8563e832817d",
+   "bytes": 69348
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.fbx": {
+   "sha256": "a7e6108e62125888b312aa6c57513d9eca7c0cd3d19b7ba995594975abb678eb",
+   "bytes": 34364
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.glb": {
+   "sha256": "bb38d2f0f6443618c8ac77635f4cf8b6d464a1155186e721662195e7e16effff",
+   "bytes": 48864
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

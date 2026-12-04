@@ -1,0 +1,208 @@
+{
+ "id": "R4X_DamageBooster",
+ "module": "DamageBooster",
+ "catalog_number": 18,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz obrazen",
+ "function_pl": "Pasywnie zwieksza obrazenia broni.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DamageBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1244,
+   "vertices": 644,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DamageBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 580,
+  "vertices": 304,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1244,
+ "triangles_lod1": 580,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_red",
+  "S2_groove",
+  "S2_metal",
+  "S2_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1244,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1244,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DamageBooster_34front.jpg",
+  "R4X_DamageBooster_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DamageBooster.blend": {
+   "sha256": "4bb9de23d7ec6a3a5155aa6bed74de066e58ba59bc6d451ef6dfcfa0f641401c",
+   "bytes": 119226
+  },
+  "R4X_DamageBooster.fbx": {
+   "sha256": "2d58487660a1237c110b5149b30a01af79346c659dfea6c7dc53a77c17467cff",
+   "bytes": 49980
+  },
+  "R4X_DamageBooster.glb": {
+   "sha256": "66cfceb8091db5e2040dde610f875bd797d12206ada4ded435c0053a60ecb074",
+   "bytes": 70780
+  },
+  "R4X_DamageBooster_LOD1.fbx": {
+   "sha256": "c3361eeea01348d17c18db5522837ed29baeb7283c0bbac9237430ea747879dc",
+   "bytes": 31468
+  },
+  "R4X_DamageBooster_LOD1.glb": {
+   "sha256": "230f2983bc3ed93ee753b4e81e88b53713a7d367e9a61800e18af20fc8d0791a",
+   "bytes": 41120
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

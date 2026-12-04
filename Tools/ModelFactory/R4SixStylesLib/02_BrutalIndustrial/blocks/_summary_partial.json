@@ -1,0 +1,52 @@
+{
+ "R4B_Cube": [
+  "BLENDER_PASS",
+  [],
+  2192
+ ],
+ "R4B_Tetra": [
+  "BLENDER_PASS",
+  [],
+  350
+ ],
+ "R4B_InnerCorner": [
+  "BLENDER_PASS",
+  [],
+  1410
+ ],
+ "R4B_RoundCorner": [
+  "BLENDER_PASS",
+  [],
+  202
+ ],
+ "R4B_HalfBlock": [
+  "BLENDER_PASS",
+  [],
+  700
+ ],
+ "R4B_Beam3": [
+  "BLENDER_PASS",
+  [],
+  4942
+ ],
+ "R4B_CornerL3": [
+  "BLENDER_PASS",
+  [],
+  4824
+ ],
+ "R4B_Slab2x2": [
+  "BLENDER_PASS",
+  [],
+  5402
+ ],
+ "R4B_Plate1x2": [
+  "BLENDER_PASS",
+  [],
+  1048
+ ],
+ "R4B_WideWedge": [
+  "BLENDER_PASS",
+  [],
+  2946
+ ]
+}

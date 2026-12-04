@@ -1,0 +1,211 @@
+{
+ "id": "R4X_ChargeCapacity",
+ "module": "ChargeCapacity",
+ "catalog_number": 34,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Pojemnosc ladunkow",
+ "function_pl": "Pasywnie zwieksza maksymalna liczbe ladunkow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ChargeCapacity_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 968,
+   "vertices": 522,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ChargeCapacity_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 688,
+  "vertices": 374,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 968,
+ "triangles_lod1": 688,
+ "shells": 19,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_blue",
+  "S2_groove",
+  "S2_metal",
+  "S2_plate",
+  "S2_sec"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 968,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_blue",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate",
+    "S2_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 968,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_blue",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate",
+    "S2_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ChargeCapacity_34front.jpg",
+  "R4X_ChargeCapacity_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ChargeCapacity.blend": {
+   "sha256": "e407dfedad95aa9c1e6a3ba1c8ec55db2594fa16efcf086df0ddace7f20b18b4",
+   "bytes": 115591
+  },
+  "R4X_ChargeCapacity.fbx": {
+   "sha256": "27e314f79460f2cfd0eee7ccb401ca1a70a56064fae1dc6846e4630723021af4",
+   "bytes": 43532
+  },
+  "R4X_ChargeCapacity.glb": {
+   "sha256": "4645abb183fe22a912afc415ef129b90d3ee56e40688acec6ec184cdad622de3",
+   "bytes": 76728
+  },
+  "R4X_ChargeCapacity_LOD1.fbx": {
+   "sha256": "d9527918646c47d4bb4501feadedec5ce41a538c6a716a16053a92b7f841f8ca",
+   "bytes": 34428
+  },
+  "R4X_ChargeCapacity_LOD1.glb": {
+   "sha256": "612fb6ebb07bb56323fe10760472f5b7aa52149e5a0730fbf13b0f4c2f6e8fa3",
+   "bytes": 58840
+  }
+ },
+ "seconds": 1.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

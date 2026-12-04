@@ -1,0 +1,206 @@
+{
+ "id": "R4D_ExplosiveTrap",
+ "module": "ExplosiveTrap",
+ "catalog_number": 101,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka wybuchowa",
+ "function_pl": "Wybucha, gdy wrog wejdzie w zasieg.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_ExplosiveTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1248,
+   "vertices": 650,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_ExplosiveTrap_Lamp",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 168,
+   "vertices": 86,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_ExplosiveTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 852,
+  "vertices": 454,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1416,
+ "triangles_lod1": 852,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.248,
+   -0.2183,
+   0.0
+  ],
+  [
+   0.248,
+   0.2183,
+   0.16
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Lamp": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.015,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Lamp"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_glow_red",
+  "S2_metal",
+  "S2_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_glow_red",
+    "S2_metal",
+    "S2_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_glow_red",
+    "S2_metal",
+    "S2_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_ExplosiveTrap_34front.jpg",
+  "R4D_ExplosiveTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_ExplosiveTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_ExplosiveTrap.blend": {
+   "sha256": "0d5af6c4e77005034b82d2023974038fa3c25654433540a921de5588e42cfaba",
+   "bytes": 122273
+  },
+  "R4D_ExplosiveTrap.fbx": {
+   "sha256": "f545fa508f15944c250ff2202c26ebab2558d202acb6d6666aebd887d78730cc",
+   "bytes": 77132
+  },
+  "R4D_ExplosiveTrap.glb": {
+   "sha256": "445a184a0f9d16850c6c704d501fcd5254066634022dbf8f85ee8afb60bdf745",
+   "bytes": 69708
+  },
+  "R4D_ExplosiveTrap_LOD1.fbx": {
+   "sha256": "6d352405223df22d7e2b274b4060e3e8d5ecda7969bfab9517c912bf39bf9664",
+   "bytes": 38972
+  },
+  "R4D_ExplosiveTrap_LOD1.glb": {
+   "sha256": "9262342f4697fc387a7529b7e11e2f6e0765432224c789039cc732f3564bcf07",
+   "bytes": 50804
+  }
+ },
+ "seconds": 1.1,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
