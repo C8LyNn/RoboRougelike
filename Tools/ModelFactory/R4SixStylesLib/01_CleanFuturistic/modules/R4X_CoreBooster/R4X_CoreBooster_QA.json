@@ -1,0 +1,237 @@
+{
+ "id": "R4X_CoreBooster",
+ "module": "CoreBooster",
+ "catalog_number": 22,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz rdzenia",
+ "function_pl": "Pasywnie wzmacnia rdzen robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "up",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 2,
+ "contact_mask_local_proposal": 12,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_CoreBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1336,
+   "vertices": 686,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_CoreBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 472,
+  "vertices": 254,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1336,
+ "triangles_lod1": 472,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_violet",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1336,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_violet",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1336,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_violet",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_CoreBooster_34front.jpg",
+  "R4X_CoreBooster_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_CoreBooster.blend": {
+   "sha256": "7d7079ca77938e89af19aa3d350d15afa4fd6a509a9ba505cdd702889425ff50",
+   "bytes": 115675
+  },
+  "R4X_CoreBooster.fbx": {
+   "sha256": "f41aebef96635820bbb7a9b5517ce4551f7a5bb675ac3641ec99615b591b1fc7",
+   "bytes": 48492
+  },
+  "R4X_CoreBooster.glb": {
+   "sha256": "d2106574636ad9872e290fdaa99266dc41a947a021098c6c772d6c6acdd8963c",
+   "bytes": 56140
+  },
+  "R4X_CoreBooster_LOD1.fbx": {
+   "sha256": "e33f0a581b4bba4b3be7837b0912772179fbe9c44066487b747f075c57d4f532",
+   "bytes": 28412
+  },
+  "R4X_CoreBooster_LOD1.glb": {
+   "sha256": "697810b6652784636581195619b9cec0eb90c56c7a806ca1b4228416f0ca4da1",
+   "bytes": 30572
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

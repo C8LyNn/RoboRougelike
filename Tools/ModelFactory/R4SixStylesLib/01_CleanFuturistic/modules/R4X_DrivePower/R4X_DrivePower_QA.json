@@ -1,0 +1,271 @@
+{
+ "id": "R4X_DrivePower",
+ "module": "DrivePower",
+ "catalog_number": 3,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Moc napedu",
+ "function_pl": "Zwieksza moc ukladu napedowego.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "left",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.27,
+    0.27
+   ],
+   "offset": [
+    0.0,
+    0.08182
+   ]
+  },
+  {
+   "dir": "right",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.27,
+    0.27
+   ],
+   "offset": [
+    0.0,
+    0.08182
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 3,
+ "contact_mask_local_proposal": 11,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "right",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "right",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DrivePower_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1752,
+   "vertices": 886,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DrivePower_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 584,
+  "vertices": 302,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1752,
+ "triangles_lod1": 584,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.244
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_amber",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1752,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_amber",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1752,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_amber",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DrivePower_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DrivePower.blend": {
+   "sha256": "6dd2320b92f215c0e5e099a9ce1d1bad638007e30909a738334831380c6a1752",
+   "bytes": 123872
+  },
+  "R4X_DrivePower.fbx": {
+   "sha256": "037be0dd336ba50ee8f73c2a525b6ce477b995474e48ce6345eb43b0e022adb6",
+   "bytes": 59932
+  },
+  "R4X_DrivePower.glb": {
+   "sha256": "3e989f985ba5f57b3fca22c355d90b9d46c269ca6354f8cd3554312f8b4835dd",
+   "bytes": 66800
+  },
+  "R4X_DrivePower_LOD1.fbx": {
+   "sha256": "49741f1d63de0e431fb5fa4b4b8b4c2ef7823721bf2c0337a29897732e3d0202",
+   "bytes": 31356
+  },
+  "R4X_DrivePower_LOD1.glb": {
+   "sha256": "ba331b4675e1f8a2d063f96bd8bdf0c8681cbd30694a57fdfd4f2654da426a4a",
+   "bytes": 34884
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

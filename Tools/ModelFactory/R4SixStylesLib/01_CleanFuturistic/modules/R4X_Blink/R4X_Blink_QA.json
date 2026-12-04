@@ -1,0 +1,199 @@
+{
+ "id": "R4X_Blink",
+ "module": "Blink",
+ "catalog_number": 11,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Blink",
+ "function_pl": "Krotka teleportacja robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Blink_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1192,
+   "vertices": 610,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Blink_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 440,
+  "vertices": 234,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1192,
+ "triangles_lod1": 440,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.25
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_glow_violet",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1192,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_glow_violet",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1192,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_glow_violet",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Blink_34front.jpg",
+  "R4X_Blink_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Blink.blend": {
+   "sha256": "9de5d55f6a70ce7a0947f9bd03a9474a8076febc17edd4b5321926f4aa37c42f",
+   "bytes": 114563
+  },
+  "R4X_Blink.fbx": {
+   "sha256": "8f55da33183234744457360b5b64c3d193a7a75539bd3747c255e1e8ab9f2ec6",
+   "bytes": 47196
+  },
+  "R4X_Blink.glb": {
+   "sha256": "2f8c8be6e09a6f90a3d4fac8bc5f97ae7d9f593325496f0c6a9d2afd783db598",
+   "bytes": 49528
+  },
+  "R4X_Blink_LOD1.fbx": {
+   "sha256": "8cfa368e22c0bc205e6daec4d73a467fccaee8a0f18aee4f7ff6be34811620eb",
+   "bytes": 28492
+  },
+  "R4X_Blink_LOD1.glb": {
+   "sha256": "3fa6f569611c4059caf463a46bee92ed9e2b48db0de701800f45c7c22adf8e3e",
+   "bytes": 26932
+  }
+ },
+ "seconds": 1.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "R4X_Overdrive",
+ "module": "Overdrive",
+ "catalog_number": 23,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Overdrive",
+ "function_pl": "Aktywne, chwilowe przeciazenie systemow robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Overdrive_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2024,
+   "vertices": 1048,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Overdrive_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 840,
+  "vertices": 456,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2024,
+ "triangles_lod1": 840,
+ "shells": 18,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2147
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_red",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2024,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_red",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2024,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_red",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Overdrive_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Overdrive.blend": {
+   "sha256": "9421f74ea83db3a065a1f67fbd9afde66ad1b3ca7effbb141acb768880ffbb8e",
+   "bytes": 139579
+  },
+  "R4X_Overdrive.fbx": {
+   "sha256": "4092fd3bbf8b182ec9b366c6a3f0dceda2753cfc07c4ab53052ce107fe9cb469",
+   "bytes": 68572
+  },
+  "R4X_Overdrive.glb": {
+   "sha256": "7145db60e8a73edb67a7fb2a4c5351858a6445f8a725c856175fdce3ffe442d6",
+   "bytes": 93220
+  },
+  "R4X_Overdrive_LOD1.fbx": {
+   "sha256": "2ccedea97b69f7ee19dc2d41f479a7368e374a23e66cfbc3319d0e3f0e63ce9b",
+   "bytes": 36076
+  },
+  "R4X_Overdrive_LOD1.glb": {
+   "sha256": "11d8200eccf06692d331a99ca06de2cceaa0a8d9baba64ba84c3162ecaf2374f",
+   "bytes": 55304
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

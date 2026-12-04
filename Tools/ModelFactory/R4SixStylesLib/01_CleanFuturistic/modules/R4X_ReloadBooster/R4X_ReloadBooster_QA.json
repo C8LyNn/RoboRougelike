@@ -1,0 +1,241 @@
+{
+ "id": "R4X_ReloadBooster",
+ "module": "ReloadBooster",
+ "catalog_number": 19,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz przeladowania",
+ "function_pl": "Pasywnie skraca czas przeladowania.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ReloadBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 588,
+   "vertices": 302,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_ReloadBooster_Drum",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 3024,
+   "vertices": 1550,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ReloadBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1236,
+  "vertices": 664,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 3612,
+ "triangles_lod1": 1236,
+ "shells": 24,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.242
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Drum": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Drum"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_amber",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 3612,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_amber",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 3612,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_amber",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ReloadBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ReloadBooster.blend": {
+   "sha256": "dd5b11e80b2278076a24cace785b2cd72ec87471b30ddaa83f1b3490d8daa56b",
+   "bytes": 167262
+  },
+  "R4X_ReloadBooster.fbx": {
+   "sha256": "81ff162180c2e81005311877b13dfa54143fd0d55af3dd7003c1c920d94c3f84",
+   "bytes": 136044
+  },
+  "R4X_ReloadBooster.glb": {
+   "sha256": "e494dc11c884e2e935a55a98288249dfe918f9bb41fe14ae47ea786b6026c0ba",
+   "bytes": 134992
+  },
+  "R4X_ReloadBooster_LOD1.fbx": {
+   "sha256": "a9e134386659bd0240d8559964000f080b81443b74fe38a0403a1f1308db2a2c",
+   "bytes": 40700
+  },
+  "R4X_ReloadBooster_LOD1.glb": {
+   "sha256": "145e2e4e402152004245a80e45efcc8997bfe51ded4f09155fb60013c49d46a1",
+   "bytes": 78552
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,209 @@
+{
+ "id": "R4B_RoundCorner",
+ "block_kind": "RoundCorner",
+ "description": "1x1x1 rounded corner (sphere octant)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": null,
+ "contact_mask_local_anchor": 42,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "center": [
+    -0.143,
+    0.143,
+    -0.26
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.26,
+    -0.26
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    -0.143,
+    0.26,
+    -0.143
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.26,
+    -0.26
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.143,
+    -0.143
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    -0.26,
+    -0.26
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_RoundCorner",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 276,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.2575,
+   -0.26
+  ],
+  [
+   0.2575,
+   0.26,
+   0.2583
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S1_base"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 140,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_down_000_part.001",
+    "Port_left_000_part.001",
+    "R4B_RoundCorner_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 199,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_down_000_part.001",
+    "Port_left_000_part.001",
+    "R4B_RoundCorner_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_RoundCorner_34front.jpg"
+ ],
+ "files": {
+  "R4B_RoundCorner.blend": {
+   "sha256": "6c27e89dc8bef7f6cc7349eab483d5c942a97b0ac35df11e44329d5581a15390",
+   "bytes": 97793
+  },
+  "R4B_RoundCorner.fbx": {
+   "sha256": "bcf2baa57abb47c09082f29666c11ae93978dda4a95d80d2e88adefd677e84eb",
+   "bytes": 29052
+  },
+  "R4B_RoundCorner.glb": {
+   "sha256": "d41969738e61e96402f702f637927f9369c4f8a14f27a0460eddd226461419cb",
+   "bytes": 9916
+  },
+  "R4B_RoundCorner_colliders.glb": {
+   "sha256": "5202300a7a713779227f6a756275d79592683fa36e11d436e8d2c1b41232052d",
+   "bytes": 8680
+  }
+ },
+ "seconds": 3.0,
+ "blender": "5.3.0",
+ "s7_style": "S7 01 Clean Futuristic",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

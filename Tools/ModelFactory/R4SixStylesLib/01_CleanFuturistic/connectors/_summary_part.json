@@ -1,0 +1,37 @@
+{
+ "R4C_ROD_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  3392
+ ],
+ "R4C_ROD_LONG": [
+  "BLENDER_PASS",
+  [],
+  4904
+ ],
+ "R4C_ROD_ARC_SHORT": [
+  "BLENDER_PASS",
+  [],
+  3194
+ ],
+ "R4C_ROD_DIAG_2D_SHORT": [
+  "BLENDER_PASS",
+  [],
+  4500
+ ],
+ "R4C_STRUT_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  9252
+ ],
+ "R4C_STRUT_LONG": [
+  "BLENDER_PASS",
+  [],
+  11004
+ ],
+ "R4C_STRUT_CROSS": [
+  "BLENDER_PASS",
+  [],
+  18656
+ ]
+}

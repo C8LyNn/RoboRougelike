@@ -1,0 +1,172 @@
+{
+ "id": "R4B_HexColumn",
+ "block_kind": "HexColumn",
+ "description": "1x1x1 hexagonal column (axis up)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "hexagonal column (vertex on +-X, flats 0.225 m from the axis); ports on the end faces only",
+ "contact_mask_local_anchor": 12,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.0,
+    0.26
+   ],
+   "half": [
+    0.3,
+    0.3
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.0,
+    -0.26
+   ],
+   "half": [
+    0.3,
+    0.3
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_HexColumn",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 598,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.2567,
+   -0.2252,
+   -0.26
+  ],
+  [
+   0.2567,
+   0.2252,
+   0.26
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S1_base",
+  "S1_groove"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 301,
+   "empties": [
+    "Port_down_000_part.001",
+    "Port_up_000_part.001",
+    "R4B_HexColumn_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 738,
+   "empties": [
+    "Port_down_000_part.001",
+    "Port_up_000_part.001",
+    "R4B_HexColumn_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_HexColumn_34front.jpg"
+ ],
+ "files": {
+  "R4B_HexColumn.blend": {
+   "sha256": "bae3390594a6932ba2a435e52ddfbecb5712c0b67c32d430985e7924a1d5b834",
+   "bytes": 105654
+  },
+  "R4B_HexColumn.fbx": {
+   "sha256": "05e57641a8c8aab61f74317fca97f1b5a5d0575021a84c6ac4c3efcb28929c01",
+   "bytes": 36940
+  },
+  "R4B_HexColumn.glb": {
+   "sha256": "0de378244a073b6dceedfd852e973136f46514f895f368e5889bfcec900c77b7",
+   "bytes": 29800
+  },
+  "R4B_HexColumn_colliders.glb": {
+   "sha256": "8179c2fc8ac18c9906429f57832fcede5c880097b2710463d00661467af2ea1f",
+   "bytes": 2116
+  }
+ },
+ "seconds": 1.2,
+ "blender": "5.3.0",
+ "s7_style": "S7 01 Clean Futuristic",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

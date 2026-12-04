@@ -1,0 +1,52 @@
+{
+ "R4B_CornerWedge": [
+  "BLENDER_PASS",
+  [],
+  328
+ ],
+ "R4B_RoundEdge": [
+  "BLENDER_PASS",
+  [],
+  596
+ ],
+ "R4B_HalfWedge": [
+  "BLENDER_PASS",
+  [],
+  280
+ ],
+ "R4B_Cylinder": [
+  "BLENDER_PASS",
+  [],
+  1844
+ ],
+ "R4B_LongWedge": [
+  "BLENDER_PASS",
+  [],
+  452
+ ],
+ "R4B_Plate2x2": [
+  "BLENDER_PASS",
+  [],
+  312
+ ],
+ "R4B_TrussCube": [
+  "BLENDER_PASS",
+  [],
+  2392
+ ],
+ "R4B_Arch": [
+  "BLENDER_PASS",
+  [],
+  968
+ ],
+ "R4B_Step": [
+  "BLENDER_PASS",
+  [],
+  576
+ ],
+ "R4B_BigCube2": [
+  "BLENDER_PASS",
+  [],
+  2532
+ ]
+}
