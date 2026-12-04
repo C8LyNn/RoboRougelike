@@ -1,0 +1,1129 @@
+{
+ "id": "R4M_MagneticGrapple",
+ "kind": "R3PartKind.MagneticGrapple",
+ "game_name": "Hak magnetyczny (MOV006)",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:19:10",
+ "failures": [],
+ "notes": [
+  "Cable object is a visual stretched along file +Z; no rope physics or new grapple mechanic.",
+  "S7 style library variant: S7 04 Gritty Industrial (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_MagneticGrapple_Housing",
+   "verts": 1491,
+   "triangles": 2954,
+   "shells": 9,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.039048,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.005,
+    0.005,
+    0.994,
+    0.995
+   ],
+   "materials": [
+    "S4_base",
+    "S4_bare",
+    "S4_dark",
+    "S4_plate",
+    "S4_metal",
+    "S4_olive",
+    "S4_groove",
+    "S4_rust",
+    "S4_team",
+    "S4_hazard",
+    "S4_glow",
+    "S4_primer",
+    "S4_alt"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_MagneticGrapple_Spool",
+   "verts": 1228,
+   "triangles": 2452,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.001336,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.948
+   ],
+   "materials": [
+    "S4_dark",
+    "S4_alt",
+    "S4_bare",
+    "S4_primer",
+    "S4_metal",
+    "S4_groove",
+    "S4_rust",
+    "S4_team"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_MagneticGrapple_Head",
+   "verts": 932,
+   "triangles": 1860,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000802,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.972
+   ],
+   "materials": [
+    "S4_dark",
+    "S4_heat",
+    "S4_metal",
+    "S4_team",
+    "S4_base"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_MagneticGrapple_Claw_1",
+   "verts": 56,
+   "triangles": 108,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 3.8e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.892
+   ],
+   "materials": [
+    "S4_metal",
+    "S4_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_MagneticGrapple_Claw_2",
+   "verts": 56,
+   "triangles": 108,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 3.8e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.892
+   ],
+   "materials": [
+    "S4_metal",
+    "S4_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_MagneticGrapple_Claw_3",
+   "verts": 56,
+   "triangles": 108,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 3.8e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.892
+   ],
+   "materials": [
+    "S4_metal",
+    "S4_dark"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [
+  {
+   "object": "Grapple_MagnetGlow",
+   "verts": 64,
+   "triangles": 124,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 2.4e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.548,
+    0.999
+   ],
+   "materials": [
+    "S4_glow"
+   ],
+   "ok": true
+  }
+ ],
+ "triangles_total": 7590,
+ "triangles_fx": 124,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S4_dark": 0.4275,
+   "S4_base": 0.1192,
+   "S4_alt": 0.1001,
+   "S4_groove": 0.0793,
+   "S4_metal": 0.0775,
+   "S4_primer": 0.0658,
+   "S4_team": 0.0362,
+   "S4_bare": 0.0344,
+   "S4_olive": 0.0215,
+   "S4_glow": 0.0191,
+   "S4_hazard": 0.0084,
+   "S4_rust": 0.0061,
+   "S4_heat": 0.005
+  },
+  "family_share": {
+   "style_alt": 0.1001,
+   "style_bare": 0.0344,
+   "style_base": 0.1192,
+   "style_dark": 0.4275,
+   "style_glow": 0.0191,
+   "style_groove": 0.0793,
+   "style_hazard": 0.0084,
+   "style_heat": 0.005,
+   "style_metal": 0.0775,
+   "style_olive": 0.0215,
+   "style_primer": 0.0658,
+   "style_rust": 0.0061,
+   "style_team": 0.0362
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_MagneticGrapple_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "ClawHinge_1": {
+   "position_file": [
+    0.0,
+    0.084,
+    0.374
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_MagneticGrapple_Head"
+  },
+  "ClawHinge_2": {
+   "position_file": [
+    -0.07275,
+    -0.042,
+    0.374
+   ],
+   "forward_file": [
+    -0.866,
+    -0.5,
+    -0.0
+   ],
+   "parent": "R4M_MagneticGrapple_Head"
+  },
+  "ClawHinge_3": {
+   "position_file": [
+    0.07275,
+    -0.042,
+    0.374
+   ],
+   "forward_file": [
+    0.866,
+    -0.5,
+    -0.0
+   ],
+   "parent": "R4M_MagneticGrapple_Head"
+  },
+  "Socket_Mount": {
+   "position_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_MagneticGrapple_ROOT"
+  },
+  "Grapple_Muzzle": {
+   "position_file": [
+    0.0,
+    0.0,
+    0.362
+   ],
+   "forward_file": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "parent": "R4M_MagneticGrapple_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.266,
+    -0.15,
+    -0.2563
+   ],
+   [
+    0.2563,
+    0.26,
+    0.4631
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.258,
+    -0.15,
+    -0.2563
+   ],
+   [
+    0.2563,
+    0.26,
+    0.358
+   ]
+  ],
+  "housing_inside_mount_cell": false,
+  "housing_policy": "launch tube reaches 0.36 m forward (runtime grapple cylinder ends 0.416 m forward)",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.266,
+     -0.15,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.26,
+     1.3834
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     3
+    ]
+   ],
+   "neighbour_cells_entered": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     3
+    ]
+   ],
+   "frames": 81
+  },
+  "ground_contact": {
+   "note": "no ground contact (front device)"
+  },
+  "collision_envelope": {
+   "runtime": "Unity cylinder d 0.338, length 0.208 along Z, centre (0,0,+0.312)",
+   "front_end_file_z": 0.416,
+   "runtime_front_end_file_z": 0.416,
+   "shot_length_m": 0.9,
+   "launch_dir_file": [
+    0,
+    0,
+    1
+   ],
+   "front_dev_mm": 0.0,
+   "PASS": true
+  },
+  "clearance_min_mm": {
+   "R4M_MagneticGrapple_Spool|R4M_MagneticGrapple_Housing": 1.22,
+   "R4M_MagneticGrapple_Head|R4M_MagneticGrapple_Housing": 8.0
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.2563,
+     -0.15,
+     -0.2563
+    ],
+    [
+     0.266,
+     0.26,
+     0.4631
+    ]
+   ],
+   "socket_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    -0.0,
+    0.26,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_MagneticGrapple_Housing": {
+    "shells": 9,
+    "isolated": 0
+   },
+   "R4M_MagneticGrapple_Spool": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_MagneticGrapple_Head": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_MagneticGrapple_Claw_1": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_MagneticGrapple_Claw_2": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_MagneticGrapple_Claw_3": {
+    "shells": 1,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_MagneticGrapple_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "ClawHinge_1": {
+    "position": [
+     0.0,
+     0.084,
+     0.374
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "ClawHinge_2": {
+    "position": [
+     -0.07275,
+     -0.042,
+     0.374
+    ],
+    "z_axis": [
+     -0.866,
+     -0.5,
+     -0.0
+    ]
+   },
+   "ClawHinge_3": {
+    "position": [
+     0.07275,
+     -0.042,
+     0.374
+    ],
+    "z_axis": [
+     0.866,
+     -0.5,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     0.0,
+     0.26,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Grapple_Muzzle": {
+    "position": [
+     0.0,
+     0.0,
+     0.362
+    ],
+    "z_axis": [
+     0.0,
+     -0.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 81,
+  "pairs": [
+   [
+    "R4M_MagneticGrapple_Spool",
+    "R4M_MagneticGrapple_Housing"
+   ],
+   [
+    "R4M_MagneticGrapple_Head",
+    "R4M_MagneticGrapple_Housing"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_1",
+    "R4M_MagneticGrapple_Housing"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_2",
+    "R4M_MagneticGrapple_Housing"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_3",
+    "R4M_MagneticGrapple_Housing"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_1",
+    "R4M_MagneticGrapple_Head"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_2",
+    "R4M_MagneticGrapple_Head"
+   ],
+   [
+    "R4M_MagneticGrapple_Claw_3",
+    "R4M_MagneticGrapple_Head"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_MagneticGrapple_34front.jpg",
+  "R4M_MagneticGrapple_HERO_eevee.jpg",
+  "R4M_MagneticGrapple_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_MagneticGrapple_sil_side.png",
+  "R4M_MagneticGrapple_sil_front.png",
+  "R4M_MagneticGrapple_sil_top.png",
+  "R4M_MagneticGrapple_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_MagneticGrapple_LOD1.fbx",
+  "triangles": 3794,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   32,
+   37,
+   39,
+   44,
+   49,
+   51,
+   66,
+   81
+  ],
+  "worst": {
+   "pos_mm": 0.0002,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0003,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "32": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "37": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "39": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "44": {
+    "pos_mm": 0.0002,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0003,
+    "missing": [],
+    "parent_bad": []
+   },
+   "49": {
+    "pos_mm": 0.0002,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0003,
+    "missing": [],
+    "parent_bad": []
+   },
+   "51": {
+    "pos_mm": 0.0002,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0003,
+    "missing": [],
+    "parent_bad": []
+   },
+   "66": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "81": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_MagneticGrapple_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_MagneticGrapple_Housing": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   },
+   "R4M_MagneticGrapple_Spool": {
+    "loc": [
+     0.0,
+     0.04,
+     -0.04
+    ],
+    "rot_deg": [
+     720.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   },
+   "R4M_MagneticGrapple_Head": {
+    "loc": [
+     0.0,
+     -0.364,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   },
+   "ClawHinge_1": {
+    "loc": [
+     0.0,
+     -0.01,
+     0.084
+    ],
+    "rot_deg": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_Head"
+   },
+   "ClawHinge_2": {
+    "loc": [
+     -0.07275,
+     -0.01,
+     -0.042
+    ],
+    "rot_deg": [
+     -0.0,
+     -120.0,
+     -0.0
+    ],
+    "parent": "R4M_MagneticGrapple_Head"
+   },
+   "ClawHinge_3": {
+    "loc": [
+     0.07275,
+     -0.01,
+     -0.042
+    ],
+    "rot_deg": [
+     -0.0,
+     120.0,
+     -0.0
+    ],
+    "parent": "R4M_MagneticGrapple_Head"
+   },
+   "R4M_MagneticGrapple_Claw_1": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "ClawHinge_1"
+   },
+   "R4M_MagneticGrapple_Claw_2": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "ClawHinge_2"
+   },
+   "R4M_MagneticGrapple_Claw_3": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "ClawHinge_3"
+   },
+   "R4M_MagneticGrapple_Cable": {
+    "loc": [
+     0.0,
+     -0.3,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   },
+   "Grapple_MagnetGlow": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_Head"
+   },
+   "Socket_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   },
+   "Grapple_Muzzle": {
+    "loc": [
+     0.0,
+     -0.362,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_MagneticGrapple_ROOT"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 7,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_MagneticGrapple.blend": {
+   "sha256": "e439ea24ac0ef2b03d62c9c0fbdc0567251b3f869619129c2305c591a876836f",
+   "bytes": 1565569
+  },
+  "R4M_MagneticGrapple.fbx": {
+   "sha256": "003453296730d53744f2ee617594cdf37f01a0053be309a383b9a8dae1a59d11",
+   "bytes": 439596
+  },
+  "R4M_MagneticGrapple.glb": {
+   "sha256": "78ecdb68409001636bdbad29550df875b0f32f64aa6c01d2a039f7720e956967",
+   "bytes": 382216
+  },
+  "R4M_MagneticGrapple_LOD1.fbx": {
+   "sha256": "6942369b101877d9d2107d49c7981cf39c1b5c21c41fe2f920339bb08a4c31bc",
+   "bytes": 196588
+  },
+  "R4M_MagneticGrapple_colliders.glb": {
+   "sha256": "f8da0d5089fd21a22732d81bdc2410b787ae81c724dd92e99c40c86e0d9fe0f2",
+   "bytes": 370936
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 6.9,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

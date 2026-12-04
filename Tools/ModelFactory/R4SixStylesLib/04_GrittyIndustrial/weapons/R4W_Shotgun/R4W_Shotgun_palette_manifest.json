@@ -1,0 +1,191 @@
+{
+ "id": "R4W_Shotgun",
+ "source": "R41_Turret_v6.1 locked palette (values read from the real FBX by r4_style_probe.py)",
+ "four_dominant_families": {
+  "1_dark_gunmetal": [
+   "Armor_Dark",
+   "Armor_Gunmetal"
+  ],
+  "2_light_steel": [
+   "Armor_Plate_Light",
+   "Steel_Light"
+  ],
+  "3_team_red": [
+   "TeamColor_Red"
+  ],
+  "4_hazard_yellow": [
+   "Hazard_Yellow"
+  ]
+ },
+ "technical_slots": [
+  "Energy_Hot",
+  "Barrel_Heat",
+  "Sensor_Eye_Red",
+  "Muzzle_Flash"
+ ],
+ "materials_used": {
+  "S4_alt": {
+   "rgb": [
+    0.125,
+    0.036,
+    0.026
+   ],
+   "metal": 0.3,
+   "rough": 0.86
+  },
+  "S4_bare": {
+   "rgb": [
+    0.34,
+    0.32,
+    0.3
+   ],
+   "metal": 1.0,
+   "rough": 0.42
+  },
+  "S4_base": {
+   "rgb": [
+    0.185,
+    0.042,
+    0.028
+   ],
+   "metal": 0.3,
+   "rough": 0.8
+  },
+  "S4_dark": {
+   "rgb": [
+    0.016,
+    0.014,
+    0.012
+   ],
+   "metal": 0.6,
+   "rough": 0.82
+  },
+  "S4_eye": {
+   "rgb": [
+    1.0,
+    0.45,
+    0.05
+   ],
+   "metal": 0.0,
+   "rough": 0.2,
+   "emit": [
+    1.0,
+    0.45,
+    0.05
+   ],
+   "estr": 8.0
+  },
+  "S4_flash": {
+   "rgb": [
+    1.0,
+    0.62,
+    0.15
+   ],
+   "metal": 0.0,
+   "rough": 0.3,
+   "emit": [
+    1.0,
+    0.62,
+    0.15
+   ],
+   "estr": 12.0
+  },
+  "S4_glow": {
+   "rgb": [
+    1.0,
+    0.36,
+    0.03
+   ],
+   "metal": 0.0,
+   "rough": 0.3,
+   "emit": [
+    1.0,
+    0.36,
+    0.03
+   ],
+   "estr": 2.5
+  },
+  "S4_groove": {
+   "rgb": [
+    0.03,
+    0.022,
+    0.016
+   ],
+   "metal": 0.4,
+   "rough": 0.9
+  },
+  "S4_hazard": {
+   "rgb": [
+    0.42,
+    0.27,
+    0.04
+   ],
+   "metal": 0.2,
+   "rough": 0.7
+  },
+  "S4_heat": {
+   "rgb": [
+    0.15,
+    0.09,
+    0.05
+   ],
+   "metal": 0.9,
+   "rough": 0.45
+  },
+  "S4_metal": {
+   "rgb": [
+    0.105,
+    0.098,
+    0.09
+   ],
+   "metal": 1.0,
+   "rough": 0.55
+  },
+  "S4_olive": {
+   "rgb": [
+    0.105,
+    0.112,
+    0.036
+   ],
+   "metal": 0.3,
+   "rough": 0.74
+  },
+  "S4_plate": {
+   "rgb": [
+    0.165,
+    0.15,
+    0.12
+   ],
+   "metal": 0.35,
+   "rough": 0.75
+  },
+  "S4_primer": {
+   "rgb": [
+    0.2,
+    0.195,
+    0.175
+   ],
+   "metal": 0.3,
+   "rough": 0.7
+  },
+  "S4_rust": {
+   "rgb": [
+    0.06,
+    0.028,
+    0.014
+   ],
+   "metal": 0.1,
+   "rough": 0.92
+  },
+  "S4_team": {
+   "rgb": [
+    0.42,
+    0.39,
+    0.33
+   ],
+   "metal": 0.2,
+   "rough": 0.7
+  }
+ },
+ "team_colour_note": "TeamColor_Red is the only per-team tint slot (as R41)."
+}
