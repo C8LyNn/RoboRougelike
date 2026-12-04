@@ -1,0 +1,275 @@
+{
+ "id": "R4B_Arch",
+ "block_kind": "Arch",
+ "description": "1x1x1 arch (tunnel under the block)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "arch: semicircular tunnel r 0.17 m along Y under the block; mounts from the top (Socket_Mount on the up face)",
+ "contact_mask_local_anchor": 55,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "forward",
+   "kind": "partial",
+   "center": [
+    0.0,
+    -0.26,
+    0.085
+   ],
+   "half": [
+    0.45,
+    0.15
+   ],
+   "offset": [
+    0.0,
+    0.1545
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.26,
+    0.085
+   ],
+   "half": [
+    0.45,
+    0.15
+   ],
+   "offset": [
+    0.0,
+    0.1545
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "up",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "forward",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Arch",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1430,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S4_alt",
+  "S4_bare",
+  "S4_base",
+  "S4_groove",
+  "S4_olive",
+  "S4_primer"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 717,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_forward_000_part.001",
+    "Port_left_000.001",
+    "Port_right_000.001",
+    "Port_up_000.001",
+    "R4B_Arch_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 1938,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_forward_000_part.001",
+    "Port_left_000.001",
+    "Port_right_000.001",
+    "Port_up_000.001",
+    "R4B_Arch_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Arch_34front.jpg"
+ ],
+ "files": {
+  "R4B_Arch.blend": {
+   "sha256": "83b2fb6d31d960b117fcc372e7180c460e670e01c1735cb78f4517ebdf682544",
+   "bytes": 134978
+  },
+  "R4B_Arch.fbx": {
+   "sha256": "92ed425b6c77597213ce6b2f4bf9046d0573d736b41292b77442891abcfc384a",
+   "bytes": 71788
+  },
+  "R4B_Arch.glb": {
+   "sha256": "c24d17525515301859a4e2650315a1c83c94dcf126c7ce56df0055334773960e",
+   "bytes": 77316
+  },
+  "R4B_Arch_colliders.glb": {
+   "sha256": "7e64b6a012c172eedbb686dfdaf0a07e30e2532ef1fecb095a208a1924ba4fb3",
+   "bytes": 4200
+  }
+ },
+ "seconds": 14.1,
+ "blender": "5.3.0",
+ "s7_style": "S7 04 Gritty Industrial",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

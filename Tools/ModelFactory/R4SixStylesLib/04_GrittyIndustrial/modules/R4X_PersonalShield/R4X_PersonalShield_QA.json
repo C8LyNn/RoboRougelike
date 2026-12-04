@@ -1,0 +1,207 @@
+{
+ "id": "R4X_PersonalShield",
+ "module": "PersonalShield",
+ "catalog_number": 28,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Tarcza osobista",
+ "function_pl": "Tarcza energetyczna wokol calego robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_PersonalShield_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2224,
+   "vertices": 1136,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_PersonalShield_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 842,
+  "vertices": 429,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2224,
+ "triangles_lod1": 842,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.215
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_cyan",
+  "S4_groove",
+  "S4_olive",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2224,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_cyan",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2224,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_cyan",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_PersonalShield_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_PersonalShield.blend": {
+   "sha256": "2c05ca4bdcbb1f4e51209ef73ba87f71ef2066d07e7ef0dddff51a1f0eb2ad3e",
+   "bytes": 140326
+  },
+  "R4X_PersonalShield.fbx": {
+   "sha256": "1f25ccfd66d2c6f02e4d4e3529c7dc8d752398a3332743135cf78853e2b82ed3",
+   "bytes": 66188
+  },
+  "R4X_PersonalShield.glb": {
+   "sha256": "5f88461097c9c412d8b4778e6cfdcbf022f789a21595ecfb85068f761f3dfb3a",
+   "bytes": 93880
+  },
+  "R4X_PersonalShield_LOD1.fbx": {
+   "sha256": "4c5960211d9783c3ca3b2952e3f5f6836f347d74d5cc88a0f0bd82af524773b4",
+   "bytes": 38092
+  },
+  "R4X_PersonalShield_LOD1.glb": {
+   "sha256": "a59efa1fbc9820459ee91680695c5e1464328a444e7211603886b021760898b3",
+   "bytes": 46296
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

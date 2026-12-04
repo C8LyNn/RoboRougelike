@@ -1,0 +1,250 @@
+{
+ "id": "R4X_Radar",
+ "module": "Radar",
+ "catalog_number": 44,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Radar",
+ "function_pl": "Wykrywa wrogow w duzym zasiegu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Radar_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 500,
+   "vertices": 272,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_Radar_Dish",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 604,
+   "vertices": 316,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Radar_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 528,
+  "vertices": 284,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1104,
+ "triangles_lod1": 528,
+ "shells": 18,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2378
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Dish": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Dish"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_green",
+  "S4_groove",
+  "S4_metal",
+  "S4_plate",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1104,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_plate",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1104,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_plate",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Radar_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Radar.blend": {
+   "sha256": "5e2857048623431e7b15b5e9aed8e9d0096ba92643d7e2f35ca6cc94732cc7a1",
+   "bytes": 121705
+  },
+  "R4X_Radar.fbx": {
+   "sha256": "a9c6556c61b6a5c42a489a13cc8913afc1de4fc4edf7803722eb5b1c3556595a",
+   "bytes": 95356
+  },
+  "R4X_Radar.glb": {
+   "sha256": "3dadee285e617146c1bbea48add4fe0c8cc1076f28d21e9945f196393beee68a",
+   "bytes": 69696
+  },
+  "R4X_Radar_LOD1.fbx": {
+   "sha256": "e3b6cd768f98d252139e04cca2b262f8053b6dac69579f2c5659f2e85c069907",
+   "bytes": 35516
+  },
+  "R4X_Radar_LOD1.glb": {
+   "sha256": "9330597fbcb0bc2fdef0f957d4c99950dea1c359cdfc4b8feffef63cafc0db39",
+   "bytes": 37532
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

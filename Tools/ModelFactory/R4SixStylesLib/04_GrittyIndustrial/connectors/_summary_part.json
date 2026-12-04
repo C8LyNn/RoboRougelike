@@ -1,0 +1,22 @@
+{
+ "R4C_STRUT_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  7894
+ ],
+ "R4C_STRUT_LONG": [
+  "BLENDER_PASS",
+  [],
+  9644
+ ],
+ "R4C_STRUT_CROSS": [
+  "BLENDER_PASS",
+  [],
+  16018
+ ],
+ "R4C_STRUT_RAMP": [
+  "BLENDER_PASS",
+  [],
+  12668
+ ]
+}

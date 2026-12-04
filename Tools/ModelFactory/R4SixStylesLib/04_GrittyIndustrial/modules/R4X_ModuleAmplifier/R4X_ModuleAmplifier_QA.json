@@ -1,0 +1,277 @@
+{
+ "id": "R4X_ModuleAmplifier",
+ "module": "ModuleAmplifier",
+ "catalog_number": 42,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wzmacniacz modulow",
+ "function_pl": "Pasywnie wzmacnia dzialanie sasiednich modulow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "forward",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.118,
+    0.118
+   ],
+   "offset": [
+    0.0,
+    -0.2
+   ]
+  },
+  {
+   "dir": "back",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.118,
+    0.118
+   ],
+   "offset": [
+    0.0,
+    -0.2
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 3,
+ "contact_mask_local_proposal": 56,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "forward",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "forward",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ModuleAmplifier_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2364,
+   "vertices": 1332,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ModuleAmplifier_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 484,
+  "vertices": 264,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2364,
+ "triangles_lod1": 484,
+ "shells": 75,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.252
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_glow_cyan",
+  "S4_groove",
+  "S4_olive",
+  "S4_plate",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2364,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_glow_cyan",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2364,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_glow_cyan",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ModuleAmplifier_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ModuleAmplifier.blend": {
+   "sha256": "6ac318a490178cbee33dfc563ced4019dd4d56a599539b36f10df82252303d04",
+   "bytes": 140256
+  },
+  "R4X_ModuleAmplifier.fbx": {
+   "sha256": "7ccb1004174bdd0524519aadc0c6b9a4bd71c45d43ccd0da2ddb7cdd7e012be6",
+   "bytes": 67772
+  },
+  "R4X_ModuleAmplifier.glb": {
+   "sha256": "bb7f10bc2b4f1b7700fabbe05c1df2981ac8f5f606d48e7b9385df1cde3f2a86",
+   "bytes": 154136
+  },
+  "R4X_ModuleAmplifier_LOD1.fbx": {
+   "sha256": "1ddf07b8979695467a6ffee7dfefb151eaef7e1668d5c6e350c4ce41488c041f",
+   "bytes": 26732
+  },
+  "R4X_ModuleAmplifier_LOD1.glb": {
+   "sha256": "38d943e3115b4ff086833a461cf987c9101b9bd1912ef2bff6bb5203831c4a20",
+   "bytes": 41136
+  }
+ },
+ "seconds": 1.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

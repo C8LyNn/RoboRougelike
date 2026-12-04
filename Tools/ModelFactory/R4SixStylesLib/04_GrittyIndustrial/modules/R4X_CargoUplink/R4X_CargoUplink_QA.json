@@ -1,0 +1,216 @@
+{
+ "id": "R4X_CargoUplink",
+ "module": "CargoUplink",
+ "catalog_number": 36,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Lacze ladunkowe",
+ "function_pl": "Przesyla zebrany ladunek do bazy.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_CargoUplink_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2200,
+   "vertices": 1238,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_CargoUplink_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 400,
+  "vertices": 218,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2200,
+ "triangles_lod1": 400,
+ "shells": 69,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_alt",
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_green",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_plate",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2200,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2200,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_CargoUplink_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_CargoUplink.blend": {
+   "sha256": "f4d54b50cf351f5ec2fcaa195e2be5d455dddd0a28a9398a753db9c8b08bf6a9",
+   "bytes": 139908
+  },
+  "R4X_CargoUplink.fbx": {
+   "sha256": "3176b0d8d4aa5f12b81425240d5f3da86d279103af8755bfb88a7e91a5b113d6",
+   "bytes": 68076
+  },
+  "R4X_CargoUplink.glb": {
+   "sha256": "ac463bd4835252953d0e9b87fd483ff47eb836a06d8115d5db3a890fd3dd58e4",
+   "bytes": 140008
+  },
+  "R4X_CargoUplink_LOD1.fbx": {
+   "sha256": "906c0f5d4beabac1453f0170bf1cfeef08e717ae36ff176d6ceac94f2f497f70",
+   "bytes": 29372
+  },
+  "R4X_CargoUplink_LOD1.glb": {
+   "sha256": "cb291b5d5af5deb1c96effdf55dbde8442dec7d9f158304f3d748d28f9e41211",
+   "bytes": 34772
+  }
+ },
+ "seconds": 19.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

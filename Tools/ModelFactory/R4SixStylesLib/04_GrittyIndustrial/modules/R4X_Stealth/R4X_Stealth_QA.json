@@ -1,0 +1,198 @@
+{
+ "id": "R4X_Stealth",
+ "module": "Stealth",
+ "catalog_number": 25,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Kamuflaz",
+ "function_pl": "Aktywnie ukrywa robota przed wykryciem.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Stealth_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 364,
+   "vertices": 196,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Stealth_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 340,
+  "vertices": 184,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 364,
+ "triangles_lod1": 340,
+ "shells": 7,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.206
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_glow_violet",
+  "S4_groove"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 364,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_glow_violet",
+    "S4_groove"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 364,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_glow_violet",
+    "S4_groove"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Stealth_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Stealth.blend": {
+   "sha256": "51c14b0ff746fc52ba4a9fa69ebdfe6ee9a6c91d5f3d898589d6d19847ba2e30",
+   "bytes": 98585
+  },
+  "R4X_Stealth.fbx": {
+   "sha256": "e6a78fce99a64f723e63014bf1d7f95dae45dc9d439dc3a8e57ff9a0bc72ba81",
+   "bytes": 27772
+  },
+  "R4X_Stealth.glb": {
+   "sha256": "610616910bcada0656d54cd131c6071c7f7fa0ae5a00fa965c901181cf92017e",
+   "bytes": 31484
+  },
+  "R4X_Stealth_LOD1.fbx": {
+   "sha256": "b3c02435c915b88b1b58bc8ad8b7f700ddaa7f7ef20facbf26907de5c74cd1ab",
+   "bytes": 24636
+  },
+  "R4X_Stealth_LOD1.glb": {
+   "sha256": "e546ccd06ebd8c19e55ee31b76169e4a791289b6f688cecddb40976eb7e0663f",
+   "bytes": 28696
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
