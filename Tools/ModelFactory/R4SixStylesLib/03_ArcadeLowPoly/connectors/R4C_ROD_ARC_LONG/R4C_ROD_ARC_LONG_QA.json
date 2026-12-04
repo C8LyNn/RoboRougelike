@@ -1,0 +1,251 @@
+{
+ "id": "R4C_ROD_ARC_LONG",
+ "part_id": "ROD_ARC_LONG",
+ "family": "rod",
+ "description": "quarter-arc rod, 3x3 (radius 2 cells)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "occupied_cells_unity": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "role": "node"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "role": "span"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    1
+   ],
+   "role": "span"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    2
+   ],
+   "role": "span"
+  },
+  {
+   "cell": [
+    2,
+    0,
+    2
+   ],
+   "role": "node"
+  }
+ ],
+ "occupied_geometric": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   2
+  ],
+  [
+   2,
+   0,
+   2
+  ]
+ ],
+ "occupancy_consistent": true,
+ "nodes": {
+  "A": [
+   0,
+   0,
+   0
+  ],
+  "B": [
+   2,
+   0,
+   2
+  ]
+ },
+ "members": [
+  {
+   "id": "M0",
+   "from_node": "A",
+   "to_node": "B",
+   "kind": "arc",
+   "length_m": 1.7279,
+   "carries_ports": false
+  }
+ ],
+ "ports": [
+  {
+   "id": "P_A_back",
+   "node": "A",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    0.0,
+    0.0,
+    -0.26
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "P_B_right",
+   "node": "B",
+   "cell": [
+    2,
+    0,
+    2
+   ],
+   "dir": "right",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    1.36,
+    0.0,
+    1.1
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "sockets": {
+  "Socket_Start": "P_A_back",
+  "Socket_End": "P_B_right"
+ },
+ "port_contact_test": [
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_A_back",
+   "kind": "rod_mini",
+   "PASS": true
+  },
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_B_right",
+   "kind": "rod_mini",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4C_ROD_ARC_LONG",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 2380,
+  "shells": 1,
+  "uv": true,
+  "ok": true
+ },
+ "triangle_budget": 14000,
+ "bounds_unity_m": [
+  [
+   -0.1166,
+   -0.115,
+   -0.26
+  ],
+  [
+   1.36,
+   0.1166,
+   1.2166
+  ]
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_hazard",
+  "S3_metal",
+  "S3_plate",
+  "S3_team"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0002,
+   "verts": 1192,
+   "empties": 7
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 4125,
+   "empties": 7
+  }
+ },
+ "renders": [
+  "R4C_ROD_ARC_LONG_34front.jpg"
+ ],
+ "files": {
+  "R4C_ROD_ARC_LONG.blend": {
+   "sha256": "2213da4ed87885064b0353e922c8645b01d66f5463406847e3996129b1c1151b",
+   "bytes": 166532
+  },
+  "R4C_ROD_ARC_LONG.fbx": {
+   "sha256": "74018b3da2e7368e660feae307b90473dd58c468c3234db1c586b604abefdc05",
+   "bytes": 99628
+  },
+  "R4C_ROD_ARC_LONG.glb": {
+   "sha256": "da1f7cb697da7fe0d42c1238f9cbf19bb3efa1e66ce0b4f097d98bfd7796aa2c",
+   "bytes": 152932
+  },
+  "R4C_ROD_ARC_LONG_colliders.glb": {
+   "sha256": "8e862c2b33164f437b34c2b66d9a6bb3fe329ef8ae11f89a6b41acaa8c22c5a7",
+   "bytes": 14868
+  }
+ },
+ "colliders": {
+  "file": "R4C_ROD_ARC_LONG_colliders.glb",
+  "pieces": 11
+ },
+ "seconds": 6.9,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

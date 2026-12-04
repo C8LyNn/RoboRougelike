@@ -1,0 +1,185 @@
+{
+ "id": "R4E_EnvFuelTank",
+ "module": "EnvFuelTank",
+ "catalog_number": 910,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Zbiornik paliwa",
+ "function_pl": "Pionowy zbiornik (dekoracja przemyslowa, 1x1x2).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvFuelTank_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1052,
+   "vertices": 532,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvFuelTank_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 404,
+  "vertices": 208,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1052,
+ "triangles_lod1": 404,
+ "shells": 5,
+ "bounds_m": [
+  [
+   -0.258,
+   -0.258,
+   0.0
+  ],
+  [
+   0.258,
+   0.258,
+   1.1
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   1.1
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_amber",
+  "S5_ink",
+  "S5_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 1052,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_amber",
+    "S5_ink",
+    "S5_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1052,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_amber",
+    "S5_ink",
+    "S5_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvFuelTank_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvFuelTank.blend": {
+   "sha256": "2a6ec1812487eca4f6fb8e850303be039c586eb1e70ae739245aab8424c1e4c5",
+   "bytes": 120609
+  },
+  "R4E_EnvFuelTank.fbx": {
+   "sha256": "1877cb3103386025464e412441810a243489ae8491233ea27d64e41b8225060f",
+   "bytes": 65004
+  },
+  "R4E_EnvFuelTank.glb": {
+   "sha256": "7281c3fa0f5d923107577e1fccd98fd3a59fab608509981baca0a272c187acf0",
+   "bytes": 82640
+  },
+  "R4E_EnvFuelTank_LOD1.fbx": {
+   "sha256": "b3462b0f4532343cf6541d5c497a3de1449d6eb6b537e40a129e93d6f9faf8e8",
+   "bytes": 28748
+  },
+  "R4E_EnvFuelTank_LOD1.glb": {
+   "sha256": "e53679bc1cc41972c2cf551dcf7b0ded2d3df8a3563b29f8bfc01e4f2b855cc4",
+   "bytes": 27124
+  }
+ },
+ "seconds": 1.5,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4E_EnvFuelTank_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1052,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

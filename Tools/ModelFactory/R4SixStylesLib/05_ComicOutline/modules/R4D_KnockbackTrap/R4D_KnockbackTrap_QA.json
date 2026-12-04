@@ -1,0 +1,230 @@
+{
+ "id": "R4D_KnockbackTrap",
+ "module": "KnockbackTrap",
+ "catalog_number": 103,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka odrzucajaca",
+ "function_pl": "Odrzuca wrogow, ktorzy na nia wjada.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_KnockbackTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 572,
+   "vertices": 298,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_KnockbackTrap_Plate",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 152,
+   "vertices": 84,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_KnockbackTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 724,
+ "triangles_lod1": 452,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.24,
+   -0.24,
+   0.0
+  ],
+  [
+   0.24,
+   0.24,
+   0.156
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Plate": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.06,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Plate"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_amber",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 724,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_amber",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 724,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_amber",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_KnockbackTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_KnockbackTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_KnockbackTrap.blend": {
+   "sha256": "afb5411e7f07cb33469f7f30e6cb1d97b3a0af06acb304a4789d53f8a04af3c5",
+   "bytes": 114947
+  },
+  "R4D_KnockbackTrap.fbx": {
+   "sha256": "be8be9b73900f15a4ba292cadb0247daf9f094a8d78a305e80a576278d5fe99a",
+   "bytes": 100476
+  },
+  "R4D_KnockbackTrap.glb": {
+   "sha256": "fa26ba9ddb73ffe7ecf9570c1be5d827ed28ff447182de0567741b96e689f151",
+   "bytes": 78812
+  },
+  "R4D_KnockbackTrap_LOD1.fbx": {
+   "sha256": "63bc347a9915bc7141500ee0215356e94ad8353e3dc4a3117f9e81bb54939f46",
+   "bytes": 29436
+  },
+  "R4D_KnockbackTrap_LOD1.glb": {
+   "sha256": "e79828eaf0b2203bb2de759cdcde4e506db759f0e46ef61b19ab3aab1cc6b81d",
+   "bytes": 36712
+  }
+ },
+ "seconds": 6.2,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4D_KnockbackTrap_Body_Outline",
+   "R4D_KnockbackTrap_Plate_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 724,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

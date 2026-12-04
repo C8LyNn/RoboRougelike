@@ -1,0 +1,168 @@
+{
+ "id": "R4B_HalfWedge",
+ "block_kind": "HalfWedge",
+ "description": "1x1x1/2 low wedge",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": null,
+ "contact_mask_local_anchor": 40,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.26,
+    -0.1375
+   ],
+   "half": [
+    0.45,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.25
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_HalfWedge",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 178,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.2455,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   -0.0218
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_sec"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 91,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_down_000.001",
+    "R4B_HalfWedge_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 301,
+   "empties": [
+    "Port_back_000_part.001",
+    "Port_down_000.001",
+    "R4B_HalfWedge_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_HalfWedge_34front.jpg"
+ ],
+ "files": {
+  "R4B_HalfWedge.blend": {
+   "sha256": "45ecefae0ad9ab7c02638ce5d186f647a1de4320229ea310ae08786d08b3398e",
+   "bytes": 94262
+  },
+  "R4B_HalfWedge.fbx": {
+   "sha256": "e428b08b50d160b7db911ea81fccacddd6889c63e7dcfda5bff6e3ad01438166",
+   "bytes": 25612
+  },
+  "R4B_HalfWedge.glb": {
+   "sha256": "9f2d5ad35c46c916ba0d0345bc5c9a0b731d372a24606187afefe03bbe5835a2",
+   "bytes": 14256
+  },
+  "R4B_HalfWedge_colliders.glb": {
+   "sha256": "9d5a4594a14ef2e104e90ef68a9cb0322676d144e641615a4c35571ef40bb8c2",
+   "bytes": 1596
+  }
+ },
+ "seconds": 7.3,
+ "blender": "5.3.0",
+ "s7_style": "S7 03 Arcade Low-Poly",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

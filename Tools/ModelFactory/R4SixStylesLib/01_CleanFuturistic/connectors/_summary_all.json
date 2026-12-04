@@ -1,0 +1,108 @@
+{
+ "R4C_ROD_SHORT": [
+  "BLENDER_PASS",
+  [],
+  3308
+ ],
+ "R4C_ROD_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  4124
+ ],
+ "R4C_ROD_LONG": [
+  "BLENDER_PASS",
+  [],
+  5636
+ ],
+ "R4C_ROD_ARC_SHORT": [
+  "BLENDER_PASS",
+  [],
+  3954
+ ],
+ "R4C_ROD_ARC_LONG": [
+  "BLENDER_PASS",
+  [],
+  5056
+ ],
+ "R4C_ROD_DIAG_2D_SHORT": [
+  "BLENDER_PASS",
+  [],
+  5964
+ ],
+ "R4C_ROD_DIAG_2D_LONG": [
+  "BLENDER_PASS",
+  [],
+  7044
+ ],
+ "R4C_ROD_DIAG_3D": [
+  "BLENDER_PASS",
+  [],
+  9600
+ ],
+ "R4C_ROD_CROSS": [
+  "HOLD",
+  [
+   "triangle budget"
+  ],
+  14508
+ ],
+ "R4C_ROD_PLUS": [
+  "BLENDER_PASS",
+  [],
+  8348
+ ],
+ "R4C_ROD_FRAME": [
+  "HOLD",
+  [
+   "triangle budget"
+  ],
+  15776
+ ],
+ "R4C_ROD_T": [
+  "BLENDER_PASS",
+  [],
+  8188
+ ],
+ "R4C_STRUT_SHORT": [
+  "BLENDER_PASS",
+  [],
+  12140
+ ],
+ "R4C_STRUT_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  13178
+ ],
+ "R4C_STRUT_LONG": [
+  "BLENDER_PASS",
+  [],
+  14930
+ ],
+ "R4C_STRUT_ARC": [
+  "BLENDER_PASS",
+  [],
+  14204
+ ],
+ "R4C_STRUT_DIAG_2D": [
+  "BLENDER_PASS",
+  [],
+  12054
+ ],
+ "R4C_STRUT_DIAG_3D": [
+  "BLENDER_PASS",
+  [],
+  10528
+ ],
+ "R4C_STRUT_CROSS": [
+  "HOLD",
+  [
+   "triangle budget"
+  ],
+  25998
+ ],
+ "R4C_STRUT_RAMP": [
+  "BLENDER_PASS",
+  [],
+  19206
+ ]
+}

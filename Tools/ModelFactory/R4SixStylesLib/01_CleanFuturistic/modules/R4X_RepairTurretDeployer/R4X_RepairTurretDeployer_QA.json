@@ -1,0 +1,244 @@
+{
+ "id": "R4X_RepairTurretDeployer",
+ "module": "RepairTurretDeployer",
+ "catalog_number": 55,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik wiezyczki naprawczej",
+ "function_pl": "Rozstawia wiezyczke naprawiajaca sojusznikow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RepairTurretDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 612,
+   "vertices": 320,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_RepairTurretDeployer_Pod",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 864,
+   "vertices": 444,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RepairTurretDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 764,
+  "vertices": 408,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1476,
+ "triangles_lod1": 764,
+ "shells": 14,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Pod": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": -0.03,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Pod"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_green",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1476,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_green",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1476,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_green",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RepairTurretDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RepairTurretDeployer.blend": {
+   "sha256": "647a59326560d0307731a07fdc1839c2055d78cd06d033714a4c77807fefc7a3",
+   "bytes": 122920
+  },
+  "R4X_RepairTurretDeployer.fbx": {
+   "sha256": "997ed1346a08380290b1d72ec6c2aedf7b3aef8cf9a214cac9b52121dfb8d1af",
+   "bytes": 106652
+  },
+  "R4X_RepairTurretDeployer.glb": {
+   "sha256": "d0242805aa24bcd28cededafe14554820d963724255da10c3b3009b9ef23eb05",
+   "bytes": 75680
+  },
+  "R4X_RepairTurretDeployer_LOD1.fbx": {
+   "sha256": "d4d3d5c9af653a801feae403cb4207ecb8b29c54825eda8bc6bb8db23d3c4b77",
+   "bytes": 35116
+  },
+  "R4X_RepairTurretDeployer_LOD1.glb": {
+   "sha256": "f2041cdc8d3a430bcc2cc2a1b3c346390e2b944cee9e7a2fcd3d355e2db2bf47",
+   "bytes": 49572
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

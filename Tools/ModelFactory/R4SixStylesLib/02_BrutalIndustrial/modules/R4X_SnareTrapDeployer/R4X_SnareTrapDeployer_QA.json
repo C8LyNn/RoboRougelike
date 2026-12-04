@@ -1,0 +1,212 @@
+{
+ "id": "R4X_SnareTrapDeployer",
+ "module": "SnareTrapDeployer",
+ "catalog_number": 50,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik: pulapka unieruchamiajaca",
+ "function_pl": "Rozstawia pulapke: Unieruchamia wroga na krotki czas.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_SnareTrapDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 3712,
+   "vertices": 1998,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_SnareTrapDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 3512,
+  "vertices": 1890,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 3712,
+ "triangles_lod1": 3512,
+ "shells": 74,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.0913
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_violet",
+  "S2_groove",
+  "S2_metal",
+  "S2_plate",
+  "S2_sec"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3712,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_violet",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate",
+    "S2_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3712,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_violet",
+    "S2_groove",
+    "S2_metal",
+    "S2_plate",
+    "S2_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_SnareTrapDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_SnareTrapDeployer.blend": {
+   "sha256": "343d9a08e8d951265321944eaf5f0f15a5c97a6a060103c8c43cc1c23ab9be43",
+   "bytes": 192310
+  },
+  "R4X_SnareTrapDeployer.fbx": {
+   "sha256": "a43a495c8530af978170ca386a391273a181f915d2b96f4144be2fc08075e7e8",
+   "bytes": 103724
+  },
+  "R4X_SnareTrapDeployer.glb": {
+   "sha256": "9a734825f6f2c0d005c7208992c7a78af4c4aefb0c6ca6496343f37d27d35099",
+   "bytes": 230580
+  },
+  "R4X_SnareTrapDeployer_LOD1.fbx": {
+   "sha256": "a894048d3640395311ff2deaeaa41d6c215cdf2b2985578be2644a6c15165a41",
+   "bytes": 95692
+  },
+  "R4X_SnareTrapDeployer_LOD1.glb": {
+   "sha256": "bdc53dd9b18ee16a0de80dd9af125b78f1950ed04f778a320a399c98145201f4",
+   "bytes": 216932
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

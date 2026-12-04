@@ -1,0 +1,205 @@
+{
+ "id": "R4D_EMPTrap",
+ "module": "EMPTrap",
+ "catalog_number": 102,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka EMP",
+ "function_pl": "Wylacza systemy wrogow w zasiegu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_EMPTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 744,
+   "vertices": 394,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_EMPTrap_Core",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 100,
+   "vertices": 52,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_EMPTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 844,
+  "vertices": 446,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 844,
+ "triangles_lod1": 844,
+ "shells": 18,
+ "bounds_m": [
+  [
+   -0.2092,
+   -0.22,
+   0.0
+  ],
+  [
+   0.2092,
+   0.22,
+   0.25
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Core": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.205
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Core"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_blue",
+  "S3_metal",
+  "S3_plate"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 844,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_blue",
+    "S3_metal",
+    "S3_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 844,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_blue",
+    "S3_metal",
+    "S3_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_EMPTrap_34front.jpg",
+  "R4D_EMPTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_EMPTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_EMPTrap.blend": {
+   "sha256": "07dc04709f4b99d0c42816c6174588d732691580abd059edb7f1cd068a5a6d79",
+   "bytes": 108782
+  },
+  "R4D_EMPTrap.fbx": {
+   "sha256": "ee6e701a9d33d35fca368e44859290a1185c56e211e7e5ceb345e70c513b5fb1",
+   "bytes": 67244
+  },
+  "R4D_EMPTrap.glb": {
+   "sha256": "6de5b8ba14fca117d8645b55dfcbbea13ecb915fdc9d3f9ab31b897f5dc5247d",
+   "bytes": 62552
+  },
+  "R4D_EMPTrap_LOD1.fbx": {
+   "sha256": "69bcbc0e193871674ff2ed92771ac62cacedd301de06dd0748d0f937ea4f783e",
+   "bytes": 39244
+  },
+  "R4D_EMPTrap_LOD1.glb": {
+   "sha256": "bd9533ba419bf7675c7d387ae12b17f2d3f716f084f77f360d832cea34c8a438",
+   "bytes": 60864
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

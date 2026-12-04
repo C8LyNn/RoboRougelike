@@ -1,0 +1,233 @@
+{
+ "id": "R4X_DirectionalShield",
+ "module": "DirectionalShield",
+ "catalog_number": 5,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Tarcza kierunkowa",
+ "function_pl": "Tarcza energetyczna oslaniajaca jeden kierunek.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "back",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.0,
+    -0.08182
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 2,
+ "contact_mask_local_proposal": 40,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DirectionalShield_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 676,
+   "vertices": 360,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DirectionalShield_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 340,
+  "vertices": 184,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 676,
+ "triangles_lod1": 340,
+ "shells": 11,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.25
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Glow_cyan",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 676,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_cyan",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 676,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_cyan",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DirectionalShield_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DirectionalShield.blend": {
+   "sha256": "b8ac374587af9327a2c4820ff5d12e7a8b7d278a99cbace5937fd5228454c24d",
+   "bytes": 107274
+  },
+  "R4X_DirectionalShield.fbx": {
+   "sha256": "983331c102a9e27fda99002aeeb51b4d465832721233ab497f6769a94b7c835c",
+   "bytes": 34620
+  },
+  "R4X_DirectionalShield.glb": {
+   "sha256": "5f67985673dc1fba1e5e1a0144fe769af6b9fdf3ac6feb8efd5ede9650b8f193",
+   "bytes": 49368
+  },
+  "R4X_DirectionalShield_LOD1.fbx": {
+   "sha256": "ab652985ad1e04017e0ad2e809a8d5db42d7a5c97832441c8b3b6570d733929c",
+   "bytes": 25004
+  },
+  "R4X_DirectionalShield_LOD1.glb": {
+   "sha256": "0e0c0e4eace915e9d5d1acc39c02d402b577ce64e15204218fcf2032ac51911c",
+   "bytes": 29088
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

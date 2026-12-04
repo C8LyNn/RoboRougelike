@@ -1,0 +1,250 @@
+{
+ "id": "R4X_MovementDurabilityBooster",
+ "module": "MovementDurabilityBooster",
+ "catalog_number": 39,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wytrzymalosc napedu",
+ "function_pl": "Pasywnie zwieksza wytrzymalosc czesci napedowych.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_MovementDurabilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 636,
+   "vertices": 342,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_MovementDurabilityBooster_Wheel",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 896,
+   "vertices": 462,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_MovementDurabilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 860,
+  "vertices": 452,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1532,
+ "triangles_lod1": 860,
+ "shells": 20,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.24
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Wheel": {
+   "pivot": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Wheel"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_green",
+  "S4_groove",
+  "S4_metal",
+  "S4_plate",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_plate",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_plate",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_MovementDurabilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_MovementDurabilityBooster.blend": {
+   "sha256": "c83fef264047b874039b98d3e5d983fdb2bf25e1eda29cd325272050277fa3c2",
+   "bytes": 125076
+  },
+  "R4X_MovementDurabilityBooster.fbx": {
+   "sha256": "2f6e770ac2955b46349bb2435324cfda9a5d056013d7c3252cfd3301b2eb3081",
+   "bytes": 96812
+  },
+  "R4X_MovementDurabilityBooster.glb": {
+   "sha256": "4f4f19ab648e5b46eb617582bfe69db4024d4c9f4964de7dd0b541ec5e5cda7e",
+   "bytes": 90516
+  },
+  "R4X_MovementDurabilityBooster_LOD1.fbx": {
+   "sha256": "fd96b4fe65f74e717d191de6f659b8bf52394a1c87625cc9dceed7e5ddf27573",
+   "bytes": 36460
+  },
+  "R4X_MovementDurabilityBooster_LOD1.glb": {
+   "sha256": "91bf2d20da72e132c694e428af1dc9ccf36457a63d6857bd4690592b4b320d74",
+   "bytes": 58884
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

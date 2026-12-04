@@ -1,0 +1,200 @@
+{
+ "id": "R4X_RampDeployer",
+ "module": "RampDeployer",
+ "catalog_number": 59,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik rampy",
+ "function_pl": "Rozstawia rampe (wersja montowana na robocie).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RampDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1332,
+   "vertices": 742,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RampDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 460,
+  "vertices": 250,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1332,
+ "triangles_lod1": 460,
+ "shells": 38,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2073
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Glow_amber",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1332,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_amber",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1332,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_amber",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RampDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RampDeployer.blend": {
+   "sha256": "7ea2630e0ff170227d3b97da1f7c1b24fcd9c82e525816347b74400fcb7fd527",
+   "bytes": 119721
+  },
+  "R4X_RampDeployer.fbx": {
+   "sha256": "3692f3c11fe5fa4b5a9831bd924fc6d10f0054761b91f8ba808eb83cc63335e3",
+   "bytes": 50940
+  },
+  "R4X_RampDeployer.glb": {
+   "sha256": "34510d4b25f8a594311818e04a463b4713d4d9b930e1c617f8dd66deed013c4b",
+   "bytes": 87780
+  },
+  "R4X_RampDeployer_LOD1.fbx": {
+   "sha256": "c46cd479bfe1f1974742565399df9ef1e71c8a643785df40f982a6e0ad101260",
+   "bytes": 28700
+  },
+  "R4X_RampDeployer_LOD1.glb": {
+   "sha256": "a66971c89d0d841ce7ef2bd785f17f3ba07dd5e8aaee7f2b989d37f4bcd4af65",
+   "bytes": 37268
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

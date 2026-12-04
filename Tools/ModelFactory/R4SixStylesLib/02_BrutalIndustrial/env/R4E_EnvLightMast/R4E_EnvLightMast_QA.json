@@ -1,0 +1,167 @@
+{
+ "id": "R4E_EnvLightMast",
+ "module": "EnvLightMast",
+ "catalog_number": 912,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Maszt oswietleniowy",
+ "function_pl": "Maszt z lampami (dekoracja, 1x1x4).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvLightMast_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 384,
+   "vertices": 210,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvLightMast_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 224,
+  "vertices": 122,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 384,
+ "triangles_lod1": 224,
+ "shells": 9,
+ "bounds_m": [
+  [
+   -0.22,
+   -0.2,
+   0.0
+  ],
+  [
+   0.22,
+   0.2,
+   2.06
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   2.2
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_cyan",
+  "S2_metal",
+  "S2_sec"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 384,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_cyan",
+    "S2_metal",
+    "S2_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 384,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_cyan",
+    "S2_metal",
+    "S2_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvLightMast_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvLightMast.blend": {
+   "sha256": "569c5618b9e563448fa3f6f2f6592b4391c1b05d957552edfb1fb6c9f3924d4a",
+   "bytes": 99813
+  },
+  "R4E_EnvLightMast.fbx": {
+   "sha256": "804cb39452c9b10e8448ab6e0fa4c91984ce8b4d467e6786f7b69e5237429c9b",
+   "bytes": 28508
+  },
+  "R4E_EnvLightMast.glb": {
+   "sha256": "a83f5ad556521e213d82e3caff9047fc09b4031b1f694a93485b2dd441656ae8",
+   "bytes": 31452
+  },
+  "R4E_EnvLightMast_LOD1.fbx": {
+   "sha256": "0f4acfa8a5b2725eb61d740ed59f7785b0a3381ede36d1fbc9b9986fda22b618",
+   "bytes": 23548
+  },
+  "R4E_EnvLightMast_LOD1.glb": {
+   "sha256": "2319381babde701e68edaef6d71a1b8639aa13c08597e30925a577fa76430acc",
+   "bytes": 21708
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

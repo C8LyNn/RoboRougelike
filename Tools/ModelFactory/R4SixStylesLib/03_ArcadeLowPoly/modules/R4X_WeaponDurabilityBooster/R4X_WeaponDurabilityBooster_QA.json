@@ -1,0 +1,201 @@
+{
+ "id": "R4X_WeaponDurabilityBooster",
+ "module": "WeaponDurabilityBooster",
+ "catalog_number": 38,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wytrzymalosc broni",
+ "function_pl": "Pasywnie zwieksza wytrzymalosc broni.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_WeaponDurabilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 720,
+   "vertices": 374,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_WeaponDurabilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 672,
+  "vertices": 350,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 720,
+ "triangles_lod1": 672,
+ "shells": 9,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.17
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_red",
+  "S3_metal",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 720,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 720,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_WeaponDurabilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_WeaponDurabilityBooster.blend": {
+   "sha256": "0c786f3dc0ae0798e24d2632a95039af8061eba55759707977fc2e46ad98679e",
+   "bytes": 107142
+  },
+  "R4X_WeaponDurabilityBooster.fbx": {
+   "sha256": "18c530b4c1e8ea8a09463da9a76141a6ac598bc683fc2630d3fde154113d8eae",
+   "bytes": 34940
+  },
+  "R4X_WeaponDurabilityBooster.glb": {
+   "sha256": "4d123f014504a4a32b7e4c11fa9136b9db8df0f17e79bc2262efc8cb9a26fd3f",
+   "bytes": 56412
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.fbx": {
+   "sha256": "3682a827eba057d843a13d43b8747bf0d12102b27eac28f8bd354f2091084efb",
+   "bytes": 31532
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.glb": {
+   "sha256": "5ed3359bcec691598e3a7f539905aa62683f56daee52ca83663788b9556fcc2d",
+   "bytes": 52240
+  }
+ },
+ "seconds": 0.9,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

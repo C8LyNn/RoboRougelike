@@ -1,0 +1,358 @@
+{
+ "id": "R4C_ROD_PLUS",
+ "part_id": "ROD_PLUS",
+ "family": "rod",
+ "description": "plus rod (4 arms) 3x3",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "occupied_cells_unity": [
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "role": "node"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    0
+   ],
+   "role": "node"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    1
+   ],
+   "role": "node"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    2
+   ],
+   "role": "node"
+  },
+  {
+   "cell": [
+    2,
+    0,
+    1
+   ],
+   "role": "node"
+  }
+ ],
+ "occupied_geometric": [
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   2
+  ],
+  [
+   2,
+   0,
+   1
+  ]
+ ],
+ "occupancy_consistent": true,
+ "nodes": {
+  "C": [
+   1,
+   0,
+   1
+  ],
+  "W": [
+   0,
+   0,
+   1
+  ],
+  "E": [
+   2,
+   0,
+   1
+  ],
+  "S": [
+   1,
+   0,
+   0
+  ],
+  "N": [
+   1,
+   0,
+   2
+  ]
+ },
+ "members": [
+  {
+   "id": "M0",
+   "from_node": "C",
+   "to_node": "W",
+   "kind": "line",
+   "length_m": 0.55,
+   "carries_ports": false
+  },
+  {
+   "id": "M1",
+   "from_node": "C",
+   "to_node": "E",
+   "kind": "line",
+   "length_m": 0.55,
+   "carries_ports": false
+  },
+  {
+   "id": "M2",
+   "from_node": "C",
+   "to_node": "S",
+   "kind": "line",
+   "length_m": 0.55,
+   "carries_ports": false
+  },
+  {
+   "id": "M3",
+   "from_node": "C",
+   "to_node": "N",
+   "kind": "line",
+   "length_m": 0.55,
+   "carries_ports": false
+  }
+ ],
+ "ports": [
+  {
+   "id": "P_W_left",
+   "node": "W",
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "dir": "left",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    -0.26,
+    0.0,
+    0.55
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "P_E_right",
+   "node": "E",
+   "cell": [
+    2,
+    0,
+    1
+   ],
+   "dir": "right",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    1.36,
+    0.0,
+    0.55
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "P_S_back",
+   "node": "S",
+   "cell": [
+    1,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    0.55,
+    0.0,
+    -0.26
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "P_N_forward",
+   "node": "N",
+   "cell": [
+    1,
+    0,
+    2
+   ],
+   "dir": "forward",
+   "kind": "rod_mini",
+   "half": [
+    0.2091,
+    0.2091
+   ],
+   "position_m": [
+    0.55,
+    0.0,
+    1.36
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "sockets": {
+  "Socket_Start": "P_W_left",
+  "Socket_End": "P_E_right"
+ },
+ "port_contact_test": [
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_W_left",
+   "kind": "rod_mini",
+   "PASS": true
+  },
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_E_right",
+   "kind": "rod_mini",
+   "PASS": true
+  },
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_S_back",
+   "kind": "rod_mini",
+   "PASS": true
+  },
+  {
+   "flush_pct": 93.8,
+   "recessed_pct": 6.2,
+   "protruding": 0,
+   "missing": 0,
+   "port": "P_N_forward",
+   "kind": "rod_mini",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4C_ROD_PLUS",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 3980,
+  "shells": 1,
+  "uv": true,
+  "ok": true
+ },
+ "triangle_budget": 14000,
+ "bounds_unity_m": [
+  [
+   -0.26,
+   -0.115,
+   -0.26
+  ],
+  [
+   1.36,
+   0.1166,
+   1.36
+  ]
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_hazard",
+  "S3_metal",
+  "S3_plate",
+  "S3_team"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0002,
+   "verts": 1992,
+   "empties": 12
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 6302,
+   "empties": 12
+  }
+ },
+ "renders": [
+  "R4C_ROD_PLUS_34front.jpg"
+ ],
+ "files": {
+  "R4C_ROD_PLUS.blend": {
+   "sha256": "17473bc070459faadd3d199a4575fc63513e5a2a685dd39b9a8725ddd219e8ce",
+   "bytes": 217223
+  },
+  "R4C_ROD_PLUS.fbx": {
+   "sha256": "cde22b7665df1c50eef56382a0c6bec6f2bce6cd39e92d558943c3e54615f4a1",
+   "bytes": 136044
+  },
+  "R4C_ROD_PLUS.glb": {
+   "sha256": "f1bde4755ad49c5a3353331f7d67b5b2b62ddd8eca96bf475be1e90e999585c1",
+   "bytes": 232680
+  },
+  "R4C_ROD_PLUS_colliders.glb": {
+   "sha256": "f3ba24e1599df4b1963ca7e84e2055b7f9dc2cbce78ec933c9dfa57940688cec",
+   "bytes": 45400
+  }
+ },
+ "colliders": {
+  "file": "R4C_ROD_PLUS_colliders.glb",
+  "pieces": 37
+ },
+ "seconds": 8.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,213 @@
+{
+ "id": "R4X_MobilityBooster",
+ "module": "MobilityBooster",
+ "catalog_number": 20,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz mobilnosci",
+ "function_pl": "Pasywnie zwieksza predkosc i zwrotnosc.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_MobilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1556,
+   "vertices": 858,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_MobilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1556,
+ "triangles_lod1": 452,
+ "shells": 40,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.24
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_alt",
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_green",
+  "S4_groove",
+  "S4_olive",
+  "S4_plate",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1556,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1556,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_olive",
+    "S4_plate",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_MobilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_MobilityBooster.blend": {
+   "sha256": "b57a7835f5369cad87332f91c567815f167228e42e9e2459a8fac2fd3af4aef9",
+   "bytes": 124643
+  },
+  "R4X_MobilityBooster.fbx": {
+   "sha256": "50d6db0c6f7cfa164b2502ce21bf3dab5b94f9a4edd712901e11fe8b51da3339",
+   "bytes": 55804
+  },
+  "R4X_MobilityBooster.glb": {
+   "sha256": "d3164e33a1c1c494f881ba1573dd425e8d84378c2785488a5fec6bc0d01cb76d",
+   "bytes": 108132
+  },
+  "R4X_MobilityBooster_LOD1.fbx": {
+   "sha256": "f8b599449efa84c8a709ecec54326b5ceef6be61e819cf123e4014871051dda6",
+   "bytes": 27836
+  },
+  "R4X_MobilityBooster_LOD1.glb": {
+   "sha256": "47a56fdc1f1e3f5a8630989fee2a6fb44af126fd7f4427221e94676adee6dfae",
+   "bytes": 39248
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

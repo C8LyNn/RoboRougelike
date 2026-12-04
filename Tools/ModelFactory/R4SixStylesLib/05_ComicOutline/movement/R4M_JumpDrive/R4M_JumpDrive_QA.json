@@ -1,0 +1,904 @@
+{
+ "id": "R4M_JumpDrive",
+ "kind": "R3PartKind.JumpDrive",
+ "game_name": "Nap\u0119d skoku (MOV002)",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:20:27",
+ "failures": [],
+ "notes": [
+  "Impulse stroke 0.10 m is visual; the jump force/height stay in JumpDrive runtime settings.",
+  "S7 style library variant: S7 05 Comic Outline (style layer s7layer.py over the unchanged builder; contract identical to the source part)",
+  "05 contour: 2 *_Outline objects (inverted hull 10 mm, material S5_outline, back-face culling); excluded from collision / palette checks"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_JumpDrive_Housing",
+   "verts": 3223,
+   "triangles": 6474,
+   "shells": 7,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.04112,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.006,
+    0.006,
+    0.994,
+    0.994
+   ],
+   "materials": [
+    "S5_base",
+    "S5_ink",
+    "S5_plate",
+    "S5_metal",
+    "S5_dark",
+    "S5_team",
+    "S5_glow",
+    "S5_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_JumpDrive_Piston",
+   "verts": 790,
+   "triangles": 1576,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.007384,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.996
+   ],
+   "materials": [
+    "S5_metal",
+    "S5_base",
+    "S5_ink",
+    "S5_hazard",
+    "S5_dark",
+    "S5_team"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [
+  {
+   "object": "Jump_TankGlow_1",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 8.1e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.895,
+    0.998
+   ],
+   "materials": [
+    "S5_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Jump_TankGlow_2",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 8.1e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.998,
+    0.751
+   ],
+   "materials": [
+    "S5_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Jump_TankGlow_3",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 8.1e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.998,
+    0.751
+   ],
+   "materials": [
+    "S5_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Jump_BlastRing",
+   "verts": 192,
+   "triangles": 384,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.001034,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.546,
+    0.999
+   ],
+   "materials": [
+    "S5_flash"
+   ],
+   "ok": true
+  }
+ ],
+ "triangles_total": 8050,
+ "triangles_fx": 960,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S5_dark": 0.3627,
+   "S5_base": 0.3042,
+   "S5_plate": 0.1083,
+   "S5_ink": 0.1079,
+   "S5_metal": 0.048,
+   "S5_hazard": 0.0331,
+   "S5_glow": 0.029,
+   "S5_team": 0.0068
+  },
+  "family_share": {
+   "style_base": 0.3042,
+   "style_dark": 0.3627,
+   "style_glow": 0.029,
+   "style_hazard": 0.0331,
+   "style_ink": 0.1079,
+   "style_metal": 0.048,
+   "style_plate": 0.1083,
+   "style_team": 0.0068
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_JumpDrive_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "Socket_Mount": {
+   "position_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_JumpDrive_ROOT"
+  },
+  "GroundProbe": {
+   "position_file": [
+    0.0,
+    -0.317,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4M_JumpDrive_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.2563,
+    -0.317,
+    -0.2563
+   ],
+   [
+    0.2563,
+    0.26,
+    0.2563
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.2563,
+    -0.25,
+    -0.2563
+   ],
+   [
+    0.2563,
+    0.26,
+    0.2563
+   ]
+  ],
+  "housing_inside_mount_cell": true,
+  "housing_policy": "strict: static housing must stay inside the 0.55 m mount cell",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.2563,
+     -0.417,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.26,
+     0.2563
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "neighbour_cells_entered": [
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "frames": 105
+  },
+  "ground_contact": {
+   "runtime_y": -0.317,
+   "model_y_rest": -0.317,
+   "model_y_min_over_clips": -0.417,
+   "deviation_mm": 0.0,
+   "tolerance_mm": 3.0,
+   "source": "R41PartGeometry.Payload jump disc bottom"
+  },
+  "collision_envelope": {
+   "runtime": "Unity cylinder d 0.52, h 0.166 at (0,-0.234,0)",
+   "pad_radius_m": 0.242,
+   "pad_bottom_y": -0.317,
+   "impulse_stroke_m": 0.1,
+   "game_target_jump_height_m": 1.2,
+   "bottom_dev_mm": 0.0,
+   "PASS": true
+  },
+  "clearance_min_mm": {
+   "R4M_JumpDrive_Piston|R4M_JumpDrive_Housing": 3.98
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.2563,
+     -0.317,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.26,
+     0.2563
+    ]
+   ],
+   "socket_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    -0.0,
+    0.26,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_JumpDrive_Housing": {
+    "shells": 7,
+    "isolated": 0
+   },
+   "R4M_JumpDrive_Piston": {
+    "shells": 1,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_JumpDrive_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     0.0,
+     0.26,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "GroundProbe": {
+    "position": [
+     0.0,
+     -0.317,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     -1.0,
+     -0.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 105,
+  "pairs": [
+   [
+    "R4M_JumpDrive_Piston",
+    "R4M_JumpDrive_Housing"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_JumpDrive_34front.jpg",
+  "R4M_JumpDrive_HERO_eevee.jpg",
+  "R4M_JumpDrive_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_JumpDrive_sil_side.png",
+  "R4M_JumpDrive_sil_front.png",
+  "R4M_JumpDrive_sil_top.png",
+  "R4M_JumpDrive_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_JumpDrive_LOD1.fbx",
+  "triangles": 4024,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   45,
+   63,
+   65,
+   69,
+   73,
+   75,
+   90,
+   105
+  ],
+  "worst": {
+   "pos_mm": 0.0001,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0001,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "45": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "63": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "65": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "69": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "73": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "75": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "90": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "105": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_JumpDrive_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_JumpDrive_Housing": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "R4M_JumpDrive_Piston": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.13
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "Jump_TankGlow_1": {
+    "loc": [
+     0.0,
+     0.2,
+     -0.02
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "Jump_TankGlow_2": {
+    "loc": [
+     -0.17321,
+     -0.1,
+     -0.02
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "Jump_TankGlow_3": {
+    "loc": [
+     0.17321,
+     -0.1,
+     -0.02
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "Jump_BlastRing": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.417
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "Socket_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "GroundProbe": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.317
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_ROOT"
+   },
+   "R4M_JumpDrive_Housing_Outline": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_Housing"
+   },
+   "R4M_JumpDrive_Piston_Outline": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_JumpDrive_Piston"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 5,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_JumpDrive.blend": {
+   "sha256": "cbf539b3ac38f2678696be7e32929399f90aeabd8e6a291916a1737f29e94685",
+   "bytes": 2090055
+  },
+  "R4M_JumpDrive.fbx": {
+   "sha256": "927c8c6869b0d1ae3bb385c9a3d7b8cbccc641f57013a900742dcdf6011b61a0",
+   "bytes": 786012
+  },
+  "R4M_JumpDrive.glb": {
+   "sha256": "012c85fa23623ecc48043573d22e55570120fee1a7bff8bf95f49170d9fe1f0c",
+   "bytes": 760572
+  },
+  "R4M_JumpDrive_LOD1.fbx": {
+   "sha256": "4a008e8cd22814de938a4ea8c6de80cf4371912140c10ee59aaf35715085cf14",
+   "bytes": 185836
+  },
+  "R4M_JumpDrive_colliders.glb": {
+   "sha256": "7c2a1878bf6cb139631ac21c2d83881eb6634993b2f9e13daad17682a555e8bd",
+   "bytes": 714480
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 8.6,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

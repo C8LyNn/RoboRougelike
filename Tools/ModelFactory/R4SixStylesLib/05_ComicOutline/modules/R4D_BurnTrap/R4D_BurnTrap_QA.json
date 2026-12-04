@@ -1,0 +1,208 @@
+{
+ "id": "R4D_BurnTrap",
+ "module": "BurnTrap",
+ "catalog_number": 106,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka podpalajaca",
+ "function_pl": "Podpala wrogow w zasiegu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_BurnTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1248,
+   "vertices": 642,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_BurnTrap_Flame",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 48,
+   "vertices": 26,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_BurnTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 684,
+  "vertices": 362,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1296,
+ "triangles_lod1": 684,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.185,
+   -0.185,
+   0.0
+  ],
+  [
+   0.185,
+   0.185,
+   0.288
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Flame": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.24
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.012,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Flame"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_orange",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.45,
+  0.08
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1296,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_orange",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1296,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_orange",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_BurnTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_BurnTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_BurnTrap.blend": {
+   "sha256": "c42e3559a502be63e7df68a0f34bbcb6d4d86af287d45a66707f53e77b185761",
+   "bytes": 135620
+  },
+  "R4D_BurnTrap.fbx": {
+   "sha256": "e3ab293ee42b213a52a8eee893bc011f219b17eca987ad8d4ad1c0f279511a74",
+   "bytes": 130860
+  },
+  "R4D_BurnTrap.glb": {
+   "sha256": "45e740dd8d2c5faec18a7d4d6fdaed70d704b90b652b83d4844634d41c9b58b7",
+   "bytes": 131504
+  },
+  "R4D_BurnTrap_LOD1.fbx": {
+   "sha256": "78626110883ba840e49bd9e654e18c7ceeb2013579e2666bd01a41b42ac66c49",
+   "bytes": 35372
+  },
+  "R4D_BurnTrap_LOD1.glb": {
+   "sha256": "e4fd6c67bae05ce7f6dbd529842abdbae7a8fe66123baf7d2f9e49eb4107b56e",
+   "bytes": 47816
+  }
+ },
+ "seconds": 2.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

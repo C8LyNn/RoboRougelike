@@ -1,0 +1,269 @@
+{
+ "id": "R4X_JumpPadDeployer",
+ "module": "JumpPadDeployer",
+ "catalog_number": 61,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik jump pada",
+ "function_pl": "Rozstawia plyte wybijajaca (wersja montowana na robocie).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_JumpPadDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1268,
+   "vertices": 646,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_JumpPadDeployer_Pad",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 304,
+   "vertices": 156,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_JumpPadDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 696,
+  "vertices": 364,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1572,
+ "triangles_lod1": 696,
+ "shells": 11,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.07
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Pad": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.06,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Pad"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_green",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1572,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_green",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1572,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_green",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_JumpPadDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_JumpPadDeployer.blend": {
+   "sha256": "794c7855bb2895e14421ccc69333e792ac3942711f0921edadb3dd04141844c7",
+   "bytes": 138294
+  },
+  "R4X_JumpPadDeployer.fbx": {
+   "sha256": "74a9ebcd2b2517037accc33c1d9e81f260ce7b1a7bad07b2816f8884d98fb223",
+   "bytes": 158396
+  },
+  "R4X_JumpPadDeployer.glb": {
+   "sha256": "ae08a7fd9dfb3a5cbf4b86201ba08a828857fc0bc6ca56ac53ff0ff1f82016ef",
+   "bytes": 142956
+  },
+  "R4X_JumpPadDeployer_LOD1.fbx": {
+   "sha256": "432eeaa3106722314e33d87b554cd3520922bca78a1b7d91f830ac14a07b97e5",
+   "bytes": 34940
+  },
+  "R4X_JumpPadDeployer_LOD1.glb": {
+   "sha256": "c09eb32e5b2b2011a1e84c3477e7f726656b6e8f8c9db4627c14c2d80bb68105",
+   "bytes": 48756
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_JumpPadDeployer_Body_Outline",
+   "R4X_JumpPadDeployer_Pad_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1572,
+  "reimport": {
+   ".fbx": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 4,
+    "outlines": 2,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

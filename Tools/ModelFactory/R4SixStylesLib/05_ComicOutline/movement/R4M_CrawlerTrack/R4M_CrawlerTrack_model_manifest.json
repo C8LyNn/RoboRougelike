@@ -1,0 +1,304 @@
+{
+ "id": "R4M_CrawlerTrack",
+ "kind": "R3PartKind.CrawlerTrack",
+ "game_name": "G\u0105sienica (MOV008)",
+ "units": "meter 1:1",
+ "axes": "file/Unity +Z forward, +Y up",
+ "cell": "logical 1x1x1 on 0.55 m grid; mount = Socket_Mount_Bottom",
+ "hierarchy": {
+  "R4M_CrawlerTrack_ROOT": null,
+  "R4M_CrawlerTrack_Housing": "R4M_CrawlerTrack_ROOT",
+  "Track_L": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_Sprocket": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_Idler": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_ReturnRoller": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_RoadWheel_1": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_RoadWheel_2": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_RoadWheel_3": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_Link_01": "Track_L",
+  "R4M_CrawlerTrack_Link_02": "Track_L",
+  "R4M_CrawlerTrack_Link_03": "Track_L",
+  "R4M_CrawlerTrack_Link_04": "Track_L",
+  "R4M_CrawlerTrack_Link_05": "Track_L",
+  "R4M_CrawlerTrack_Link_06": "Track_L",
+  "R4M_CrawlerTrack_Link_07": "Track_L",
+  "R4M_CrawlerTrack_Link_08": "Track_L",
+  "R4M_CrawlerTrack_Link_09": "Track_L",
+  "R4M_CrawlerTrack_Link_10": "Track_L",
+  "R4M_CrawlerTrack_Link_11": "Track_L",
+  "R4M_CrawlerTrack_Link_12": "Track_L",
+  "R4M_CrawlerTrack_Link_13": "Track_L",
+  "R4M_CrawlerTrack_Link_14": "Track_L",
+  "R4M_CrawlerTrack_Link_15": "Track_L",
+  "R4M_CrawlerTrack_Link_16": "Track_L",
+  "R4M_CrawlerTrack_Link_17": "Track_L",
+  "R4M_CrawlerTrack_Link_18": "Track_L",
+  "R4M_CrawlerTrack_Link_19": "Track_L",
+  "R4M_CrawlerTrack_Link_20": "Track_L",
+  "R4M_CrawlerTrack_Link_21": "Track_L",
+  "R4M_CrawlerTrack_Link_22": "Track_L",
+  "R4M_CrawlerTrack_Link_23": "Track_L",
+  "R4M_CrawlerTrack_Link_24": "Track_L",
+  "R4M_CrawlerTrack_Link_25": "Track_L",
+  "R4M_CrawlerTrack_Link_26": "Track_L",
+  "R4M_CrawlerTrack_Link_27": "Track_L",
+  "R4M_CrawlerTrack_Link_28": "Track_L",
+  "R4M_CrawlerTrack_Link_29": "Track_L",
+  "R4M_CrawlerTrack_Link_30": "Track_L",
+  "R4M_CrawlerTrack_Link_31": "Track_L",
+  "R4M_CrawlerTrack_Link_32": "Track_L",
+  "R4M_CrawlerTrack_Link_33": "Track_L",
+  "R4M_CrawlerTrack_Link_34": "Track_L",
+  "R4M_CrawlerTrack_Link_35": "Track_L",
+  "R4M_CrawlerTrack_Link_36": "Track_L",
+  "R4M_CrawlerTrack_Link_37": "Track_L",
+  "R4M_CrawlerTrack_Link_38": "Track_L",
+  "R4M_CrawlerTrack_Link_39": "Track_L",
+  "R4M_CrawlerTrack_Link_40": "Track_L",
+  "Socket_Mount": "R4M_CrawlerTrack_ROOT",
+  "Mount_Inner_+X": "R4M_CrawlerTrack_ROOT",
+  "GroundProbe": "R4M_CrawlerTrack_ROOT",
+  "R4M_CrawlerTrack_Housing_Outline": "R4M_CrawlerTrack_Housing",
+  "R4M_CrawlerTrack_Sprocket_Outline": "R4M_CrawlerTrack_Sprocket",
+  "R4M_CrawlerTrack_Idler_Outline": "R4M_CrawlerTrack_Idler",
+  "R4M_CrawlerTrack_ReturnRoller_Outline": "R4M_CrawlerTrack_ReturnRoller",
+  "R4M_CrawlerTrack_RoadWheel_1_Outline": "R4M_CrawlerTrack_RoadWheel_1",
+  "R4M_CrawlerTrack_RoadWheel_2_Outline": "R4M_CrawlerTrack_RoadWheel_2",
+  "R4M_CrawlerTrack_RoadWheel_3_Outline": "R4M_CrawlerTrack_RoadWheel_3",
+  "R4M_CrawlerTrack_Link_01_Outline": "R4M_CrawlerTrack_Link_01",
+  "R4M_CrawlerTrack_Link_02_Outline": "R4M_CrawlerTrack_Link_02",
+  "R4M_CrawlerTrack_Link_03_Outline": "R4M_CrawlerTrack_Link_03",
+  "R4M_CrawlerTrack_Link_04_Outline": "R4M_CrawlerTrack_Link_04",
+  "R4M_CrawlerTrack_Link_05_Outline": "R4M_CrawlerTrack_Link_05",
+  "R4M_CrawlerTrack_Link_06_Outline": "R4M_CrawlerTrack_Link_06",
+  "R4M_CrawlerTrack_Link_07_Outline": "R4M_CrawlerTrack_Link_07",
+  "R4M_CrawlerTrack_Link_08_Outline": "R4M_CrawlerTrack_Link_08",
+  "R4M_CrawlerTrack_Link_09_Outline": "R4M_CrawlerTrack_Link_09",
+  "R4M_CrawlerTrack_Link_10_Outline": "R4M_CrawlerTrack_Link_10",
+  "R4M_CrawlerTrack_Link_11_Outline": "R4M_CrawlerTrack_Link_11",
+  "R4M_CrawlerTrack_Link_12_Outline": "R4M_CrawlerTrack_Link_12",
+  "R4M_CrawlerTrack_Link_13_Outline": "R4M_CrawlerTrack_Link_13",
+  "R4M_CrawlerTrack_Link_14_Outline": "R4M_CrawlerTrack_Link_14",
+  "R4M_CrawlerTrack_Link_15_Outline": "R4M_CrawlerTrack_Link_15",
+  "R4M_CrawlerTrack_Link_16_Outline": "R4M_CrawlerTrack_Link_16",
+  "R4M_CrawlerTrack_Link_17_Outline": "R4M_CrawlerTrack_Link_17",
+  "R4M_CrawlerTrack_Link_18_Outline": "R4M_CrawlerTrack_Link_18",
+  "R4M_CrawlerTrack_Link_19_Outline": "R4M_CrawlerTrack_Link_19",
+  "R4M_CrawlerTrack_Link_20_Outline": "R4M_CrawlerTrack_Link_20",
+  "R4M_CrawlerTrack_Link_21_Outline": "R4M_CrawlerTrack_Link_21",
+  "R4M_CrawlerTrack_Link_22_Outline": "R4M_CrawlerTrack_Link_22",
+  "R4M_CrawlerTrack_Link_23_Outline": "R4M_CrawlerTrack_Link_23",
+  "R4M_CrawlerTrack_Link_24_Outline": "R4M_CrawlerTrack_Link_24",
+  "R4M_CrawlerTrack_Link_25_Outline": "R4M_CrawlerTrack_Link_25",
+  "R4M_CrawlerTrack_Link_26_Outline": "R4M_CrawlerTrack_Link_26",
+  "R4M_CrawlerTrack_Link_27_Outline": "R4M_CrawlerTrack_Link_27",
+  "R4M_CrawlerTrack_Link_28_Outline": "R4M_CrawlerTrack_Link_28",
+  "R4M_CrawlerTrack_Link_29_Outline": "R4M_CrawlerTrack_Link_29",
+  "R4M_CrawlerTrack_Link_30_Outline": "R4M_CrawlerTrack_Link_30",
+  "R4M_CrawlerTrack_Link_31_Outline": "R4M_CrawlerTrack_Link_31",
+  "R4M_CrawlerTrack_Link_32_Outline": "R4M_CrawlerTrack_Link_32",
+  "R4M_CrawlerTrack_Link_33_Outline": "R4M_CrawlerTrack_Link_33",
+  "R4M_CrawlerTrack_Link_34_Outline": "R4M_CrawlerTrack_Link_34",
+  "R4M_CrawlerTrack_Link_35_Outline": "R4M_CrawlerTrack_Link_35",
+  "R4M_CrawlerTrack_Link_36_Outline": "R4M_CrawlerTrack_Link_36",
+  "R4M_CrawlerTrack_Link_37_Outline": "R4M_CrawlerTrack_Link_37",
+  "R4M_CrawlerTrack_Link_38_Outline": "R4M_CrawlerTrack_Link_38",
+  "R4M_CrawlerTrack_Link_39_Outline": "R4M_CrawlerTrack_Link_39",
+  "R4M_CrawlerTrack_Link_40_Outline": "R4M_CrawlerTrack_Link_40"
+ },
+ "node_roles": {
+  "R4M_CrawlerTrack_ROOT": {
+   "unity_up": "+Y",
+   "unity_forward": "+Z",
+   "unit": "meter",
+   "version": "v2-port",
+   "weapon_kind": "R3PartKind.CrawlerTrack",
+   "style": "S7 05 Comic Outline",
+   "issue": "#938",
+   "side": "LEFT (inner frame +X). Track_R = parent scale X -1.",
+   "s7_style": "5"
+  },
+  "R4M_CrawlerTrack_Housing": {
+   "mount_port": "R4 Robocraft-style port: 0.509 m square, outer face +0.260 m (block face), face-centre coupling",
+   "role": "static housing: mount box, inner frame (+X), outer skirt (-X)"
+  },
+  "Track_L": {
+   "role": "track loop: 40 links, pitch 51.7 mm; links follow the loop path"
+  },
+  "R4M_CrawlerTrack_Sprocket": {
+   "role": "drive sprocket (front), 14 teeth = 1 tooth per link pitch, rotates about local X"
+  },
+  "R4M_CrawlerTrack_Idler": {
+   "role": "idler / tensioner wheel (rear), rotates about local X"
+  },
+  "R4M_CrawlerTrack_ReturnRoller": {
+   "role": "return roller, rotates about local X"
+  },
+  "R4M_CrawlerTrack_RoadWheel_1": {
+   "role": "road wheel pair, rotates about local X"
+  },
+  "R4M_CrawlerTrack_RoadWheel_2": {
+   "role": "road wheel pair, rotates about local X"
+  },
+  "R4M_CrawlerTrack_RoadWheel_3": {
+   "role": "road wheel pair, rotates about local X"
+  },
+  "Socket_Mount": {
+   "role": "mount face centre on the cell top, normal +Y"
+  },
+  "Mount_Inner_+X": {
+   "role": "inner side (toward the hull) for LEFT mounting"
+  },
+  "GroundProbe": {
+   "role": "ground contact at rest (0,-0.416,0)"
+  },
+  "R4M_CrawlerTrack_Housing_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Sprocket_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Idler_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_ReturnRoller_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_RoadWheel_1_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_RoadWheel_2_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_RoadWheel_3_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_01_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_02_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_03_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_04_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_05_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_06_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_07_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_08_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_09_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_10_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_11_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_12_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_13_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_14_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_15_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_16_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_17_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_18_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_19_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_20_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_21_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_22_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_23_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_24_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_25_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_26_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_27_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_28_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_29_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_30_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_31_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_32_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_33_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_34_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_35_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_36_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_37_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_38_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_39_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_CrawlerTrack_Link_40_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  }
+ },
+ "muzzles": [],
+ "visible_exits_note": "",
+ "notes": [
+  "Wheel radii chosen so each turns exactly 360/n per link pitch (sprocket 14, idler 12, road 10, return 4) -> seamless loops.",
+  "S7 style library variant: S7 05 Comic Outline (style layer s7layer.py over the unchanged builder; contract identical to the source part)",
+  "05 contour: 47 *_Outline objects (inverted hull 10 mm, material S5_outline, back-face culling); excluded from collision / palette checks"
+ ]
+}

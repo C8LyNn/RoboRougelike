@@ -1,0 +1,283 @@
+{
+ "id": "R4B_Plate2x2",
+ "block_kind": "Plate2x2",
+ "description": "2x2x1/2 plate",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   -1,
+   0
+  ],
+  [
+   1,
+   -1,
+   0
+  ]
+ ],
+ "bonds": [
+  [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    -1,
+    0
+   ]
+  ]
+ ],
+ "note": "half-height 2x2 plate; top face at -0.015 m",
+ "contact_mask_local_anchor": 8,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    1,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    -1,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    1,
+    -1,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    1,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    -1,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    1,
+    -1,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Plate2x2",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1680,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.81,
+   -0.26
+  ],
+  [
+   0.81,
+   0.26,
+   -0.015
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S2_base",
+  "S2_edge",
+  "S2_groove",
+  "S2_metal",
+  "S2_sec"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0001,
+   "verts": 842,
+   "empties": [
+    "Port_down_0-10.001",
+    "Port_down_000.001",
+    "Port_down_1-10.001",
+    "Port_down_100.001",
+    "R4B_Plate2x2_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 2550,
+   "empties": [
+    "Port_down_0-10.001",
+    "Port_down_000.001",
+    "Port_down_1-10.001",
+    "Port_down_100.001",
+    "R4B_Plate2x2_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Plate2x2_34front.jpg"
+ ],
+ "files": {
+  "R4B_Plate2x2.blend": {
+   "sha256": "8458f7ea80a03819fd56acc79dd22ccada8f54d7f48460c29aa9b72c788813fb",
+   "bytes": 137930
+  },
+  "R4B_Plate2x2.fbx": {
+   "sha256": "addaed8fa0dcd76d48d324388cee482aec508caa0f0f563ce170a61ac30401b2",
+   "bytes": 72540
+  },
+  "R4B_Plate2x2.glb": {
+   "sha256": "481ea22e62dbf96183306dbdd734d705fa4ad538c38d17454494d3658bba9474",
+   "bytes": 97368
+  },
+  "R4B_Plate2x2_colliders.glb": {
+   "sha256": "e01dfa62b821f5c8d4b427809d86ca9d945a2672ee829a9d9c110f389f618593",
+   "bytes": 1776
+  }
+ },
+ "seconds": 6.5,
+ "blender": "5.3.0",
+ "s7_style": "S7 02 Brutal Industrial",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

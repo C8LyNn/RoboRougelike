@@ -1,0 +1,225 @@
+{
+ "id": "R4X_AreaEMP",
+ "module": "AreaEMP",
+ "catalog_number": 27,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "EMP obszarowy",
+ "function_pl": "Impuls EMP razacy wszystko dookola.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_AreaEMP_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2992,
+   "vertices": 1506,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_AreaEMP_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 990,
+  "vertices": 505,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2992,
+ "triangles_lod1": 990,
+ "shells": 16,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_blue",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2992,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_blue",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2992,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_blue",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_AreaEMP_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_AreaEMP.blend": {
+   "sha256": "10a183da93e65b8c61d3a48bc51276ecede2ed0e97c2def1ca777b2eca1d854a",
+   "bytes": 184732
+  },
+  "R4X_AreaEMP.fbx": {
+   "sha256": "a7146bf7f0845431e4c3ff6b49231ac96948bc6735264f42bb9733eaf0dd07f3",
+   "bytes": 144972
+  },
+  "R4X_AreaEMP.glb": {
+   "sha256": "7f97a98474a65d7d69d1590c41eb79ff0396bc2f24501751323c650f612aae81",
+   "bytes": 227352
+  },
+  "R4X_AreaEMP_LOD1.fbx": {
+   "sha256": "da7258a070564db03b8eec1b225e15b38b4c66280574c84c2d00e18b66440ca5",
+   "bytes": 44908
+  },
+  "R4X_AreaEMP_LOD1.glb": {
+   "sha256": "6e572412f5cb1e90a598e770578cb1eac8b471b38cfdb1af642f44c323ed5b2c",
+   "bytes": 65672
+  }
+ },
+ "seconds": 1.1,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_AreaEMP_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 2992,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

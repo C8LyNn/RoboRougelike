@@ -1,0 +1,206 @@
+{
+ "id": "R4X_JumpDrive",
+ "module": "JumpDrive",
+ "catalog_number": 10,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Naped skoku",
+ "function_pl": "Wyrzuca robota w gore.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "up",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.25,
+    0.25
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "up",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 4,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_JumpDrive_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1040,
+   "vertices": 532,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_JumpDrive_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 528,
+  "vertices": 276,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1040,
+ "triangles_lod1": 528,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.235,
+   -0.235,
+   -0.25
+  ],
+  [
+   0.235,
+   0.235,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "FX_Thrust"
+ ],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_cyan",
+  "S4_metal",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1040,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_cyan",
+    "S4_metal",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1040,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_cyan",
+    "S4_metal",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_JumpDrive_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_JumpDrive.blend": {
+   "sha256": "961a326e5daa3e8604bd80ead1377302f437365e1ac391abf878fea3b3a99d27",
+   "bytes": 113921
+  },
+  "R4X_JumpDrive.fbx": {
+   "sha256": "2f31f66568a06b86cfeb1a796c74800d1d3da808e12d08de2496640e706122d4",
+   "bytes": 44908
+  },
+  "R4X_JumpDrive.glb": {
+   "sha256": "bf19f0d6e69bf85ab989d51e21eb3b971db90c59d738414f9389d6d157237b01",
+   "bytes": 51452
+  },
+  "R4X_JumpDrive_LOD1.fbx": {
+   "sha256": "d3b94335c27610215347778a638a44ccccb4b6c98ea5f14bfa43c46866fd268a",
+   "bytes": 32780
+  },
+  "R4X_JumpDrive_LOD1.glb": {
+   "sha256": "5a5324fd47b132f44bec1660fbfcba75654f8654279a769d209b3694e20bc208",
+   "bytes": 34352
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

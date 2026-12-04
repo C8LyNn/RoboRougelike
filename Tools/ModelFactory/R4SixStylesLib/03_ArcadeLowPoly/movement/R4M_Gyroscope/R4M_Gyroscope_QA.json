@@ -1,0 +1,745 @@
+{
+ "id": "R4M_Gyroscope",
+ "kind": "R3PartKind.Gyroscope",
+ "game_name": "\u017byroskop (MOV004)",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:17:47",
+ "failures": [],
+ "notes": [
+  "Runtime placeholder ring is d 0.598 (outside the 0.55 cell); the visual gimbal keeps every part inside the cell.",
+  "S7 style library variant: S7 03 Arcade Low-Poly (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_Gyroscope_Yoke",
+   "verts": 1538,
+   "triangles": 3052,
+   "shells": 7,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.006484,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.993,
+    0.996
+   ],
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_plate",
+    "S3_team",
+    "S3_glow",
+    "S3_hazard",
+    "S3_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_Gyroscope_OuterRing",
+   "verts": 864,
+   "triangles": 1736,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000901,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.997,
+    0.906
+   ],
+   "materials": [
+    "S3_base",
+    "S3_metal",
+    "S3_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_Gyroscope_InnerRing",
+   "verts": 678,
+   "triangles": 1364,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000521,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.996,
+    0.989
+   ],
+   "materials": [
+    "S3_plate",
+    "S3_metal",
+    "S3_dark",
+    "S3_team"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_Gyroscope_Rotor",
+   "verts": 1328,
+   "triangles": 2700,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00187,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.984,
+    0.997
+   ],
+   "materials": [
+    "S3_metal",
+    "S3_dark",
+    "S3_team"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [],
+ "triangles_total": 8852,
+ "triangles_fx": 0,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S3_dark": 0.5724,
+   "S3_base": 0.2024,
+   "S3_metal": 0.1143,
+   "S3_plate": 0.0561,
+   "S3_team": 0.0261,
+   "S3_glow": 0.0193,
+   "S3_hazard": 0.0093
+  },
+  "family_share": {
+   "style_base": 0.2024,
+   "style_dark": 0.5724,
+   "style_glow": 0.0193,
+   "style_hazard": 0.0093,
+   "style_metal": 0.1143,
+   "style_plate": 0.0561,
+   "style_team": 0.0261
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_Gyroscope_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "Socket_Mount": {
+   "position_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_Gyroscope_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.2705,
+    -0.184,
+    -0.2563
+   ],
+   [
+    0.2705,
+    0.26,
+    0.2563
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.2705,
+    -0.034,
+    -0.2563
+   ],
+   [
+    0.2705,
+    0.26,
+    0.2563
+   ]
+  ],
+  "housing_inside_mount_cell": true,
+  "housing_policy": "strict: static housing must stay inside the 0.55 m mount cell",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.2705,
+     -0.1851,
+     -0.2563
+    ],
+    [
+     0.2705,
+     0.26,
+     0.2563
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "neighbour_cells_entered": [],
+   "frames": 165
+  },
+  "ground_contact": {
+   "note": "no ground contact (stabiliser inside the block volume; runtime placeholder sphere d 0.442 + ring d 0.598)"
+  },
+  "clearance_min_mm": {
+   "R4M_Gyroscope_OuterRing|R4M_Gyroscope_Yoke": 1.24,
+   "R4M_Gyroscope_InnerRing|R4M_Gyroscope_OuterRing": 0.18,
+   "R4M_Gyroscope_Rotor|R4M_Gyroscope_InnerRing": 0.18
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.2705,
+     -0.184,
+     -0.2563
+    ],
+    [
+     0.2705,
+     0.26,
+     0.2563
+    ]
+   ],
+   "socket_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    -0.0,
+    0.26,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_Gyroscope_Yoke": {
+    "shells": 7,
+    "isolated": 0
+   },
+   "R4M_Gyroscope_OuterRing": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_Gyroscope_InnerRing": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_Gyroscope_Rotor": {
+    "shells": 1,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_Gyroscope_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     0.0,
+     0.26,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 165,
+  "pairs": [
+   [
+    "R4M_Gyroscope_OuterRing",
+    "R4M_Gyroscope_Yoke"
+   ],
+   [
+    "R4M_Gyroscope_InnerRing",
+    "R4M_Gyroscope_Yoke"
+   ],
+   [
+    "R4M_Gyroscope_Rotor",
+    "R4M_Gyroscope_Yoke"
+   ],
+   [
+    "R4M_Gyroscope_InnerRing",
+    "R4M_Gyroscope_OuterRing"
+   ],
+   [
+    "R4M_Gyroscope_Rotor",
+    "R4M_Gyroscope_OuterRing"
+   ],
+   [
+    "R4M_Gyroscope_Rotor",
+    "R4M_Gyroscope_InnerRing"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_Gyroscope_34front.jpg",
+  "R4M_Gyroscope_HERO_eevee.jpg",
+  "R4M_Gyroscope_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_Gyroscope_sil_side.png",
+  "R4M_Gyroscope_sil_front.png",
+  "R4M_Gyroscope_sil_top.png",
+  "R4M_Gyroscope_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_Gyroscope_LOD1.fbx",
+  "triangles": 4426,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   39,
+   51,
+   53,
+   77,
+   101,
+   103,
+   115,
+   127,
+   129,
+   147,
+   165
+  ],
+  "worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0001,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "39": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "51": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "53": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "77": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "101": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "103": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "115": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "127": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "129": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "147": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "165": {
+    "pos_mm": 0.0,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_Gyroscope_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_Gyroscope_Yoke": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_Gyroscope_ROOT"
+   },
+   "R4M_Gyroscope_OuterRing": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_Gyroscope_ROOT"
+   },
+   "R4M_Gyroscope_InnerRing": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_Gyroscope_OuterRing"
+   },
+   "R4M_Gyroscope_Rotor": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     495.0
+    ],
+    "parent": "R4M_Gyroscope_InnerRing"
+   },
+   "Socket_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_Gyroscope_ROOT"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 3,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_Gyroscope.blend": {
+   "sha256": "7eefe2ad2d39294e6e86cfafff33f3d0fae8e53a05fe043f7ce3451d6205a1c9",
+   "bytes": 1448658
+  },
+  "R4M_Gyroscope.fbx": {
+   "sha256": "61e617d34e4de56593089fe67fb48a2d4d298d293354a1dfdc7ff0f2ed05ad4b",
+   "bytes": 371884
+  },
+  "R4M_Gyroscope.glb": {
+   "sha256": "201259db7056e92fc05147ed8551af3518ed2a5f21fe1815c71e9644183b0785",
+   "bytes": 521056
+  },
+  "R4M_Gyroscope_LOD1.fbx": {
+   "sha256": "c6abb69ef48b62837af0af6541fd4e94755ee34e97707228cca566f8f0cee26f",
+   "bytes": 198028
+  },
+  "R4M_Gyroscope_colliders.glb": {
+   "sha256": "739159037f7a99dd152b6ca0418c77b133527b73cab704af77212e634f63c706",
+   "bytes": 515324
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 11.9,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

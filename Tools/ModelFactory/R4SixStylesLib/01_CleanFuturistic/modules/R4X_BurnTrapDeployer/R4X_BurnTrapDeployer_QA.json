@@ -1,0 +1,204 @@
+{
+ "id": "R4X_BurnTrapDeployer",
+ "module": "BurnTrapDeployer",
+ "catalog_number": 52,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik: pulapka podpalajaca",
+ "function_pl": "Rozstawia pulapke: Podpala wrogow w zasiegu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_BurnTrapDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2624,
+   "vertices": 1346,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_BurnTrapDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1372,
+  "vertices": 720,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2624,
+ "triangles_lod1": 1372,
+ "shells": 24,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.216
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_orange",
+  "S1_groove",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.45,
+  0.08
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2624,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_orange",
+    "S1_groove",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2624,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_orange",
+    "S1_groove",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_BurnTrapDeployer_34front.jpg",
+  "R4X_BurnTrapDeployer_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_BurnTrapDeployer.blend": {
+   "sha256": "5b8bb1f438f0bb76b6aa96c444e515f61fdf2cf443b4a84dfe6691b86fb3295b",
+   "bytes": 149215
+  },
+  "R4X_BurnTrapDeployer.fbx": {
+   "sha256": "2b4c5c2bb06c98c5ad02327c5d4d5c1983d760590af05ed9aa3fbda365860d65",
+   "bytes": 76988
+  },
+  "R4X_BurnTrapDeployer.glb": {
+   "sha256": "e5e862b2a21389862de66182e3ad4e47a119ce811a900527d2c7a0cb3c082762",
+   "bytes": 114784
+  },
+  "R4X_BurnTrapDeployer_LOD1.fbx": {
+   "sha256": "8fb13c0367f9da41d5449f34819006bc3d6f4a56b48a716ffe5c426698b71b38",
+   "bytes": 46604
+  },
+  "R4X_BurnTrapDeployer_LOD1.glb": {
+   "sha256": "79aafe264037dd99c0344200a6ef30cb030b52c527195dfcd23f817a19d08e66",
+   "bytes": 80448
+  }
+ },
+ "seconds": 0.9,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

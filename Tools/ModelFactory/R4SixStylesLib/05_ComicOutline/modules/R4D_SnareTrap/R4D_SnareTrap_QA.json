@@ -1,0 +1,260 @@
+{
+ "id": "R4D_SnareTrap",
+ "module": "SnareTrap",
+ "catalog_number": 104,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka unieruchamiajaca",
+ "function_pl": "Unieruchamia wroga na krotki czas.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_SnareTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 768,
+   "vertices": 390,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_SnareTrap_JawL",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 320,
+   "vertices": 176,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_SnareTrap_JawR",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 320,
+   "vertices": 176,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_SnareTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1024,
+  "vertices": 550,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1408,
+ "triangles_lod1": 1024,
+ "shells": 20,
+ "bounds_m": [
+  [
+   -0.235,
+   -0.235,
+   0.0
+  ],
+  [
+   0.235,
+   0.235,
+   0.1997
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "JawL": {
+   "pivot": [
+    -0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "amount": 12,
+    "frames": 24
+   }
+  },
+  "JawR": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "amount": 12,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "JawL",
+   "JawR"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_violet",
+  "S5_ink",
+  "S5_metal",
+  "S5_plate"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 3,
+   "triangles": 1408,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 4,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_violet",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 3,
+   "triangles": 1408,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 2,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_violet",
+    "S5_ink",
+    "S5_metal",
+    "S5_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_SnareTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_SnareTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_SnareTrap.blend": {
+   "sha256": "d18963a0fdfb2d7fd021ee8895e5c5637a4b3886ed6decbd21f7b1a0241c9afa",
+   "bytes": 140335
+  },
+  "R4D_SnareTrap.fbx": {
+   "sha256": "e96269bd50740e06fb3c37f54867c3a79227df9b973400f29104bd84e2efb890",
+   "bytes": 160076
+  },
+  "R4D_SnareTrap.glb": {
+   "sha256": "ca9fddb0d9b3e1bac8e7c1a5e3235ad940ac5c3fcc11303409c6e69b55e94efb",
+   "bytes": 154776
+  },
+  "R4D_SnareTrap_LOD1.fbx": {
+   "sha256": "cba2344c190f7b0dd781671c0af2f516c46686800912789b021bbe0de494a3ba",
+   "bytes": 44492
+  },
+  "R4D_SnareTrap_LOD1.glb": {
+   "sha256": "33285fc78a6528d5a4209d7eac276ecfaa005e2e54dad899ed2df3283c2cb915",
+   "bytes": 66708
+  }
+ },
+ "seconds": 2.5,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4D_SnareTrap_Body_Outline",
+   "R4D_SnareTrap_JawL_Outline",
+   "R4D_SnareTrap_JawR_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1408,
+  "reimport": {
+   ".fbx": {
+    "meshes": 6,
+    "outlines": 3,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 6,
+    "outlines": 3,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

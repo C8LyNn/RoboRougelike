@@ -1,0 +1,206 @@
+{
+ "id": "R4X_SnareTrapDeployer",
+ "module": "SnareTrapDeployer",
+ "catalog_number": 50,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik: pulapka unieruchamiajaca",
+ "function_pl": "Rozstawia pulapke: Unieruchamia wroga na krotki czas.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_SnareTrapDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 3656,
+   "vertices": 1962,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_SnareTrapDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 3512,
+  "vertices": 1890,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 3656,
+ "triangles_lod1": 3512,
+ "shells": 70,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.0867
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_violet",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3656,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_violet",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3656,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_violet",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_SnareTrapDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_SnareTrapDeployer.blend": {
+   "sha256": "b24915df538c9e78a07e1ee1297100ab578149edaed665c83ee4b87c3c6e80c4",
+   "bytes": 190383
+  },
+  "R4X_SnareTrapDeployer.fbx": {
+   "sha256": "21b69a12de205e7290e0b156d9ece9c2eb5b6733dbbfe7a1321121a91bbc87ce",
+   "bytes": 96844
+  },
+  "R4X_SnareTrapDeployer.glb": {
+   "sha256": "cc6d2047afd8dd9acee72b22355942b36e9b5c4b731d096b4c8ba7607d0fd526",
+   "bytes": 231204
+  },
+  "R4X_SnareTrapDeployer_LOD1.fbx": {
+   "sha256": "1696e9608da3b94bef8361887f4a125713cf9cb1a6ef143acdd3d85cadc6e1cc",
+   "bytes": 91148
+  },
+  "R4X_SnareTrapDeployer_LOD1.glb": {
+   "sha256": "7168a37caaceb06d386a1bc7a705014a972e9c61afb36328cbd4d899d84a2f20",
+   "bytes": 221232
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

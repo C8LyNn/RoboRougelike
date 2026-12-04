@@ -1,0 +1,107 @@
+{
+ "id": "R4M_MagneticGrapple",
+ "source": "R41_Turret_v6.1 locked palette (values read from the real FBX by r4_style_probe.py)",
+ "four_dominant_families": {
+  "1_dark_gunmetal": [
+   "Armor_Dark",
+   "Armor_Gunmetal"
+  ],
+  "2_light_steel": [
+   "Armor_Plate_Light",
+   "Steel_Light"
+  ],
+  "3_team_red": [
+   "TeamColor_Red"
+  ],
+  "4_hazard_yellow": [
+   "Hazard_Yellow"
+  ]
+ },
+ "technical_slots": [
+  "Energy_Hot",
+  "Barrel_Heat",
+  "Sensor_Eye_Red",
+  "Muzzle_Flash"
+ ],
+ "materials_used": {
+  "S3_base": {
+   "rgb": [
+    0.04,
+    0.48,
+    0.42
+   ],
+   "metal": 0.0,
+   "rough": 0.66
+  },
+  "S3_dark": {
+   "rgb": [
+    0.01,
+    0.03,
+    0.14
+   ],
+   "metal": 0.0,
+   "rough": 0.66
+  },
+  "S3_glow": {
+   "rgb": [
+    0.02,
+    0.75,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.3,
+   "emit": [
+    0.02,
+    0.75,
+    1.0
+   ],
+   "estr": 2.0
+  },
+  "S3_hazard": {
+   "rgb": [
+    0.95,
+    0.62,
+    0.02
+   ],
+   "metal": 0.0,
+   "rough": 0.55
+  },
+  "S3_heat": {
+   "rgb": [
+    0.02,
+    0.14,
+    0.62
+   ],
+   "metal": 0.0,
+   "rough": 0.6
+  },
+  "S3_metal": {
+   "rgb": [
+    0.02,
+    0.14,
+    0.62
+   ],
+   "metal": 0.0,
+   "rough": 0.6
+  },
+  "S3_plate": {
+   "rgb": [
+    0.95,
+    0.62,
+    0.02
+   ],
+   "metal": 0.0,
+   "rough": 0.55
+  },
+  "S3_team": {
+   "rgb": [
+    0.3,
+    0.62,
+    0.02
+   ],
+   "metal": 0.0,
+   "rough": 0.62
+  }
+ },
+ "team_colour_note": "TeamColor_Red is the only per-team tint slot (as R41)."
+}

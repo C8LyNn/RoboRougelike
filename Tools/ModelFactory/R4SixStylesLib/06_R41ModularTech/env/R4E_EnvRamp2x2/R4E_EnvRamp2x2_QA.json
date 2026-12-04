@@ -1,0 +1,158 @@
+{
+ "id": "R4E_EnvRamp2x2",
+ "module": "EnvRamp2x2",
+ "catalog_number": 904,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Rampa 2x2",
+ "function_pl": "Podjazd na wysokosc jednej komorki (2x2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvRamp2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 748,
+   "vertices": 418,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvRamp2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 340,
+  "vertices": 186,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 748,
+ "triangles_lod1": 340,
+ "shells": 22,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.549,
+   0.0
+  ],
+  [
+   0.549,
+   0.549,
+   0.5455
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.55,
+   0.0
+  ],
+  [
+   0.55,
+   0.55,
+   0.57
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvRamp2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvRamp2x2.blend": {
+   "sha256": "0cfcfde2d7af89b8fe7aef4b4d84f3d1e230259eee821ef259c82861caff67cc",
+   "bytes": 105707
+  },
+  "R4E_EnvRamp2x2.fbx": {
+   "sha256": "c1ab33d99483c41755812fb41960a7508fbba2222e9d3b82f4666a95b9c19602",
+   "bytes": 33692
+  },
+  "R4E_EnvRamp2x2.glb": {
+   "sha256": "982371caacd92fa93df129c6e1e15fb212b2f87fa231645b9b32504123ba6284",
+   "bytes": 52900
+  },
+  "R4E_EnvRamp2x2_LOD1.fbx": {
+   "sha256": "e14b8cac039eac512e36e4fdb3ca38d32403b4c0a9b2b3312467cd244cc3d831",
+   "bytes": 25004
+  },
+  "R4E_EnvRamp2x2_LOD1.glb": {
+   "sha256": "bde7627a4e7f2c90e6d5eba456e11906cf9b288a70308c7aa6ff40857f952956",
+   "bytes": 28980
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

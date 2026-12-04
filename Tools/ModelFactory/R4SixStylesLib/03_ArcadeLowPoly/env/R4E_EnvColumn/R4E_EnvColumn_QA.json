@@ -1,0 +1,158 @@
+{
+ "id": "R4E_EnvColumn",
+ "module": "EnvColumn",
+ "catalog_number": 906,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Kolumna",
+ "function_pl": "Slup nosny bazy (1x1, 3 komorki wysokosci).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvColumn_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 644,
+   "vertices": 328,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvColumn_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 308,
+  "vertices": 160,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 644,
+ "triangles_lod1": 308,
+ "shells": 5,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   1.62
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   1.65
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 644,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 644,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvColumn_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvColumn.blend": {
+   "sha256": "c69ab731fa1caad81eb0d1ac637df524c8f4de0888f8264bd5454a8e3bd10199",
+   "bytes": 101646
+  },
+  "R4E_EnvColumn.fbx": {
+   "sha256": "d7486b3fd2adcdbaee036f8ff47f4d491aaaf73bd5d6382ed358815e170c6f19",
+   "bytes": 29564
+  },
+  "R4E_EnvColumn.glb": {
+   "sha256": "2e3b645c338bd0d712f55ea170be7ec9ed412ca6c6312c575697b105b1b88500",
+   "bytes": 46808
+  },
+  "R4E_EnvColumn_LOD1.fbx": {
+   "sha256": "d3fa283a203322cece43b7a10f17c8bcc157ffc64c9df1e591fab947fc0d0872",
+   "bytes": 22668
+  },
+  "R4E_EnvColumn_LOD1.glb": {
+   "sha256": "fed6f66f9c0ec30a0ce447f7501e400522ddcda687b830a82827e19d2610fdb8",
+   "bytes": 25376
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

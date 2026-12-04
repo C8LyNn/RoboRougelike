@@ -1,0 +1,150 @@
+{
+ "id": "R4M_OmniDrive",
+ "kind": "R3PartKind.OmniDrive",
+ "game_name": "Nap\u0119d omni (MOV005)",
+ "units": "meter 1:1",
+ "axes": "file/Unity +Z forward, +Y up",
+ "cell": "logical 1x1x1 on 0.55 m grid; mount = Socket_Mount_Bottom",
+ "hierarchy": {
+  "R4M_OmniDrive_ROOT": null,
+  "R4M_OmniDrive_MotorPod": "R4M_OmniDrive_ROOT",
+  "R4M_OmniDrive_Hub": "R4M_OmniDrive_ROOT",
+  "RollerAxle_01": "R4M_OmniDrive_Hub",
+  "RollerAxle_02": "R4M_OmniDrive_Hub",
+  "RollerAxle_03": "R4M_OmniDrive_Hub",
+  "RollerAxle_04": "R4M_OmniDrive_Hub",
+  "RollerAxle_05": "R4M_OmniDrive_Hub",
+  "RollerAxle_06": "R4M_OmniDrive_Hub",
+  "RollerAxle_07": "R4M_OmniDrive_Hub",
+  "RollerAxle_08": "R4M_OmniDrive_Hub",
+  "RollerAxle_09": "R4M_OmniDrive_Hub",
+  "RollerAxle_10": "R4M_OmniDrive_Hub",
+  "R4M_OmniDrive_Roller_01": "RollerAxle_01",
+  "R4M_OmniDrive_Roller_02": "RollerAxle_02",
+  "R4M_OmniDrive_Roller_03": "RollerAxle_03",
+  "R4M_OmniDrive_Roller_04": "RollerAxle_04",
+  "R4M_OmniDrive_Roller_05": "RollerAxle_05",
+  "R4M_OmniDrive_Roller_06": "RollerAxle_06",
+  "R4M_OmniDrive_Roller_07": "RollerAxle_07",
+  "R4M_OmniDrive_Roller_08": "RollerAxle_08",
+  "R4M_OmniDrive_Roller_09": "RollerAxle_09",
+  "R4M_OmniDrive_Roller_10": "RollerAxle_10",
+  "Wheel_Axle": "R4M_OmniDrive_ROOT",
+  "Socket_Mount": "R4M_OmniDrive_ROOT",
+  "GroundProbe": "R4M_OmniDrive_ROOT",
+  "R4M_OmniDrive_MotorPod_Outline": "R4M_OmniDrive_MotorPod",
+  "R4M_OmniDrive_Hub_Outline": "R4M_OmniDrive_Hub",
+  "R4M_OmniDrive_Roller_01_Outline": "R4M_OmniDrive_Roller_01",
+  "R4M_OmniDrive_Roller_02_Outline": "R4M_OmniDrive_Roller_02",
+  "R4M_OmniDrive_Roller_03_Outline": "R4M_OmniDrive_Roller_03",
+  "R4M_OmniDrive_Roller_04_Outline": "R4M_OmniDrive_Roller_04",
+  "R4M_OmniDrive_Roller_05_Outline": "R4M_OmniDrive_Roller_05",
+  "R4M_OmniDrive_Roller_06_Outline": "R4M_OmniDrive_Roller_06",
+  "R4M_OmniDrive_Roller_07_Outline": "R4M_OmniDrive_Roller_07",
+  "R4M_OmniDrive_Roller_08_Outline": "R4M_OmniDrive_Roller_08",
+  "R4M_OmniDrive_Roller_09_Outline": "R4M_OmniDrive_Roller_09",
+  "R4M_OmniDrive_Roller_10_Outline": "R4M_OmniDrive_Roller_10"
+ },
+ "node_roles": {
+  "R4M_OmniDrive_ROOT": {
+   "unity_up": "+Y",
+   "unity_forward": "+Z",
+   "unit": "meter",
+   "version": "v2-port",
+   "weapon_kind": "R3PartKind.OmniDrive",
+   "style": "S7 05 Comic Outline",
+   "issue": "#938",
+   "side": "motor pod on +X (inner side when mounted on the LEFT); right side = parent scale X -1",
+   "s7_style": "5"
+  },
+  "R4M_OmniDrive_MotorPod": {
+   "mount_port": "R4 Robocraft-style port: 0.509 m square, outer face +0.260 m (block face), face-centre coupling",
+   "role": "static motor pod (+X) with fins, bracket and dovetail mount rail"
+  },
+  "R4M_OmniDrive_Hub": {
+   "role": "driven hub + side plates: rotates about local X (Wheel_Axle)"
+  },
+  "R4M_OmniDrive_Roller_01": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_02": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_03": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_04": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_05": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_06": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_07": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_08": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_09": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "R4M_OmniDrive_Roller_10": {
+   "role": "free roller at 45 deg: spins about its own local X (RollerAxle_xx)"
+  },
+  "Wheel_Axle": {
+   "role": "axle axis marker: local +Z = file +X"
+  },
+  "Socket_Mount": {
+   "role": "dovetail rail top face, normal +Y"
+  },
+  "GroundProbe": {
+   "role": "ground contact (lowest roller) at rest (0,-0.442,0)"
+  },
+  "R4M_OmniDrive_MotorPod_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Hub_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_01_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_02_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_03_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_04_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_05_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_06_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_07_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_08_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_09_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  },
+  "R4M_OmniDrive_Roller_10_Outline": {
+   "s7_role": "outline (render-only inverted hull, back-face culled; optional in Unity if a shader outline is used)"
+  }
+ },
+ "muzzles": [],
+ "visible_exits_note": "",
+ "notes": [
+  "Rollers are separate free bodies on RollerAxle_xx empties at 45 deg; strafe = roller spin with the hub held.",
+  "S7 style library variant: S7 05 Comic Outline (style layer s7layer.py over the unchanged builder; contract identical to the source part)",
+  "05 contour: 12 *_Outline objects (inverted hull 10 mm, material S5_outline, back-face culling); excluded from collision / palette checks"
+ ]
+}

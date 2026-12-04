@@ -1,0 +1,246 @@
+{
+ "id": "R4X_FlyingDroneDeployer",
+ "module": "FlyingDroneDeployer",
+ "catalog_number": 57,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik dronow latajacych",
+ "function_pl": "Wypuszcza drony latajace (dron skladany z istniejacych czesci).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_FlyingDroneDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1124,
+   "vertices": 600,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_FlyingDroneDeployer_Iris",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 120,
+   "vertices": 66,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_FlyingDroneDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1196,
+  "vertices": 642,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1244,
+ "triangles_lod1": 1196,
+ "shells": 24,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.253
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Iris": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Iris"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_cyan",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1244,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1244,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_FlyingDroneDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_FlyingDroneDeployer.blend": {
+   "sha256": "a1d2cdf3d5acd0fa36e7bcc0a14eb5b5bf53a146f8bde0644849256c5ddb6faa",
+   "bytes": 122861
+  },
+  "R4X_FlyingDroneDeployer.fbx": {
+   "sha256": "b3801897421c602d13134a96dce7e7980a5b79fc9919246c33b702761f3876a1",
+   "bytes": 101372
+  },
+  "R4X_FlyingDroneDeployer.glb": {
+   "sha256": "6a830fa50108a9feaa99fbb9447aef6d43bd581f6774bff0087bbd7e2f24de25",
+   "bytes": 87736
+  },
+  "R4X_FlyingDroneDeployer_LOD1.fbx": {
+   "sha256": "c23bc70f19b29e77d43e9163beb40b53fd41e9201375843f24b6684df8efd5f9",
+   "bytes": 46108
+  },
+  "R4X_FlyingDroneDeployer_LOD1.glb": {
+   "sha256": "b74b49fab9c9fb04c5571bf7ab318d80abf17c554ef2dca590f99297ed74cc0a",
+   "bytes": 80288
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

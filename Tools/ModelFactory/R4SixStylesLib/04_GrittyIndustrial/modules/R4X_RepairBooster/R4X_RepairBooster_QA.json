@@ -1,0 +1,210 @@
+{
+ "id": "R4X_RepairBooster",
+ "module": "RepairBooster",
+ "catalog_number": 21,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz naprawy",
+ "function_pl": "Pasywnie wzmacnia efekty naprawy.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RepairBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1408,
+   "vertices": 758,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RepairBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 840,
+  "vertices": 454,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1408,
+ "triangles_lod1": 840,
+ "shells": 27,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2516
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_green",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1408,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1408,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_green",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RepairBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RepairBooster.blend": {
+   "sha256": "2f220ff04cedd74580f960f21727226dc70e3f58966a6d01b7ceb72aa9b23679",
+   "bytes": 125915
+  },
+  "R4X_RepairBooster.fbx": {
+   "sha256": "3dfbfe59301f40a9dfdf30ad67dfa74610f205a927b8d7cc75671ece89070f46",
+   "bytes": 53148
+  },
+  "R4X_RepairBooster.glb": {
+   "sha256": "905dad9d7383a18734ecd8520aba901e058a1d00032c7e8a1180474653258674",
+   "bytes": 96548
+  },
+  "R4X_RepairBooster_LOD1.fbx": {
+   "sha256": "400f77d827763a782e334e56bb1b87b3c9fefeff452128d93c98743c3d735c17",
+   "bytes": 38636
+  },
+  "R4X_RepairBooster_LOD1.glb": {
+   "sha256": "1426decabfb839323570bbb301d89fdd0778e01c6fa0139c2fac11e72e103772",
+   "bytes": 66920
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

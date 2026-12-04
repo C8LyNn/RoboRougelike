@@ -1,0 +1,167 @@
+{
+ "id": "R4E_EnvBarrier",
+ "module": "EnvBarrier",
+ "catalog_number": 907,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Bariera",
+ "function_pl": "Przeszkoda / bariera betonowa (2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvBarrier_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 568,
+   "vertices": 316,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvBarrier_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 200,
+  "vertices": 108,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 568,
+ "triangles_lod1": 200,
+ "shells": 16,
+ "bounds_m": [
+  [
+   -0.546,
+   -0.2412,
+   0.0
+  ],
+  [
+   0.546,
+   0.2412,
+   0.6
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.275,
+   0.0
+  ],
+  [
+   0.55,
+   0.275,
+   0.62
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_amber",
+  "S2_metal",
+  "S2_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 568,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_amber",
+    "S2_metal",
+    "S2_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 568,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_amber",
+    "S2_metal",
+    "S2_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvBarrier_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvBarrier.blend": {
+   "sha256": "ec0e603ca9e4e7e4f8abcefae85e23fcb650c70ec14ae76a37df021cc447c385",
+   "bytes": 103594
+  },
+  "R4E_EnvBarrier.fbx": {
+   "sha256": "12f3c14596a972e1875aa6692b40e0bb50458a1707529e9756fd8b50c634ad83",
+   "bytes": 33564
+  },
+  "R4E_EnvBarrier.glb": {
+   "sha256": "1f40b46a3c1327e30d00e1c4676adf5aa1eb7aac168f69621e90f82ca92da0e6",
+   "bytes": 42480
+  },
+  "R4E_EnvBarrier_LOD1.fbx": {
+   "sha256": "2f198e918afffe904280e74ea0798e5f0127e2f3b8a2bb95b85f37d0f12a3651",
+   "bytes": 23852
+  },
+  "R4E_EnvBarrier_LOD1.glb": {
+   "sha256": "a910c37971d7e5c488caf7c3c2a71e08b2378f5ed602e1c04a253fca985d2959",
+   "bytes": 19868
+  }
+ },
+ "seconds": 2.1,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

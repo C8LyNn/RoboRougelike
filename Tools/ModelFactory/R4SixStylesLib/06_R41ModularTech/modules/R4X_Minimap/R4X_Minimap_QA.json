@@ -1,0 +1,201 @@
+{
+ "id": "R4X_Minimap",
+ "module": "Minimap",
+ "catalog_number": 45,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Minimapa / modul kartograficzny",
+ "function_pl": "Odkrywa mape i pokazuje otoczenie.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Minimap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1092,
+   "vertices": 600,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Minimap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 572,
+  "vertices": 316,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1092,
+ "triangles_lod1": 572,
+ "shells": 27,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.1444
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_cyan",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1092,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_cyan",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1092,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_cyan",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Minimap_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Minimap.blend": {
+   "sha256": "16d096ae0406264d00371c5c49fc1d46389a820416350c575150ebfc5103b426",
+   "bytes": 118683
+  },
+  "R4X_Minimap.fbx": {
+   "sha256": "00c17dde2b8fb756784239d79e4b5803c69b534ba2fb5d1ae062f0807b157e1c",
+   "bytes": 48588
+  },
+  "R4X_Minimap.glb": {
+   "sha256": "9c1c593ccc2d42dc3e3183e535dfa52cd454ec97acae2c08dc0b38bf2b20972c",
+   "bytes": 75012
+  },
+  "R4X_Minimap_LOD1.fbx": {
+   "sha256": "560bac85cfa3fcd1cf81e8c9bb279507dc2a2160d88fd77d51bf5eed81e2ed9c",
+   "bytes": 34972
+  },
+  "R4X_Minimap_LOD1.glb": {
+   "sha256": "508158241604dcefdf21b913b85535f387fe029ccd565327d4b77c56c1069655",
+   "bytes": 46080
+  }
+ },
+ "seconds": 2.1,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

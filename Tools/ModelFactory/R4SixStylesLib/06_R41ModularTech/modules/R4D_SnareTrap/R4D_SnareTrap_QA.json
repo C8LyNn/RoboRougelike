@@ -1,0 +1,234 @@
+{
+ "id": "R4D_SnareTrap",
+ "module": "SnareTrap",
+ "catalog_number": 104,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka unieruchamiajaca",
+ "function_pl": "Unieruchamia wroga na krotki czas.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_SnareTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 640,
+   "vertices": 326,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_SnareTrap_JawL",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 320,
+   "vertices": 176,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_SnareTrap_JawR",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 320,
+   "vertices": 176,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_SnareTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1024,
+  "vertices": 550,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1280,
+ "triangles_lod1": 1024,
+ "shells": 20,
+ "bounds_m": [
+  [
+   -0.233,
+   -0.233,
+   0.0
+  ],
+  [
+   0.233,
+   0.233,
+   0.1995
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "JawL": {
+   "pivot": [
+    -0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "amount": 12,
+    "frames": 24
+   }
+  },
+  "JawR": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "amount": 12,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "JawL",
+   "JawR"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_violet",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 3,
+   "triangles": 1280,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 4,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_violet",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 3,
+   "triangles": 1280,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 2,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_violet",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_SnareTrap_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_SnareTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_SnareTrap.blend": {
+   "sha256": "ee9c06d8e030593c6d6c29fe73953322d01d38b0cbac21f4b6d5571373e47e84",
+   "bytes": 123047
+  },
+  "R4D_SnareTrap.fbx": {
+   "sha256": "03db6d90003bb6204958e90582d91545643f4deecce6ce57238343ffbcec219c",
+   "bytes": 87772
+  },
+  "R4D_SnareTrap.glb": {
+   "sha256": "c910f2a0d0a272706255429af437f05766aa590155be62ce7151bfc02aecc79c",
+   "bytes": 80840
+  },
+  "R4D_SnareTrap_LOD1.fbx": {
+   "sha256": "1bec56c16e38c261c0141dcb566fecb8f8b37fd5301d03e4f501bcfce762bdac",
+   "bytes": 42444
+  },
+  "R4D_SnareTrap_LOD1.glb": {
+   "sha256": "e7214e67e514043fcfb898d05475e2e7f23c3d31e71a152f206bf8713c4ed2c8",
+   "bytes": 66616
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

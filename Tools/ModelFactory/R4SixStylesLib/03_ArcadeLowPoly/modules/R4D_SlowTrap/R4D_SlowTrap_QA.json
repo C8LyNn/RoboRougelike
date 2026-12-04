@@ -1,0 +1,165 @@
+{
+ "id": "R4D_SlowTrap",
+ "module": "SlowTrap",
+ "catalog_number": 105,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka spowalniajaca",
+ "function_pl": "Spowalnia wrogow w polu dzialania.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_SlowTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 580,
+   "vertices": 308,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_SlowTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 580,
+  "vertices": 308,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 580,
+ "triangles_lod1": 580,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.2186,
+   -0.2439,
+   0.0
+  ],
+  [
+   0.2186,
+   0.24,
+   0.15
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_cyan",
+  "S3_metal",
+  "S3_plate"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 580,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 580,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_SlowTrap_34front.jpg",
+  "R4D_SlowTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_SlowTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_SlowTrap.blend": {
+   "sha256": "73aebb395ec24eb7e2ac3ae562c63a30fe805aae6375d2e5dbc66133b0bb6cd3",
+   "bytes": 102163
+  },
+  "R4D_SlowTrap.fbx": {
+   "sha256": "7b88bc145af92ef7fa840d9fef0242e81bb78aed7f5a1ca586849c0153a72939",
+   "bytes": 34620
+  },
+  "R4D_SlowTrap.glb": {
+   "sha256": "6c9d5a4584e70ee865a07c3778b65465f5304087e80d90ccb53a0f01531e541a",
+   "bytes": 42596
+  },
+  "R4D_SlowTrap_LOD1.fbx": {
+   "sha256": "c2722cc631dbfdc0565aab4cf292e142df75fae9dd3706562ac397e23ee3c961",
+   "bytes": 34620
+  },
+  "R4D_SlowTrap_LOD1.glb": {
+   "sha256": "981d9466b1c95cc0fe5f783b685874b6aa0c5d9e47081693022d4993dba537f1",
+   "bytes": 42596
+  }
+ },
+ "seconds": 1.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

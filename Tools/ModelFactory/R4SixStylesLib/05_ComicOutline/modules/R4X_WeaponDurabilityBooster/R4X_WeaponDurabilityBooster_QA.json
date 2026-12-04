@@ -1,0 +1,222 @@
+{
+ "id": "R4X_WeaponDurabilityBooster",
+ "module": "WeaponDurabilityBooster",
+ "catalog_number": 38,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wytrzymalosc broni",
+ "function_pl": "Pasywnie zwieksza wytrzymalosc broni.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_WeaponDurabilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1232,
+   "vertices": 630,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_WeaponDurabilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 648,
+  "vertices": 338,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1232,
+ "triangles_lod1": 648,
+ "shells": 9,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.17
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_glow_red",
+  "S5_ink",
+  "S5_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1232,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_ink",
+    "S5_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1232,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_glow_red",
+    "S5_ink",
+    "S5_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_WeaponDurabilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_WeaponDurabilityBooster.blend": {
+   "sha256": "768ae4040cbc3503af44adaba4236b6519b0753364953e7f0e5255f5bea76476",
+   "bytes": 130042
+  },
+  "R4X_WeaponDurabilityBooster.fbx": {
+   "sha256": "d2f30cd1c06f0594b627d869648b5e4d56a70dd2fad7533f6156b4433748a176",
+   "bytes": 78860
+  },
+  "R4X_WeaponDurabilityBooster.glb": {
+   "sha256": "f39e89e00744eb56322e906430f8249575ddb3a855974dcf515382de9bd6fa34",
+   "bytes": 120208
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.fbx": {
+   "sha256": "30a5af13f99631e844a2c7c54e6575ef8d2440b7d128cd3e82ead39bad34c955",
+   "bytes": 34348
+  },
+  "R4X_WeaponDurabilityBooster_LOD1.glb": {
+   "sha256": "d1881090f7c48718655aa87e13dae5ad1851d7d53d806da71e4df539a8049b27",
+   "bytes": 48140
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4X_WeaponDurabilityBooster_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 1232,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

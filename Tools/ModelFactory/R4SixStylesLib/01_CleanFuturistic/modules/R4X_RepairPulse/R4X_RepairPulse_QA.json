@@ -1,0 +1,198 @@
+{
+ "id": "R4X_RepairPulse",
+ "module": "RepairPulse",
+ "catalog_number": 4,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Impuls naprawczy",
+ "function_pl": "Aktywny impuls naprawiajacy pobliskie czesci.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RepairPulse_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1416,
+   "vertices": 714,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RepairPulse_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 488,
+  "vertices": 250,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1416,
+ "triangles_lod1": 488,
+ "shells": 5,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.1912
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_green",
+  "S1_groove"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_green",
+    "S1_groove"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1416,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_green",
+    "S1_groove"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RepairPulse_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RepairPulse.blend": {
+   "sha256": "445fa440a5678006a24fbee3d71509a53143067f7bf26f31f800edd9c378c5ca",
+   "bytes": 115906
+  },
+  "R4X_RepairPulse.fbx": {
+   "sha256": "af278165bb355798bed2a052c1ac3c1e887151d94785517c08f04ff7e330fb62",
+   "bytes": 49228
+  },
+  "R4X_RepairPulse.glb": {
+   "sha256": "00bcdda765b05157cbf41916cc27bbe22674e9f26b215cb97c36a656571f158c",
+   "bytes": 58728
+  },
+  "R4X_RepairPulse_LOD1.fbx": {
+   "sha256": "b8b161659ca55d4fa556da48174b132d0b00912370172e957eecf38ee9e7b2cf",
+   "bytes": 28236
+  },
+  "R4X_RepairPulse_LOD1.glb": {
+   "sha256": "04e9b08a73cb8d9f67d180e0687eeb61475a93f22771a2c42a34834f17be713c",
+   "bytes": 28324
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

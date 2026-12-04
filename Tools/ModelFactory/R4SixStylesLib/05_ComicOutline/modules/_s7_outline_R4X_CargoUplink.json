@@ -1,0 +1,98 @@
+{
+ "R4X_CargoUplink": {
+  "outlines": 1,
+  "tris": 784,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DeployableAmplifier": {
+  "outlines": 2,
+  "tris": 1332,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Minimap": {
+  "outlines": 1,
+  "tris": 876,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ModuleAmplifier": {
+  "outlines": 1,
+  "tris": 772,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ModuleDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1164,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_MovementDurabilityBooster": {
+  "outlines": 2,
+  "tris": 1572,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_OrbAmplifier": {
+  "outlines": 2,
+  "tris": 1516,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Radar": {
+  "outlines": 2,
+  "tris": 1076,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RewardReroll": {
+  "outlines": 2,
+  "tris": 1800,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_SalvageOptimizer": {
+  "outlines": 1,
+  "tris": 440,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_WeakPointScanner": {
+  "outlines": 1,
+  "tris": 1760,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_WeaponDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1232,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ }
+}

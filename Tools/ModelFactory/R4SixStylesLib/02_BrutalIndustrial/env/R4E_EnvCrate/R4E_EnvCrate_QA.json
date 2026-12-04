@@ -1,0 +1,164 @@
+{
+ "id": "R4E_EnvCrate",
+ "module": "EnvCrate",
+ "catalog_number": 909,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Skrzynia",
+ "function_pl": "Skrzynia transportowa (przeszkoda, 1x1x1).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvCrate_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 804,
+   "vertices": 456,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvCrate_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 132,
+  "vertices": 72,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 804,
+ "triangles_lod1": 132,
+ "shells": 27,
+ "bounds_m": [
+  [
+   -0.255,
+   -0.255,
+   0.0
+  ],
+  [
+   0.255,
+   0.255,
+   0.5
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   0.52
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_metal",
+  "S2_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 804,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_metal",
+    "S2_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 804,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_metal",
+    "S2_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvCrate_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvCrate.blend": {
+   "sha256": "171b337069c50d10b77e5844b83375bae3ae1ca9a20b1c68dd45c5e1617568a2",
+   "bytes": 104421
+  },
+  "R4E_EnvCrate.fbx": {
+   "sha256": "bd17242bc62e01d2479ad5f0509752f3d44ab2f33009254a55043966b364eda2",
+   "bytes": 33436
+  },
+  "R4E_EnvCrate.glb": {
+   "sha256": "eca3308ceecb51c42a692c35f7261fddb74287e75ed69ca485cd6ffbdefedbb2",
+   "bytes": 53816
+  },
+  "R4E_EnvCrate_LOD1.fbx": {
+   "sha256": "e9355c3c851d465ada8abf5185fb7bde7930fafa975ebcd58cce3b6e881cca00",
+   "bytes": 20620
+  },
+  "R4E_EnvCrate_LOD1.glb": {
+   "sha256": "2bebc8a76acb120a8c5a9b07bc6cb7d448a32cd25094566569c66e988b51cf00",
+   "bytes": 14020
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,240 @@
+{
+ "id": "R4X_HoverEngine",
+ "module": "HoverEngine",
+ "catalog_number": 16,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Silnik poduszkowy",
+ "function_pl": "Unosi robota nad ziemia.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "up",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.18,
+    0.18
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "up",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 4,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 95.1,
+   "recessed_pct": 4.9,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "up",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_HoverEngine_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1264,
+   "vertices": 644,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_HoverEngine_Fan",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 348,
+   "vertices": 186,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_HoverEngine_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 908,
+  "vertices": 478,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1612,
+ "triangles_lod1": 908,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.258,
+   -0.258,
+   -0.26
+  ],
+  [
+   0.258,
+   0.258,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Fan": {
+   "pivot": [
+    0.0,
+    0.0,
+    -0.14
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 16
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Fan"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "FX_Thrust"
+ ],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_cyan",
+  "S1_metal"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1612,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_cyan",
+    "S1_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1612,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_cyan",
+    "S1_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_HoverEngine_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_HoverEngine.blend": {
+   "sha256": "c97f8fb89ce8e1303ffa42203cf587eb9d4db9120314724930e465c5d9e1e594",
+   "bytes": 126725
+  },
+  "R4X_HoverEngine.fbx": {
+   "sha256": "f56b63aa7c7b4d0520fc3f597b9070c65b3934c42058b9e4bdeb4d409fcd6ac4",
+   "bytes": 110092
+  },
+  "R4X_HoverEngine.glb": {
+   "sha256": "1ef6768d399c8f89d7111bad220be074b0fa2737779cf00cdae5861da8aaefbb",
+   "bytes": 76876
+  },
+  "R4X_HoverEngine_LOD1.fbx": {
+   "sha256": "defe98ca0554435d3affd04dd46d242661778af2f3e8d809f1ad1d23fc6216be",
+   "bytes": 41068
+  },
+  "R4X_HoverEngine_LOD1.glb": {
+   "sha256": "b15e63b85550ecc9b39bee3a41604495cc0100a48761ee86d4d5b637b0859b5e",
+   "bytes": 55760
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

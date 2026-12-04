@@ -1,0 +1,250 @@
+{
+ "id": "R4X_DirectionalEMP",
+ "module": "DirectionalEMP",
+ "catalog_number": 26,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "EMP kierunkowy",
+ "function_pl": "Impuls EMP wystrzeliwany w jednym kierunku.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "back",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.22,
+    0.22
+   ],
+   "offset": [
+    0.0,
+    -0.06364
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 2,
+ "contact_mask_local_proposal": 40,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DirectionalEMP_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2300,
+   "vertices": 1218,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DirectionalEMP_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 994,
+  "vertices": 529,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2300,
+ "triangles_lod1": 994,
+ "shells": 36,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.16
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "FX_Emit"
+ ],
+ "materials": [
+  "S4_alt",
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_blue",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2300,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_blue",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2300,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_blue",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DirectionalEMP_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DirectionalEMP.blend": {
+   "sha256": "41ff2cc52b6b4f5e5b2394110ced4a1b1beeb4e84affbf52dbdd0a8bdaca938a",
+   "bytes": 151291
+  },
+  "R4X_DirectionalEMP.fbx": {
+   "sha256": "dbfec1aead79ff693b7b4d68168abe73848a183c6d702263aa7a997669605d9c",
+   "bytes": 76732
+  },
+  "R4X_DirectionalEMP.glb": {
+   "sha256": "3f4002872a186512d27e0d216d0ca02b0abba08bbc248eab006072268bd6c5e6",
+   "bytes": 122532
+  },
+  "R4X_DirectionalEMP_LOD1.fbx": {
+   "sha256": "fbc73e658bfd61eae1ad0b67ee65b9798b13e6aaddabdd5de95fac280ace1550",
+   "bytes": 43788
+  },
+  "R4X_DirectionalEMP_LOD1.glb": {
+   "sha256": "dae305edd101a3c8d2c6891af3214448b6631720466737d4c6d56092516efbb8",
+   "bytes": 60896
+  }
+ },
+ "seconds": 0.9,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

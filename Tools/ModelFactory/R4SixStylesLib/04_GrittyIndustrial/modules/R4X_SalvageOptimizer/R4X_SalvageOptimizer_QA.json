@@ -1,0 +1,210 @@
+{
+ "id": "R4X_SalvageOptimizer",
+ "module": "SalvageOptimizer",
+ "catalog_number": 35,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Optymalizator zlomu",
+ "function_pl": "Pasywnie zwieksza zysk ze zbieranego zlomu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_SalvageOptimizer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 640,
+   "vertices": 354,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_SalvageOptimizer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 392,
+  "vertices": 214,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 640,
+ "triangles_lod1": 392,
+ "shells": 17,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.19
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_amber",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 640,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_amber",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 640,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_amber",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_SalvageOptimizer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_SalvageOptimizer.blend": {
+   "sha256": "70160a1283a72f5646e0fded03a75ff2b8a3a0e161c1d0219df60501eada8317",
+   "bytes": 108197
+  },
+  "R4X_SalvageOptimizer.fbx": {
+   "sha256": "49e6e750dc0df11264034ab85cf0928c285e77f45b83f7df15caaf1bbf1dc4c8",
+   "bytes": 38924
+  },
+  "R4X_SalvageOptimizer.glb": {
+   "sha256": "9ce432b70434ef0c6703bafa1c16a25334996ef07d2975214d17e9a7e6435305",
+   "bytes": 53172
+  },
+  "R4X_SalvageOptimizer_LOD1.fbx": {
+   "sha256": "16b8c99cea9a54eb9ca35eca205db599bdb5aa7084a6dbc9efb3ed8b5e251061",
+   "bytes": 30796
+  },
+  "R4X_SalvageOptimizer_LOD1.glb": {
+   "sha256": "023cdbef0db69525cde2ecbe61e82226f16dec8ee0dd8370dd2b95bd292b85ec",
+   "bytes": 36488
+  }
+ },
+ "seconds": 1.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

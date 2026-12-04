@@ -1,0 +1,158 @@
+{
+ "id": "R4E_EnvColumn",
+ "module": "EnvColumn",
+ "catalog_number": 906,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Kolumna",
+ "function_pl": "Slup nosny bazy (1x1, 3 komorki wysokosci).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvColumn_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 980,
+   "vertices": 512,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvColumn_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 308,
+  "vertices": 160,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 980,
+ "triangles_lod1": 308,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   1.62
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   1.65
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 980,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 980,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvColumn_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvColumn.blend": {
+   "sha256": "83b24304aea0b856303344be5b098f75b35bd67822a3910067105191b815122c",
+   "bytes": 106763
+  },
+  "R4E_EnvColumn.fbx": {
+   "sha256": "ca46d81d180186f236cc7f0e3e67c6b2088ac2bcdc662f56b0dc5e4b26c9ec71",
+   "bytes": 35932
+  },
+  "R4E_EnvColumn.glb": {
+   "sha256": "a5ea796a4de8bf9ee043b2a7df9272a1b9d3557e0c22cbe243fc120847db8edb",
+   "bytes": 51732
+  },
+  "R4E_EnvColumn_LOD1.fbx": {
+   "sha256": "dc16ecb321510750521dbd293681f375e865696007715e98bd912c66698393b5",
+   "bytes": 23564
+  },
+  "R4E_EnvColumn_LOD1.glb": {
+   "sha256": "589b032fa508cc7152fd566445883fb17785d990f1df0773f1153a875ec0a031",
+   "bytes": 23152
+  }
+ },
+ "seconds": 0.5,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,213 @@
+{
+ "id": "R4X_ModuleDurabilityBooster",
+ "module": "ModuleDurabilityBooster",
+ "catalog_number": 40,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wytrzymalosc modulow",
+ "function_pl": "Pasywnie zwieksza wytrzymalosc modulow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ModuleDurabilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 2580,
+   "vertices": 1440,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ModuleDurabilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 844,
+  "vertices": 448,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 2580,
+ "triangles_lod1": 844,
+ "shells": 75,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_alt",
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_blue",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2580,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_blue",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 2580,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S4_alt",
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_blue",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ModuleDurabilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ModuleDurabilityBooster.blend": {
+   "sha256": "d45baedde47ebe48a28390ba6d21335bc144e3e74996e961c17ae4db8320dae1",
+   "bytes": 145809
+  },
+  "R4X_ModuleDurabilityBooster.fbx": {
+   "sha256": "e8070afaa6711d9efa189ba1f4a63cca080fc91db1113dd6c83de263f78f8c50",
+   "bytes": 70732
+  },
+  "R4X_ModuleDurabilityBooster.glb": {
+   "sha256": "f84150d5c9f21118157ab90789bc18cfefd47b5311e6a8a870bd74312481d998",
+   "bytes": 167964
+  },
+  "R4X_ModuleDurabilityBooster_LOD1.fbx": {
+   "sha256": "785509d5f26bd1d91889dd4624adffe2b8563f3e84b183fb42f68635d3c031fa",
+   "bytes": 35580
+  },
+  "R4X_ModuleDurabilityBooster_LOD1.glb": {
+   "sha256": "f8ba88c4e9e2b2960ed8b66861d57272729b0a6054ee93aac49560ffd7179e51",
+   "bytes": 63892
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

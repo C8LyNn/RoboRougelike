@@ -1,0 +1,65 @@
+{
+ "summary": {
+  "R4X_CargoUplink": [
+   "BLENDER_PASS",
+   [],
+   936
+  ],
+  "R4X_DeployableAmplifier": [
+   "BLENDER_PASS",
+   [],
+   1292
+  ],
+  "R4X_Minimap": [
+   "BLENDER_PASS",
+   [],
+   1092
+  ],
+  "R4X_ModuleAmplifier": [
+   "BLENDER_PASS",
+   [],
+   1180
+  ],
+  "R4X_ModuleDurabilityBooster": [
+   "BLENDER_PASS",
+   [],
+   1076
+  ],
+  "R4X_MovementDurabilityBooster": [
+   "BLENDER_PASS",
+   [],
+   1420
+  ],
+  "R4X_OrbAmplifier": [
+   "BLENDER_PASS",
+   [],
+   1532
+  ],
+  "R4X_Radar": [
+   "BLENDER_PASS",
+   [],
+   992
+  ],
+  "R4X_RewardReroll": [
+   "BLENDER_PASS",
+   [],
+   1520
+  ],
+  "R4X_SalvageOptimizer": [
+   "BLENDER_PASS",
+   [],
+   528
+  ],
+  "R4X_WeakPointScanner": [
+   "BLENDER_PASS",
+   [],
+   1600
+  ],
+  "R4X_WeaponDurabilityBooster": [
+   "BLENDER_PASS",
+   [],
+   1160
+  ]
+ },
+ "blender": "5.3.0"
+}

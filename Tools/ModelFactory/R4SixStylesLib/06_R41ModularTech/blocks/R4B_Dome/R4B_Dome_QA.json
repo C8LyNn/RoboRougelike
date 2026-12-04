@@ -1,0 +1,129 @@
+{
+ "id": "R4B_Dome",
+ "block_kind": "Dome",
+ "description": "1x1x1 dome on a base plate",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "low base plate + elliptic dome (sensor / cockpit cap)",
+ "contact_mask_local_anchor": 8,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Dome",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 2514,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.254
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 1259,
+   "empties": [
+    "Port_down_000.001",
+    "R4B_Dome_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 2058,
+   "empties": [
+    "Port_down_000.001",
+    "R4B_Dome_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Dome_34front.jpg"
+ ],
+ "files": {
+  "R4B_Dome.blend": {
+   "sha256": "576b98adbbbdfd501e9e2a450e8c852618b91e18a37ecb79f1bf099e42926d76",
+   "bytes": 161129
+  },
+  "R4B_Dome.fbx": {
+   "sha256": "1fde9f9586c99d670a6ee2fa16587bf2eaf00329b283d223acd5d3a137f2236e",
+   "bytes": 97116
+  },
+  "R4B_Dome.glb": {
+   "sha256": "8163a1633ac50ce4bd3ceec6e36ceed5799c34215800106a684b11e1e07581dc",
+   "bytes": 83436
+  },
+  "R4B_Dome_colliders.glb": {
+   "sha256": "e9da5a689d43cc68de3b2e2c035dd90692bf424b64d9d33b48e211c9cb81cec8",
+   "bytes": 3032
+  }
+ },
+ "seconds": 4.5,
+ "blender": "5.3.0",
+ "s7_style": "S7 06 R41 Modular Tech",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

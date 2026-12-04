@@ -1,0 +1,241 @@
+{
+ "id": "R4X_OrbAmplifier",
+ "module": "OrbAmplifier",
+ "catalog_number": 41,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Wzmacniacz orbow",
+ "function_pl": "Pasywnie wzmacnia efekty zbieranych orbow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_OrbAmplifier_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 844,
+   "vertices": 442,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_OrbAmplifier_Ring",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 688,
+   "vertices": 350,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_OrbAmplifier_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 716,
+  "vertices": 376,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1532,
+ "triangles_lod1": 716,
+ "shells": 14,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.195
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Ring": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0.0,
+     -0.4067366430758002,
+     0.9135454576426009
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Ring"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_violet",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_violet",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1532,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_violet",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_OrbAmplifier_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_OrbAmplifier.blend": {
+   "sha256": "d3f2302717ab92776e8318a60f61e4cb51cbb5c418d9e92fc718fe3c5e136ad4",
+   "bytes": 126079
+  },
+  "R4X_OrbAmplifier.fbx": {
+   "sha256": "062efcda67052c409c2fc1e2f1c0f8196ee3482e7167935361bfc5697dfcdbf1",
+   "bytes": 100972
+  },
+  "R4X_OrbAmplifier.glb": {
+   "sha256": "d90e428db52f6306d4c0d7a10d7b0d5ab18401a4e1876e8b5576af9b226a8417",
+   "bytes": 74668
+  },
+  "R4X_OrbAmplifier_LOD1.fbx": {
+   "sha256": "1aa8534e32c58097f09c548507f42f8f1916e44e196f6edfcadcc1d51e41b1e4",
+   "bytes": 38684
+  },
+  "R4X_OrbAmplifier_LOD1.glb": {
+   "sha256": "92f154bc752e7e4cf8bef03809f6f782591a17aee37783965032c43efa026b27",
+   "bytes": 41636
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

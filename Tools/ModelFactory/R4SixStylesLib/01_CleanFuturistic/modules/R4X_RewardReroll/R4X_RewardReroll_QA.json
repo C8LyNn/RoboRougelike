@@ -1,0 +1,238 @@
+{
+ "id": "R4X_RewardReroll",
+ "module": "RewardReroll",
+ "catalog_number": 37,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Przerzut nagrod",
+ "function_pl": "Pozwala ponownie wylosowac nagrody.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RewardReroll_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 780,
+   "vertices": 398,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_RewardReroll_Die",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1212,
+   "vertices": 628,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RewardReroll_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 1000,
+  "vertices": 530,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1992,
+ "triangles_lod1": 1000,
+ "shells": 16,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2056
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Die": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.045
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Die"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S1_base",
+  "S1_dark",
+  "S1_glow_violet",
+  "S1_groove"
+ ],
+ "glow_rgb": [
+  0.7,
+  0.35,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1992,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_violet",
+    "S1_groove"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1992,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_glow_violet",
+    "S1_groove"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RewardReroll_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 01 Clean Futuristic - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RewardReroll.blend": {
+   "sha256": "47a57954bd9b7a146b076556400e5631d260129fc3f751c09b92f5b6ae08559f",
+   "bytes": 142259
+  },
+  "R4X_RewardReroll.fbx": {
+   "sha256": "45068378edc7f56727332795694a84f867e1ad464d98e938048262b30f83495a",
+   "bytes": 118876
+  },
+  "R4X_RewardReroll.glb": {
+   "sha256": "d9c1be7b3e74a77f8a7dbff9d1d162eea24010853c8f0b1603364d9577644421",
+   "bytes": 98824
+  },
+  "R4X_RewardReroll_LOD1.fbx": {
+   "sha256": "de32dd104642af8a9f4bb200be491ef7ad7c965724b428afe21954bb8bca2d28",
+   "bytes": 45996
+  },
+  "R4X_RewardReroll_LOD1.glb": {
+   "sha256": "401921ef209dca5ccc0df5a4c3c8be964e63eaedf0c1422e111f159ea6456607",
+   "bytes": 64460
+  }
+ },
+ "seconds": 0.9,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

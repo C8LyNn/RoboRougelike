@@ -1,0 +1,130 @@
+{
+ "id": "R4B_Pyramid",
+ "block_kind": "Pyramid",
+ "description": "1x1x1 square pyramid",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "square pyramid, apex at the top-face centre",
+ "contact_mask_local_anchor": 8,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Pyramid",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 238,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.2528,
+   -0.2528,
+   -0.26
+  ],
+  [
+   0.2528,
+   0.2528,
+   0.2249
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_sec"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 121,
+   "empties": [
+    "Port_down_000.001",
+    "R4B_Pyramid_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 423,
+   "empties": [
+    "Port_down_000.001",
+    "R4B_Pyramid_ROOT.001",
+    "Socket_Mount.001"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Pyramid_34front.jpg"
+ ],
+ "files": {
+  "R4B_Pyramid.blend": {
+   "sha256": "f5b7da949af5c2d028d07466b5ec0147b0c5fe02a254651e8e625722fa476b35",
+   "bytes": 95643
+  },
+  "R4B_Pyramid.fbx": {
+   "sha256": "097a82a7e6c92665c435b2fef772a99c63d0a2108b01dcc4258ffa3e05478006",
+   "bytes": 26988
+  },
+  "R4B_Pyramid.glb": {
+   "sha256": "8f0437c4c9cf5a1410fd874b4bdf301ed92d4cd89e2a84e946b169b7f0241df7",
+   "bytes": 18344
+  },
+  "R4B_Pyramid_colliders.glb": {
+   "sha256": "c10193a5cf00e5a2bfd7242317dfb9ec37bdc7004b0902f713ab774793f10af9",
+   "bytes": 1528
+  }
+ },
+ "seconds": 3.4,
+ "blender": "5.3.0",
+ "s7_style": "S7 03 Arcade Low-Poly",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

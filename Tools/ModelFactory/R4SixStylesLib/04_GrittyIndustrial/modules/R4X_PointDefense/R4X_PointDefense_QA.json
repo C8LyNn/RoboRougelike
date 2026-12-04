@@ -1,0 +1,251 @@
+{
+ "id": "R4X_PointDefense",
+ "module": "PointDefense",
+ "catalog_number": 6,
+ "catalog_group": "A",
+ "wave": 1,
+ "name_pl": "Obrona punktowa",
+ "function_pl": "Automatycznie zestrzeliwuje nadlatujace pociski.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_PointDefense_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 452,
+   "vertices": 246,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_PointDefense_Turret",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1016,
+   "vertices": 520,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_PointDefense_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 524,
+  "vertices": 278,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1468,
+ "triangles_lod1": 524,
+ "shells": 17,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.188
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Turret": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.04
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 35,
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Turret"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_red",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_primer"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1468,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 5,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_red",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_primer"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1468,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_red",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_primer"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_PointDefense_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_PointDefense.blend": {
+   "sha256": "2efd9f6f0a6f7cc38ec836cfcd661cfb43992c2b031d76dd9bfaf795b9076aea",
+   "bytes": 126954
+  },
+  "R4X_PointDefense.fbx": {
+   "sha256": "e0f922d35fe3449eff64ef01fb9b6b909e1e4503010c8e1c2b29f6b6da5ddc37",
+   "bytes": 97404
+  },
+  "R4X_PointDefense.glb": {
+   "sha256": "e66f0dc41fff4146fc48e8fa2102d02e58acef90cddb7e5caadc2013204a35d7",
+   "bytes": 77492
+  },
+  "R4X_PointDefense_LOD1.fbx": {
+   "sha256": "c667042e914b2043ae8ba88672eeb9bd4ae3ea8c6015757d7e34d51bdb7d4a04",
+   "bytes": 31084
+  },
+  "R4X_PointDefense_LOD1.glb": {
+   "sha256": "1e11b56625b821e3b5f51f1a84365f1cff31d92a32624859324adfe62a9e5905",
+   "bytes": 36532
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

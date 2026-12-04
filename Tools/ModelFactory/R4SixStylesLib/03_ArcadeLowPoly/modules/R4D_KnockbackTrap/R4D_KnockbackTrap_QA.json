@@ -1,0 +1,209 @@
+{
+ "id": "R4D_KnockbackTrap",
+ "module": "KnockbackTrap",
+ "catalog_number": 103,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka odrzucajaca",
+ "function_pl": "Odrzuca wrogow, ktorzy na nia wjada.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_KnockbackTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 348,
+   "vertices": 186,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_KnockbackTrap_Plate",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 152,
+   "vertices": 84,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_KnockbackTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 500,
+ "triangles_lod1": 452,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.24,
+   -0.24,
+   0.0
+  ],
+  [
+   0.24,
+   0.24,
+   0.156
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Plate": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.06,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Plate"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_amber",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 500,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 500,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_KnockbackTrap_34front.jpg",
+  "R4D_KnockbackTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_KnockbackTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_KnockbackTrap.blend": {
+   "sha256": "a83f53da7dcc562ec6e813cdf8af33dbaeb985dd4d3838c30bd0d67386c656a5",
+   "bytes": 101486
+  },
+  "R4D_KnockbackTrap.fbx": {
+   "sha256": "7e71c82f9340a004b9aa22511eb4afa89e0e2d9729214658da81ce73b5dba0c9",
+   "bytes": 58540
+  },
+  "R4D_KnockbackTrap.glb": {
+   "sha256": "6b544796a50f7233a83ffb4ced91ee32683e3ca5ed217e5747478e92321fd282",
+   "bytes": 42024
+  },
+  "R4D_KnockbackTrap_LOD1.fbx": {
+   "sha256": "743042275f71b4b40074dc8c40fef399dd9dcc70877596a46249e689000f2303",
+   "bytes": 28428
+  },
+  "R4D_KnockbackTrap_LOD1.glb": {
+   "sha256": "f34d5a3135fa95e29aeb76efd0ded583091e1162f5e85291acce2222bc101b94",
+   "bytes": 35760
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

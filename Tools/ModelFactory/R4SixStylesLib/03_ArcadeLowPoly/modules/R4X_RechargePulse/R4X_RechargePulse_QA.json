@@ -1,0 +1,201 @@
+{
+ "id": "R4X_RechargePulse",
+ "module": "RechargePulse",
+ "catalog_number": 32,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Impuls doladowania",
+ "function_pl": "Aktywny impuls doladowujacy pobliskie moduly.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_RechargePulse_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 524,
+   "vertices": 276,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_RechargePulse_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 428,
+  "vertices": 228,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 524,
+ "triangles_lod1": 428,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.249
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_yellow",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.9,
+  0.2
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 524,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_yellow",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 524,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_yellow",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_RechargePulse_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_RechargePulse.blend": {
+   "sha256": "5eb019b4cde35ab42b58c024d3f5015f54081f463129e5609ecae09d1c12eabc",
+   "bytes": 102478
+  },
+  "R4X_RechargePulse.fbx": {
+   "sha256": "0c1b82a09239b9fdd1ad16bf6feb03523e4c619369c15f2c61868d9431701afe",
+   "bytes": 32636
+  },
+  "R4X_RechargePulse.glb": {
+   "sha256": "c3c174608cffa188bcd179dc37569a45400db5472487b39a104facbd00eab470",
+   "bytes": 39984
+  },
+  "R4X_RechargePulse_LOD1.fbx": {
+   "sha256": "8bae66b9d0e84006df0531315442fe02b99dcb657c8bcefb1c206f15c4a07ba0",
+   "bytes": 28332
+  },
+  "R4X_RechargePulse_LOD1.glb": {
+   "sha256": "6aef9c2ecdf7ac28ddcda22323172f95803275230f1bc37e05497662767c416a",
+   "bytes": 32952
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

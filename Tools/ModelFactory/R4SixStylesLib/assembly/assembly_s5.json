@@ -1,0 +1,596 @@
+{
+ "tag": "s5",
+ "block_root": "<WORKDIR>\\R4_Six2\\out\\s5\\blocks",
+ "n_parts": 51,
+ "missing_kinds": [],
+ "n_pairs": 83,
+ "pairs_pass": true,
+ "overlaps": [],
+ "outline_overlaps": [],
+ "triangles": 40380,
+ "triangles_outline": 40380,
+ "pairs": [
+  {
+   "a": "wall_-3_0:Port_right_000",
+   "b": "wall_-2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-3_0:Port_up_000",
+   "b": "wall_-3_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-2_0:Port_right_000",
+   "b": "wall_beam:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-2_0:Port_up_000",
+   "b": "wall_-2_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_0:Port_left_000",
+   "b": "wall_beam:Port_right_100",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_0:Port_right_000",
+   "b": "wall_2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_0:Port_up_000",
+   "b": "wall_1_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_2_0:Port_up_000",
+   "b": "wall_2_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-3_1:Port_right_000",
+   "b": "wall_-2_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-3_1:Port_up_000",
+   "b": "wall_-3_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-2_1:Port_right_000",
+   "b": "wall_-1_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-2_1:Port_up_000",
+   "b": "wall_-2_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-1_1:Port_down_000",
+   "b": "wall_beam:Port_up_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-1_1:Port_right_000",
+   "b": "wall_0_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-1_1:Port_up_000",
+   "b": "wall_-1_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_0_1:Port_down_000",
+   "b": "wall_beam:Port_up_100",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_0_1:Port_right_000",
+   "b": "wall_1_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_0_1:Port_up_000",
+   "b": "wall_0_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_1:Port_right_000",
+   "b": "wall_2_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_1:Port_up_000",
+   "b": "wall_1_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_2_1:Port_up_000",
+   "b": "wall_2_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-3_2:Port_right_000",
+   "b": "wall_-2_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-2_2:Port_right_000",
+   "b": "wall_-1_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_-1_2:Port_right_000",
+   "b": "wall_0_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_0_2:Port_right_000",
+   "b": "wall_1_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "wall_1_2:Port_right_000",
+   "b": "wall_2_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-2:Port_back_000",
+   "b": "row1_-2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-2:Port_right_000_part",
+   "b": "glacis_-1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-1:Port_back_000",
+   "b": "row1_-1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-1:Port_right_000_part",
+   "b": "glacis_0:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_0:Port_back_000",
+   "b": "row1_0:Port_forward_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_0:Port_right_000_part",
+   "b": "glacis_1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_1:Port_back_000",
+   "b": "row1_1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_1:Port_right_000_part",
+   "b": "glacis_2:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_2:Port_back_000",
+   "b": "row1_2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-2:Port_back_000",
+   "b": "row2_m2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-2:Port_right_000",
+   "b": "row1_-1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-2:Port_up_000",
+   "b": "nose_-2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-1:Port_back_000",
+   "b": "row2_beam:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-1:Port_right_000",
+   "b": "row1_0:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_-1:Port_up_000",
+   "b": "nose_-1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_0:Port_back_000_part",
+   "b": "row2_beam:Port_forward_100",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_0:Port_right_000_part",
+   "b": "row1_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_0:Port_up_000_part",
+   "b": "nose_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_1:Port_back_000",
+   "b": "row2_1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_1:Port_right_000",
+   "b": "row1_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_1:Port_up_000",
+   "b": "nose_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_2:Port_back_000",
+   "b": "row2_2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row1_2:Port_up_000",
+   "b": "nose_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_m2:Port_back_000",
+   "b": "row3_-2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_m2:Port_right_000",
+   "b": "row2_beam:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_m2:Port_up_000",
+   "b": "deck_-2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_beam:Port_back_000",
+   "b": "row3_-1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_beam:Port_back_100",
+   "b": "row3_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_beam:Port_right_100",
+   "b": "row2_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_beam:Port_up_000",
+   "b": "deck_-1:Port_down_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_beam:Port_up_100",
+   "b": "deck_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_1:Port_back_000",
+   "b": "row3_1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_1:Port_right_000",
+   "b": "row2_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_1:Port_up_000",
+   "b": "deck_1:Port_down_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_2:Port_back_000",
+   "b": "row3_2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row2_2:Port_up_000",
+   "b": "deck_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_-2:Port_right_000",
+   "b": "row3_-1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_-2:Port_up_000",
+   "b": "rear_-2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_-1:Port_right_000",
+   "b": "row3_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_-1:Port_up_000",
+   "b": "rear_-1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_0:Port_right_000",
+   "b": "row3_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_0:Port_up_000",
+   "b": "rear_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_1:Port_right_000",
+   "b": "row3_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_1:Port_up_000",
+   "b": "rear_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "row3_2:Port_up_000",
+   "b": "rear_2:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "nose_-2:Port_back_000",
+   "b": "deck_-2:Port_forward_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 137.5,
+   "PASS": true
+  },
+  {
+   "a": "nose_-2:Port_right_000_part",
+   "b": "nose_-1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "nose_-1:Port_right_000_part",
+   "b": "nose_0:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "nose_0:Port_right_000_part",
+   "b": "nose_1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "nose_1:Port_right_000_part",
+   "b": "nose_2:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "nose_2:Port_back_000",
+   "b": "deck_2:Port_forward_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 137.5,
+   "PASS": true
+  },
+  {
+   "a": "deck_-2:Port_back_000_part",
+   "b": "rear_-2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 137.5,
+   "PASS": true
+  },
+  {
+   "a": "deck_2:Port_back_000_part",
+   "b": "rear_2:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 137.5,
+   "PASS": true
+  },
+  {
+   "a": "rear_-2:Port_right_000",
+   "b": "rear_-1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "rear_-1:Port_right_000",
+   "b": "rear_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "rear_0:Port_right_000",
+   "b": "rear_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "rear_1:Port_right_000",
+   "b": "rear_2:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  }
+ ],
+ "PASS": true
+}

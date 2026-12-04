@@ -1,0 +1,232 @@
+{
+ "id": "R4B_CoveEdge",
+ "block_kind": "CoveEdge",
+ "description": "1x1x1 inverted round edge (concave fillet)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "inverted round edge (concave fillet r 0.40 m along X) - fills the inside of a rounded corner",
+ "contact_mask_local_anchor": 43,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "full",
+   "offset": [
+    0,
+    0
+   ],
+   "half": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "center": [
+    -0.26,
+    0.15,
+    -0.15
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    -0.2727,
+    -0.2727
+   ]
+  },
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "center": [
+    0.26,
+    0.15,
+    -0.15
+   ],
+   "half": [
+    0.2,
+    0.2
+   ],
+   "offset": [
+    0.2727,
+    -0.2727
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "back",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "left",
+   "kind": "partial",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "right",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_CoveEdge",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 372,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 188,
+   "empties": 6,
+   "meshes": [
+    "R4B_CoveEdge",
+    "R4B_CoveEdge_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 496,
+   "empties": 6,
+   "meshes": [
+    "R4B_CoveEdge",
+    "R4B_CoveEdge_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_CoveEdge_34front.jpg"
+ ],
+ "files": {
+  "R4B_CoveEdge.blend": {
+   "sha256": "595cfd3a70385aca84e9b0e8b42bc1767dbf8e4dbfe2784cf58af2566d69deba",
+   "bytes": 108009
+  },
+  "R4B_CoveEdge.fbx": {
+   "sha256": "45409bd2ac4c6f466206a537680714479d408fcd955d5feca25b5dbf0e489ad3",
+   "bytes": 52556
+  },
+  "R4B_CoveEdge.glb": {
+   "sha256": "f2e051ff44be74909fd94d9320d9a0d363641551db7403b9f0fd8f6149a4c103",
+   "bytes": 40020
+  },
+  "R4B_CoveEdge_colliders.glb": {
+   "sha256": "e00dab19c8817c3f4d29b4fd49d10e5d81874637b6887f350fa6d69055461e0c",
+   "bytes": 3084
+  }
+ },
+ "seconds": 2.0,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

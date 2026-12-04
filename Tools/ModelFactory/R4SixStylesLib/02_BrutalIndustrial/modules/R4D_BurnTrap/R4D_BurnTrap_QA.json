@@ -1,0 +1,209 @@
+{
+ "id": "R4D_BurnTrap",
+ "module": "BurnTrap",
+ "catalog_number": 106,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka podpalajaca",
+ "function_pl": "Podpala wrogow w zasiegu.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_BurnTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 984,
+   "vertices": 510,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_BurnTrap_Flame",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 48,
+   "vertices": 26,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_BurnTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 684,
+  "vertices": 362,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1032,
+ "triangles_lod1": 684,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.185,
+   -0.185,
+   0.0
+  ],
+  [
+   0.185,
+   0.185,
+   0.288
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Flame": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.24
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.012,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Flame"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_orange",
+  "S2_metal",
+  "S2_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.45,
+  0.08
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1032,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_orange",
+    "S2_metal",
+    "S2_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1032,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_orange",
+    "S2_metal",
+    "S2_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_BurnTrap_34front.jpg",
+  "R4D_BurnTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_BurnTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_BurnTrap.blend": {
+   "sha256": "fdf26ed0a25bb750411bcb210fa2d85cf7c496e5771c6e25f6432aa1658a7472",
+   "bytes": 116763
+  },
+  "R4D_BurnTrap.fbx": {
+   "sha256": "e4cf0e9b9048681da9029a84708360eb9b34438b586da5c6633f832c0553b08a",
+   "bytes": 71836
+  },
+  "R4D_BurnTrap.glb": {
+   "sha256": "73253ccaf15a647d03731f89da8137dc33c14128ad0d84569a9f37c0ec782b66",
+   "bytes": 67616
+  },
+  "R4D_BurnTrap_LOD1.fbx": {
+   "sha256": "7a641e687555173884644df5b7da8f042095123c8377651df1071380719ea2a5",
+   "bytes": 35292
+  },
+  "R4D_BurnTrap_LOD1.glb": {
+   "sha256": "b0b5d7d8da920a3f39dbe3219dce2293fd0e4164d9392c315a64bd22d832f665",
+   "bytes": 47920
+  }
+ },
+ "seconds": 1.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

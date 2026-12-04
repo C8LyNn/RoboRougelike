@@ -1,0 +1,303 @@
+{
+ "categories": {
+  "P0_block": {
+   "n": 30,
+   "1": {
+    "built": 30,
+    "passed": 30
+   },
+   "2": {
+    "built": 30,
+    "passed": 30
+   },
+   "3": {
+    "built": 30,
+    "passed": 30
+   },
+   "4": {
+    "built": 30,
+    "passed": 30
+   },
+   "5": {
+    "built": 30,
+    "passed": 30
+   },
+   "6": {
+    "built": 30,
+    "passed": 30
+   }
+  },
+  "P0_connector": {
+   "n": 20,
+   "1": {
+    "built": 20,
+    "passed": 20
+   },
+   "2": {
+    "built": 20,
+    "passed": 20
+   },
+   "3": {
+    "built": 20,
+    "passed": 20
+   },
+   "4": {
+    "built": 20,
+    "passed": 20
+   },
+   "5": {
+    "built": 20,
+    "passed": 20
+   },
+   "6": {
+    "built": 20,
+    "passed": 20
+   }
+  },
+  "P1_weapon": {
+   "n": 8,
+   "1": {
+    "built": 8,
+    "passed": 8
+   },
+   "2": {
+    "built": 8,
+    "passed": 8
+   },
+   "3": {
+    "built": 8,
+    "passed": 8
+   },
+   "4": {
+    "built": 8,
+    "passed": 8
+   },
+   "5": {
+    "built": 8,
+    "passed": 8
+   },
+   "6": {
+    "built": 8,
+    "passed": 8
+   }
+  },
+  "P2_movement": {
+   "n": 11,
+   "1": {
+    "built": 11,
+    "passed": 11
+   },
+   "2": {
+    "built": 11,
+    "passed": 11
+   },
+   "3": {
+    "built": 11,
+    "passed": 11
+   },
+   "4": {
+    "built": 11,
+    "passed": 11
+   },
+   "5": {
+    "built": 11,
+    "passed": 11
+   },
+   "6": {
+    "built": 11,
+    "passed": 11
+   }
+  },
+  "P2_wheel": {
+   "n": 12,
+   "1": {
+    "built": 12,
+    "passed": 12
+   },
+   "2": {
+    "built": 12,
+    "passed": 12
+   },
+   "3": {
+    "built": 12,
+    "passed": 12
+   },
+   "4": {
+    "built": 12,
+    "passed": 12
+   },
+   "5": {
+    "built": 12,
+    "passed": 12
+   },
+   "6": {
+    "built": 12,
+    "passed": 12
+   }
+  },
+  "P4_trap": {
+   "n": 6,
+   "1": {
+    "built": 6,
+    "passed": 6
+   },
+   "2": {
+    "built": 6,
+    "passed": 6
+   },
+   "3": {
+    "built": 6,
+    "passed": 6
+   },
+   "4": {
+    "built": 6,
+    "passed": 6
+   },
+   "5": {
+    "built": 6,
+    "passed": 6
+   },
+   "6": {
+    "built": 6,
+    "passed": 6
+   }
+  },
+  "P3_module": {
+   "n": 46,
+   "1": {
+    "built": 46,
+    "passed": 46
+   },
+   "2": {
+    "built": 46,
+    "passed": 46
+   },
+   "3": {
+    "built": 46,
+    "passed": 46
+   },
+   "4": {
+    "built": 46,
+    "passed": 46
+   },
+   "5": {
+    "built": 46,
+    "passed": 46
+   },
+   "6": {
+    "built": 46,
+    "passed": 46
+   }
+  },
+  "P4_deployer": {
+   "n": 15,
+   "1": {
+    "built": 15,
+    "passed": 15
+   },
+   "2": {
+    "built": 15,
+    "passed": 15
+   },
+   "3": {
+    "built": 15,
+    "passed": 15
+   },
+   "4": {
+    "built": 15,
+    "passed": 15
+   },
+   "5": {
+    "built": 15,
+    "passed": 15
+   },
+   "6": {
+    "built": 15,
+    "passed": 15
+   }
+  }
+ },
+ "totals": {
+  "1": 148,
+  "2": 148,
+  "3": 148,
+  "4": 148,
+  "5": 148,
+  "6": 148
+ },
+ "n_types": 148,
+ "vehicles": {
+  "V6_DroneUser": {
+   "s3": true,
+   "s4": true,
+   "s5": true,
+   "s6": true,
+   "s1": true,
+   "s2": true
+  },
+  "V8_Boss": {
+   "s1": true,
+   "s2": true,
+   "s3": true,
+   "s4": true,
+   "s6": true,
+   "s5": true
+  },
+  "V5_Artillery": {
+   "s6": true,
+   "s4": true,
+   "s5": true,
+   "s1": true,
+   "s2": true,
+   "s3": true
+  },
+  "V2_Scout": {
+   "s1": true,
+   "s2": true,
+   "s5": true,
+   "s4": true,
+   "s6": true,
+   "s3": true
+  },
+  "V4_HeavyArmoured": {
+   "s3": true,
+   "s4": true,
+   "s6": true,
+   "s5": true,
+   "s1": true,
+   "s2": true
+  },
+  "V1_Starter": {
+   "s4": true,
+   "s3": true,
+   "s1": true,
+   "s6": true,
+   "s5": true,
+   "s2": true
+  },
+  "V3_FastCombat": {
+   "s6": true,
+   "s2": true,
+   "s1": true,
+   "s3": true,
+   "s4": true,
+   "s5": true
+  },
+  "V7_TurretUser": {
+   "s3": true,
+   "s4": true,
+   "s1": true,
+   "s6": true,
+   "s5": true,
+   "s2": true
+  }
+ },
+ "assembly": {
+  "s6": true,
+  "s3": true,
+  "s1": true,
+  "s4": true,
+  "s5": true,
+  "s2": true
+ }
+}

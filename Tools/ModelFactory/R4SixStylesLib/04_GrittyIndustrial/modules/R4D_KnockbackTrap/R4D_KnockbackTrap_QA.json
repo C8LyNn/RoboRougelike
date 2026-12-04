@@ -1,0 +1,215 @@
+{
+ "id": "R4D_KnockbackTrap",
+ "module": "KnockbackTrap",
+ "catalog_number": 103,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka odrzucajaca",
+ "function_pl": "Odrzuca wrogow, ktorzy na nia wjada.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_KnockbackTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 396,
+   "vertices": 210,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_KnockbackTrap_Plate",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 600,
+   "vertices": 344,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_KnockbackTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 996,
+ "triangles_lod1": 452,
+ "shells": 28,
+ "bounds_m": [
+  [
+   -0.24,
+   -0.24,
+   0.0
+  ],
+  [
+   0.24,
+   0.24,
+   0.156
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Plate": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.06,
+    "frames": 12
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Plate"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S4_bare",
+  "S4_base",
+  "S4_dark",
+  "S4_glow_amber",
+  "S4_groove",
+  "S4_metal",
+  "S4_olive",
+  "S4_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 996,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_amber",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 996,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S4_bare",
+    "S4_base",
+    "S4_dark",
+    "S4_glow_amber",
+    "S4_groove",
+    "S4_metal",
+    "S4_olive",
+    "S4_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_KnockbackTrap_34front.jpg",
+  "R4D_KnockbackTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_KnockbackTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 04 Gritty Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_KnockbackTrap.blend": {
+   "sha256": "1f503b6a2c38af2c4422c16b45300ca6c9d7620533936979c1b977cc9a9f08d2",
+   "bytes": 111132
+  },
+  "R4D_KnockbackTrap.fbx": {
+   "sha256": "91ef28e23bc0b50377d430c359b94df2f6d84e8bdec3539652f27adfea309b9a",
+   "bytes": 68588
+  },
+  "R4D_KnockbackTrap.glb": {
+   "sha256": "ac310da18de74e2c9e40d0d76939dc337f3fe6a7ecc8a1779f78051f528c4dc9",
+   "bytes": 71712
+  },
+  "R4D_KnockbackTrap_LOD1.fbx": {
+   "sha256": "61d5709843740bb1d98fc4754f63f1a2a19e9205ae5b9ec6cb488192cf791aa9",
+   "bytes": 28908
+  },
+  "R4D_KnockbackTrap_LOD1.glb": {
+   "sha256": "99dc75676a95a9e08204725497af51f996a1230329259d5c8e72e01621d5db01",
+   "bytes": 36856
+  }
+ },
+ "seconds": 2.2,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

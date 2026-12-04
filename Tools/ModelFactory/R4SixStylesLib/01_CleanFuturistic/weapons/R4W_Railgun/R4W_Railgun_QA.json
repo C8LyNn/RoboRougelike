@@ -1,0 +1,1510 @@
+{
+ "id": "R4W_Railgun",
+ "kind": "R4WeaponKind.Railgun",
+ "game_name": "WPN-002 Railgun",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:15:04",
+ "failures": [],
+ "notes": [
+  "Charge glow is mesh FX (scale) so it survives FBX; emission strength itself is not animated.",
+  "v2 silhouette pass (#939 follow-up): base style column, head thin tall fork + capacitor spires; rig, pivot, muzzle contract and clips unchanged.",
+  "S7 style library variant: S7 01 Clean Futuristic (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4W_Railgun_Base",
+   "verts": 2720,
+   "triangles": 5400,
+   "shells": 11,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.016378,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "materials": [
+    "S1_dark",
+    "S1_base",
+    "S1_metal",
+    "S1_plate",
+    "S1_glow",
+    "S1_groove",
+    "S1_team",
+    "S1_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_Yaw",
+   "verts": 4030,
+   "triangles": 8088,
+   "shells": 5,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.006351,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.006,
+    0.006,
+    0.994,
+    0.994
+   ],
+   "materials": [
+    "S1_dark",
+    "S1_glow",
+    "S1_plate",
+    "S1_base",
+    "S1_team",
+    "S1_metal",
+    "S1_groove",
+    "S1_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_Pitch",
+   "verts": 680,
+   "triangles": 1372,
+   "shells": 3,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.005007,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.996,
+    0.984
+   ],
+   "materials": [
+    "S1_dark",
+    "S1_metal",
+    "S1_base",
+    "S1_plate",
+    "S1_eye",
+    "S1_groove",
+    "S1_team",
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_Rails",
+   "verts": 2443,
+   "triangles": 4922,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.003302,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.005,
+    0.005,
+    0.995,
+    0.989
+   ],
+   "materials": [
+    "S1_dark",
+    "S1_metal",
+    "S1_heat",
+    "S1_base",
+    "S1_plate",
+    "S1_team",
+    "S1_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_Emitter",
+   "verts": 360,
+   "triangles": 720,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000243,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.996,
+    0.989
+   ],
+   "materials": [
+    "S1_dark",
+    "S1_metal",
+    "S1_plate",
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_VentFlap_L",
+   "verts": 78,
+   "triangles": 152,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 8e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.998,
+    0.995
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_dark",
+    "S1_metal"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4W_Railgun_VentFlap_R",
+   "verts": 78,
+   "triangles": 152,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 8e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.998,
+    0.995
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_dark",
+    "S1_metal"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [
+  {
+   "object": "Rail_CoilGlow_1",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 1.6e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.853
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Rail_CoilGlow_2",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 1.6e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.853
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Rail_CoilGlow_3",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 1.6e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.853
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Rail_CoilGlow_4",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 1.6e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.887
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Rail_CoilGlow_5",
+   "verts": 96,
+   "triangles": 192,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 1.6e-05,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.999,
+    0.853
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Rail_ArcFlash",
+   "verts": 8,
+   "triangles": 12,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000655,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.291,
+    0.999
+   ],
+   "materials": [
+    "S1_flash"
+   ],
+   "ok": true
+  },
+  {
+   "object": "MuzzleFlash",
+   "verts": 85,
+   "triangles": 166,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000555,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.998,
+    0.903
+   ],
+   "materials": [
+    "S1_flash"
+   ],
+   "ok": true
+  }
+ ],
+ "triangles_total": 20806,
+ "triangles_fx": 1138,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S1_dark": 0.4378,
+   "S1_base": 0.2617,
+   "S1_plate": 0.1235,
+   "S1_groove": 0.0549,
+   "S1_metal": 0.0419,
+   "S1_glow": 0.0388,
+   "S1_hazard": 0.0201,
+   "S1_team": 0.0154,
+   "S1_heat": 0.0054,
+   "S1_eye": 0.0005
+  },
+  "family_share": {
+   "style_base": 0.2617,
+   "style_dark": 0.4378,
+   "style_eye": 0.0005,
+   "style_glow": 0.0388,
+   "style_groove": 0.0549,
+   "style_hazard": 0.0201,
+   "style_heat": 0.0054,
+   "style_metal": 0.0419,
+   "style_plate": 0.1235,
+   "style_team": 0.0154
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true
+ },
+ "contract": {
+  "R4W_Railgun_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "Socket_Mount_Bottom": {
+   "position_file": [
+    0.0,
+    -0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4W_Railgun_ROOT"
+  },
+  "GunPivot": {
+   "position_file": [
+    0.0,
+    0.135,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4W_Railgun_ROOT"
+  },
+  "Muzzle": {
+   "position_file": [
+    0.0,
+    0.135,
+    0.84
+   ],
+   "forward_file": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "parent": "R4W_Railgun_Pitch"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "aim_sweep": {
+   "yaw_deg": "0..350 step 10",
+   "elevation_deg": "-10.0..35.0 step 2",
+   "collisions": 0,
+   "samples": []
+  },
+  "static_occupied": {
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "bounds_file": [
+    [
+     -0.2563,
+     -0.26,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.016,
+     0.2563
+    ]
+   ],
+   "inside_own_cell": true
+  },
+  "rest_pose": {
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "bounds_file": [
+    [
+     -0.2563,
+     -0.26,
+     -0.2563
+    ],
+    [
+     0.2563,
+     0.292,
+     0.803
+    ]
+   ]
+  },
+  "moving_sweep": {
+   "cells": [
+    [
+     -1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "bounds_file": [
+    [
+     -0.803,
+     -0.0549,
+     -0.803
+    ],
+    [
+     0.803,
+     0.6171,
+     0.803
+    ]
+   ],
+   "max_radius_from_pivot_axis_m": 0.8038,
+   "neighbour_cells_entered": [
+    [
+     -1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ]
+  },
+  "yaw_body_max_radius_m": 0.2544,
+  "yaw_body_inside_cell_all_yaw": true,
+  "mount_socket": {
+   "position_file": [
+    0.0,
+    -0.26,
+    -0.0
+   ],
+   "normal_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "on_cell_bottom_face": true
+  },
+  "line_of_fire": [
+   {
+    "muzzle": "Muzzle",
+    "elevation": -10,
+    "origin_file": [
+     0.0,
+     -0.01086,
+     0.82724
+    ],
+    "dir_file": [
+     0.0,
+     -0.1736,
+     0.9848
+    ],
+    "own_hit_within_6m": null,
+    "exit_clear": true,
+    "cells": [
+     [
+      0,
+      -1,
+      4
+     ],
+     [
+      0,
+      -1,
+      5
+     ],
+     [
+      0,
+      -1,
+      6
+     ],
+     [
+      0,
+      -1,
+      7
+     ],
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "muzzle": "Muzzle",
+    "elevation": 0,
+    "origin_file": [
+     0.0,
+     0.135,
+     0.84
+    ],
+    "dir_file": [
+     0.0,
+     -0.0,
+     1.0
+    ],
+    "own_hit_within_6m": null,
+    "exit_clear": true,
+    "cells": [
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "muzzle": "Muzzle",
+    "elevation": 15,
+    "origin_file": [
+     0.0,
+     0.35241,
+     0.81138
+    ],
+    "dir_file": [
+     0.0,
+     0.2588,
+     0.9659
+    ],
+    "own_hit_within_6m": null,
+    "exit_clear": true,
+    "cells": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      5
+     ],
+     [
+      0,
+      2,
+      5
+     ],
+     [
+      0,
+      2,
+      6
+     ],
+     [
+      0,
+      2,
+      7
+     ]
+    ]
+   },
+   {
+    "muzzle": "Muzzle",
+    "elevation": 34,
+    "origin_file": [
+     0.0,
+     0.60472,
+     0.69639
+    ],
+    "dir_file": [
+     0.0,
+     0.5592,
+     0.829
+    ],
+    "own_hit_within_6m": null,
+    "exit_clear": true,
+    "cells": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ],
+     [
+      0,
+      3,
+      3
+     ],
+     [
+      0,
+      3,
+      4
+     ],
+     [
+      0,
+      3,
+      5
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      4,
+      6
+     ]
+    ]
+   }
+  ],
+  "line_of_fire_pose": "rest pose",
+  "fire_exit_clear_all": true
+ },
+ "animation_clash": {
+  "frames_checked": 177,
+  "pairs": [
+   [
+    "R4W_Railgun_Rails",
+    "R4W_Railgun_Pitch"
+   ],
+   [
+    "R4W_Railgun_Emitter",
+    "R4W_Railgun_Pitch"
+   ],
+   [
+    "R4W_Railgun_Rails",
+    "R4W_Railgun_Yaw"
+   ],
+   [
+    "R4W_Railgun_Emitter",
+    "R4W_Railgun_Yaw"
+   ],
+   [
+    "R4W_Railgun_Rails",
+    "R4W_Railgun_Base"
+   ],
+   [
+    "R4W_Railgun_VentFlap_L",
+    "R4W_Railgun_Pitch"
+   ],
+   [
+    "R4W_Railgun_VentFlap_R",
+    "R4W_Railgun_Pitch"
+   ],
+   [
+    "R4W_Railgun_VentFlap_L",
+    "R4W_Railgun_Yaw"
+   ],
+   [
+    "R4W_Railgun_VentFlap_R",
+    "R4W_Railgun_Yaw"
+   ],
+   [
+    "R4W_Railgun_VentFlap_L",
+    "R4W_Railgun_Rails"
+   ],
+   [
+    "R4W_Railgun_VentFlap_R",
+    "R4W_Railgun_Rails"
+   ],
+   [
+    "R4W_Railgun_Pitch",
+    "R4W_Railgun_Yaw"
+   ],
+   [
+    "R4W_Railgun_Pitch",
+    "R4W_Railgun_Base"
+   ],
+   [
+    "R4W_Railgun_Yaw",
+    "R4W_Railgun_Base"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4W_Railgun_34front.jpg",
+  "R4W_Railgun_HERO_eevee.jpg",
+  "R4W_Railgun_vs_R41_34front.jpg"
+ ],
+ "lod1": {
+  "file": "R4W_Railgun_LOD1.fbx",
+  "triangles": 10402,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   51,
+   75,
+   77,
+   95,
+   113,
+   115,
+   127,
+   139,
+   141,
+   144,
+   147,
+   149,
+   163,
+   177
+  ],
+  "worst": {
+   "pos_mm": 0.0001,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0002,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "51": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "75": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "77": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "95": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0002,
+    "missing": [],
+    "parent_bad": []
+   },
+   "113": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "115": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "127": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "139": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "141": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0002,
+    "missing": [],
+    "parent_bad": []
+   },
+   "144": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "147": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "149": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "163": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "177": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4W_Railgun_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4W_Railgun_Base": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_ROOT"
+   },
+   "Socket_Mount_Bottom": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.26
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_ROOT"
+   },
+   "GunPivot": {
+    "loc": [
+     0.0,
+     0.0,
+     0.135
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_ROOT"
+   },
+   "R4W_Railgun_Yaw": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "GunPivot"
+   },
+   "R4W_Railgun_Pitch": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Yaw"
+   },
+   "R4W_Railgun_Rails": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Pitch"
+   },
+   "R4W_Railgun_Emitter": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "R4W_Railgun_VentFlap_L": {
+    "loc": [
+     -0.08,
+     0.0,
+     0.0645
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Pitch"
+   },
+   "R4W_Railgun_VentFlap_R": {
+    "loc": [
+     0.08,
+     0.0,
+     0.0645
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Pitch"
+   },
+   "Rail_CoilGlow_1": {
+    "loc": [
+     0.0,
+     -0.27,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "Rail_CoilGlow_2": {
+    "loc": [
+     0.0,
+     -0.36,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "Rail_CoilGlow_3": {
+    "loc": [
+     0.0,
+     -0.45,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "Rail_CoilGlow_4": {
+    "loc": [
+     0.0,
+     -0.54,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "Rail_CoilGlow_5": {
+    "loc": [
+     0.0,
+     -0.63,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "Rail_ArcFlash": {
+    "loc": [
+     0.0,
+     -0.45,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Rails"
+   },
+   "MuzzleFlash": {
+    "loc": [
+     0.0,
+     -0.807,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Pitch"
+   },
+   "Muzzle": {
+    "loc": [
+     0.0,
+     -0.84,
+     0.0
+    ],
+    "rot_deg": [
+     90.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4W_Railgun_Pitch"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 13,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4W_Railgun.blend": {
+   "sha256": "c9785955ee0280a841b8674afa6f2aeeeec7c801b526afbcda8f9dfe8fc7b715",
+   "bytes": 2606751
+  },
+  "R4W_Railgun.fbx": {
+   "sha256": "e9436270dc3390c5b8dd9407eeaa32f7164c9da848af1aec822f298be2ab176d",
+   "bytes": 1028700
+  },
+  "R4W_Railgun.glb": {
+   "sha256": "6c56eef91efcacfdab939194df349f0662391c1db90ee2e2f73411e17dc019ae",
+   "bytes": 1004032
+  },
+  "R4W_Railgun_LOD1.fbx": {
+   "sha256": "47b3b478a76d3279d23ef69d2af6a8b35d0421f4d4f819370603758c34345e71",
+   "bytes": 454556
+  },
+  "R4W_Railgun_colliders.glb": {
+   "sha256": "8555c5d95664d93777fe5b5bdc56075060945eec49aa9e5831fa1805de4ae2b6",
+   "bytes": 923264
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 20.6,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

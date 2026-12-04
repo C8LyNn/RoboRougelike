@@ -1,0 +1,928 @@
+{
+ "id": "R4M_WheelM_Side_Slick",
+ "kind": "R3PartKind.Wheel",
+ "game_name": "Ko\u0142o wy\u015bcigowe slick, monta\u017c boczny",
+ "blender": "5.3.0",
+ "started": "2026-12-04 02:18:10",
+ "failures": [],
+ "notes": [
+  "variant R4M_WheelM_Side_Slick: size M, mount side, tread slick, rim spoke5, tyre r 0.37 m, width 0.300 m",
+  "L/R variant: mirror by transform (scale X -1). Side mount: the mirrored copy has its port on +X.",
+  "S7 style library variant: S7 03 Arcade Low-Poly (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_WheelM_Side_Slick_Mount",
+   "verts": 1080,
+   "triangles": 2128,
+   "shells": 9,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.013209,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.996,
+    0.97
+   ],
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_metal",
+    "S3_team",
+    "S3_glow",
+    "S3_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_WheelM_Side_Slick_Rotor",
+   "verts": 2740,
+   "triangles": 5560,
+   "shells": 2,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.093468,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.004,
+    0.004,
+    0.988,
+    0.996
+   ],
+   "materials": [
+    "S3_dark",
+    "S3_base",
+    "S3_metal",
+    "S3_plate",
+    "S3_team"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [],
+ "triangles_total": 7688,
+ "triangles_fx": 0,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S3_dark": 0.5631,
+   "S3_base": 0.2419,
+   "S3_metal": 0.1189,
+   "S3_team": 0.0334,
+   "S3_plate": 0.0248,
+   "S3_hazard": 0.0109,
+   "S3_glow": 0.007
+  },
+  "family_share": {
+   "style_base": 0.2419,
+   "style_dark": 0.5631,
+   "style_glow": 0.007,
+   "style_hazard": 0.0109,
+   "style_metal": 0.1189,
+   "style_plate": 0.0248,
+   "style_team": 0.0334
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_WheelM_Side_Slick_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "Wheel_Axle": {
+   "position_file": [
+    0.002,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "parent": "R4M_WheelM_Side_Slick_ROOT"
+  },
+  "Socket_Mount": {
+   "position_file": [
+    -0.26,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    -1.0,
+    -0.0,
+    -0.0
+   ],
+   "parent": "R4M_WheelM_Side_Slick_ROOT"
+  },
+  "GroundProbe": {
+   "position_file": [
+    0.002,
+    -0.37,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4M_WheelM_Side_Slick_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.26,
+    -0.37,
+    -0.37
+   ],
+   [
+    0.1538,
+    0.37,
+    0.37
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.26,
+    -0.2563,
+    -0.2563
+   ],
+   [
+    0.042,
+    0.2563,
+    0.2563
+   ]
+  ],
+  "housing_inside_mount_cell": true,
+  "housing_policy": "wheel variant (M, side): tyre beside the block (+X); fork-less hub carrier inside the mount cell; there is no runtime placeholder for this variant yet",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.26,
+     -0.37,
+     -0.37
+    ],
+    [
+     0.1538,
+     0.37,
+     0.37
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "neighbour_cells_entered": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "frames": 103
+  },
+  "ground_contact": {
+   "note": "design ground contact y = -0.370 m (GroundProbe); no runtime contract yet"
+  },
+  "clearance_min_mm": {
+   "R4M_WheelM_Side_Slick_Rotor|R4M_WheelM_Side_Slick_Mount": 3.5
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": true,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.1538,
+     -0.37,
+     -0.37
+    ],
+    [
+     0.26,
+     0.37,
+     0.37
+    ]
+   ],
+   "socket_file": [
+    -0.26,
+    0.0,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    0.26,
+    0.0,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_WheelM_Side_Slick_Mount": {
+    "shells": 9,
+    "isolated": 0
+   },
+   "R4M_WheelM_Side_Slick_Rotor": {
+    "shells": 2,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_WheelM_Side_Slick_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Wheel_Axle": {
+    "position": [
+     0.002,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     -0.26,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "GroundProbe": {
+    "position": [
+     0.002,
+     -0.37,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     -1.0,
+     -0.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 103,
+  "pairs": [
+   [
+    "R4M_WheelM_Side_Slick_Rotor",
+    "R4M_WheelM_Side_Slick_Mount"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_WheelM_Side_Slick_34front.jpg",
+  "R4M_WheelM_Side_Slick_HERO_eevee.jpg",
+  "R4M_WheelM_Side_Slick_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_WheelM_Side_Slick_sil_side.png",
+  "R4M_WheelM_Side_Slick_sil_front.png",
+  "R4M_WheelM_Side_Slick_sil_top.png",
+  "R4M_WheelM_Side_Slick_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_WheelM_Side_Slick_LOD1.fbx",
+  "triangles": 3844,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   39,
+   51,
+   53,
+   65,
+   77,
+   79,
+   91,
+   103
+  ],
+  "worst": {
+   "pos_mm": 0.0001,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0002,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "39": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "51": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "53": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "65": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0002,
+    "missing": [],
+    "parent_bad": []
+   },
+   "77": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "79": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "91": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0002,
+    "missing": [],
+    "parent_bad": []
+   },
+   "103": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_WheelM_Side_Slick_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_WheelM_Side_Slick_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_WheelM_Side_Slick_ROOT"
+   },
+   "R4M_WheelM_Side_Slick_Rotor": {
+    "loc": [
+     0.002,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     180.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_WheelM_Side_Slick_ROOT"
+   },
+   "Wheel_Axle": {
+    "loc": [
+     0.002,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     90.0,
+     0.0
+    ],
+    "parent": "R4M_WheelM_Side_Slick_ROOT"
+   },
+   "Socket_Mount": {
+    "loc": [
+     -0.26,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -90.0,
+     0.0
+    ],
+    "parent": "R4M_WheelM_Side_Slick_ROOT"
+   },
+   "GroundProbe": {
+    "loc": [
+     0.002,
+     0.0,
+     -0.37
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_WheelM_Side_Slick_ROOT"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 1,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_WheelM_Side_Slick.blend": {
+   "sha256": "992b3af441eebcf237f57e80b1e93dbe27920f6ad9a327806e91fe672371a7d5",
+   "bytes": 1327154
+  },
+  "R4M_WheelM_Side_Slick.fbx": {
+   "sha256": "90dc2d6dce771f36516364bec4d9404e9a013b8cf3fab32cc62da91da2aa3376",
+   "bytes": 316028
+  },
+  "R4M_WheelM_Side_Slick.glb": {
+   "sha256": "dffaba034c47eace68f5b5fd3d9f1e2fb1f0504f863f0965c9d8b8c4f2646a51",
+   "bytes": 470536
+  },
+  "R4M_WheelM_Side_Slick_LOD1.fbx": {
+   "sha256": "de266e7d450be0e312334aeb4dba97f1fbc8258d27204c9015968008901da8f3",
+   "bytes": 172268
+  },
+  "R4M_WheelM_Side_Slick_colliders.glb": {
+   "sha256": "066cae3baee082b4b211aa8b7216fbf573b81591f426e5c40e4fc9a66ff9976a",
+   "bytes": 469160
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 5.7,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

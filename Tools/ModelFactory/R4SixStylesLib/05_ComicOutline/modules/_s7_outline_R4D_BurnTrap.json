@@ -1,0 +1,627 @@
+{
+ "R4D_BurnTrap": "already",
+ "R4D_EMPTrap": {
+  "outlines": 2,
+  "tris": 1740,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4D_ExplosiveTrap": {
+  "outlines": 2,
+  "tris": 1560,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4D_KnockbackTrap": {
+  "outlines": 2,
+  "tris": 724,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4D_SlowTrap": {
+  "outlines": 1,
+  "tris": 1020,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4D_SnareTrap": {
+  "outlines": 3,
+  "tris": 1408,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_CargoUplink": {
+  "outlines": 1,
+  "tris": 784,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_DeployableAmplifier": {
+  "outlines": 2,
+  "tris": 1332,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_Minimap": {
+  "outlines": 1,
+  "tris": 876,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_ModuleAmplifier": {
+  "outlines": 1,
+  "tris": 772,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_ModuleDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1164,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_MovementDurabilityBooster": {
+  "outlines": 2,
+  "tris": 1572,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_OrbAmplifier": {
+  "outlines": 2,
+  "tris": 1516,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_Radar": {
+  "outlines": 2,
+  "tris": 1076,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_RewardReroll": {
+  "outlines": 2,
+  "tris": 1800,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_SalvageOptimizer": {
+  "outlines": 1,
+  "tris": 440,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_WeakPointScanner": {
+  "outlines": 1,
+  "tris": 1760,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_WeaponDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1232,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_AreaEMP": {
+  "outlines": 1,
+  "tris": 2992,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Battery": {
+  "outlines": 1,
+  "tris": 1620,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Blink": {
+  "outlines": 1,
+  "tris": 872,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Booster": {
+  "outlines": 1,
+  "tris": 1004,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_BurnTrapDeployer": {
+  "outlines": 1,
+  "tris": 2496,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_CargoUplink": {
+  "outlines": 1,
+  "tris": 784,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ChargeCapacity": {
+  "outlines": 1,
+  "tris": 952,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ChargeRegenerator": {
+  "outlines": 1,
+  "tris": 2724,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_CoreBooster": {
+  "outlines": 1,
+  "tris": 952,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DamageBooster": {
+  "outlines": 1,
+  "tris": 1228,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DefensiveTurretDeployer": {
+  "outlines": 2,
+  "tris": 916,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DeployableAmplifier": {
+  "outlines": 2,
+  "tris": 1332,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DeployableShieldGenerator": {
+  "outlines": 2,
+  "tris": 1452,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DirectionalEMP": {
+  "outlines": 1,
+  "tris": 2108,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DirectionalShield": {
+  "outlines": 1,
+  "tris": 676,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DoubleShotOverdrive": {
+  "outlines": 1,
+  "tris": 3320,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DoubleShotPassive": {
+  "outlines": 1,
+  "tris": 1712,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_DrivePower": {
+  "outlines": 1,
+  "tris": 1528,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_EMPTrapDeployer": {
+  "outlines": 1,
+  "tris": 2288,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_EnergyRegenerator": {
+  "outlines": 1,
+  "tris": 1900,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ExplosiveTrapDeployer": {
+  "outlines": 1,
+  "tris": 1308,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_FlyingDroneDeployer": {
+  "outlines": 2,
+  "tris": 1976,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_GroundDroneDeployer": {
+  "outlines": 1,
+  "tris": 848,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Gyroscope": {
+  "outlines": 4,
+  "tris": 1508,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_HoverEngine": {
+  "outlines": 2,
+  "tris": 1532,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_HullBooster": {
+  "outlines": 1,
+  "tris": 552,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_IndependentSteering": {
+  "outlines": 2,
+  "tris": 1728,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_JumpDrive": {
+  "outlines": 1,
+  "tris": 1176,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_JumpPadDeployer": {
+  "outlines": 2,
+  "tris": 1572,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_KnockbackTrapDeployer": {
+  "outlines": 1,
+  "tris": 1300,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_MagneticGrapple": {
+  "outlines": 1,
+  "tris": 1300,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Minimap": {
+  "outlines": 1,
+  "tris": 876,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_MobilityBooster": {
+  "outlines": 1,
+  "tris": 776,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ModuleAmplifier": {
+  "outlines": 1,
+  "tris": 772,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ModuleDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1164,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_MovementDurabilityBooster": {
+  "outlines": 2,
+  "tris": 1572,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_OffensiveTurretDeployer": {
+  "outlines": 2,
+  "tris": 1240,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_OrbAmplifier": {
+  "outlines": 2,
+  "tris": 1516,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Overdrive": {
+  "outlines": 1,
+  "tris": 1896,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_PersonalShield": {
+  "outlines": 1,
+  "tris": 2080,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_PointDefense": {
+  "outlines": 2,
+  "tris": 1476,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Radar": {
+  "outlines": 2,
+  "tris": 1076,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RampDeployer": {
+  "outlines": 1,
+  "tris": 780,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RapidFire": {
+  "outlines": 2,
+  "tris": 1500,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RechargePulse": {
+  "outlines": 1,
+  "tris": 944,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ReloadBooster": {
+  "outlines": 2,
+  "tris": 3420,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RepairBooster": {
+  "outlines": 1,
+  "tris": 1384,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RepairPulse": {
+  "outlines": 1,
+  "tris": 1160,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RepairTurretDeployer": {
+  "outlines": 2,
+  "tris": 1092,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_RewardReroll": {
+  "outlines": 2,
+  "tris": 1800,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_SalvageOptimizer": {
+  "outlines": 1,
+  "tris": 440,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_ScannerPulse": {
+  "outlines": 1,
+  "tris": 1792,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_SlowTrapDeployer": {
+  "outlines": 1,
+  "tris": 2076,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_SnareTrapDeployer": {
+  "outlines": 1,
+  "tris": 3656,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Stealth": {
+  "outlines": 1,
+  "tris": 364,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_StructuralScanner": {
+  "outlines": 1,
+  "tris": 524,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_SupportTurretDeployer": {
+  "outlines": 2,
+  "tris": 1856,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_Suspension": {
+  "outlines": 2,
+  "tris": 3660,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_WallDeployer": {
+  "outlines": 2,
+  "tris": 684,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_WeakPointScanner": {
+  "outlines": 1,
+  "tris": 1760,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4X_WeaponDurabilityBooster": {
+  "outlines": 1,
+  "tris": 1232,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "R4E_EnvWall2x2",
+ "module": "EnvWall2x2",
+ "catalog_number": 902,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Sciana 2x2",
+ "function_pl": "Prosty segment muru bazy (2 komorki dlugosci, 2 wysokosci).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvWall2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 360,
+   "vertices": 192,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvWall2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 264,
+  "vertices": 144,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 360,
+ "triangles_lod1": 264,
+ "shells": 6,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.16,
+   0.0
+  ],
+  [
+   0.549,
+   0.16,
+   1.08
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.275,
+   0.0
+  ],
+  [
+   0.55,
+   0.275,
+   1.1
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_amber",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 360,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 360,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvWall2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvWall2x2.blend": {
+   "sha256": "980b5357607c57d85f2d47bdc71953d1f01bd88bbe4cfdf04cb9894a07fb90a5",
+   "bytes": 97589
+  },
+  "R4E_EnvWall2x2.fbx": {
+   "sha256": "fe48f3d6f8b969ff5d8ab89295e354832f0c2e90f7ebe193994e48362a2cf318",
+   "bytes": 25964
+  },
+  "R4E_EnvWall2x2.glb": {
+   "sha256": "a3a24d1b8608488fbb1863e24e577571e6f489c0cc2bae67c755e24d9ec3444a",
+   "bytes": 30988
+  },
+  "R4E_EnvWall2x2_LOD1.fbx": {
+   "sha256": "3a5e7afc6e3e6f8c1f01c40a792d2aa3308f4a820f45ffe25880bcf0532a3757",
+   "bytes": 23084
+  },
+  "R4E_EnvWall2x2_LOD1.glb": {
+   "sha256": "0e75cbb7d570620b84e9d130464f497360851f463474899110146e28f5b12cc6",
+   "bytes": 24296
+  }
+ },
+ "seconds": 2.3,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

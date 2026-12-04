@@ -1,0 +1,134 @@
+{
+ "id": "R4B_Cone",
+ "block_kind": "Cone",
+ "description": "1x1x1 nose cone (round base)",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "bonds": [],
+ "note": "nose cone; round base: contact patch limited to the inscribed square (half 0.30 cell)",
+ "contact_mask_local_anchor": 8,
+ "contact_mask_bits": "R3MountingGrid.FaceDirections order: right, left, up, down, forward, back (Unity)",
+ "ports": [
+  {
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "center": [
+    0.0,
+    0.0,
+    -0.26
+   ],
+   "half": [
+    0.3,
+    0.3
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "dir": "down",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "mesh": {
+  "object": "R4B_Cone",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 668,
+  "uv": true,
+  "ok": true
+ },
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_cells": true,
+ "materials": [
+  "S5_base",
+  "S5_ink"
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 336,
+   "empties": 3,
+   "meshes": [
+    "R4B_Cone",
+    "R4B_Cone_Outline"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "bounds_dev_mm": 0.0,
+   "verts": 680,
+   "empties": 3,
+   "meshes": [
+    "R4B_Cone",
+    "R4B_Cone_Outline"
+   ]
+  }
+ },
+ "renders": [
+  "R4B_Cone_34front.jpg"
+ ],
+ "files": {
+  "R4B_Cone.blend": {
+   "sha256": "8af2c23e1e12b05398d4a1fe3f29575057c0e4afe15084d5908b7dbd4a7b0a22",
+   "bytes": 116495
+  },
+  "R4B_Cone.fbx": {
+   "sha256": "e3ace58fe0750aee8cfc7fe40bdb3b2ef9d7198cf558f7764d12cd59e8ea7fa4",
+   "bytes": 65548
+  },
+  "R4B_Cone.glb": {
+   "sha256": "3230b7d9c174fe6ed6e28f732b97d7704064226a68a734b85679aad4ed2b8654",
+   "bytes": 54904
+  },
+  "R4B_Cone_colliders.glb": {
+   "sha256": "eb4ddf6d9206702dfacf14eecfbdef0871484845ca1c67c055eef56126d4f3ae",
+   "bytes": 4556
+  }
+ },
+ "seconds": 1.9,
+ "blender": "5.3.0",
+ "s7_style": "S7 05 Comic Outline",
+ "s7_source": "R4Blocks #963 build_blocks.py (geometry, ports, cells, colliders, QA unchanged) + s7layer / s7face",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,91 @@
+{
+ "R4E_EnvBarrier": "already",
+ "R4E_EnvColumn": {
+  "outlines": 1,
+  "tris": 900,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvCrate": {
+  "outlines": 1,
+  "tris": 276,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvFloor2x2": {
+  "outlines": 1,
+  "tris": 540,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvFuelTank": {
+  "outlines": 1,
+  "tris": 1052,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvGate3x3": {
+  "outlines": 1,
+  "tris": 660,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvLightMast": {
+  "outlines": 1,
+  "tris": 344,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvPipeRun3": {
+  "outlines": 1,
+  "tris": 1428,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvPlatform2x2": {
+  "outlines": 1,
+  "tris": 636,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvRamp2x2": {
+  "outlines": 1,
+  "tris": 448,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvWall2x2": {
+  "outlines": 1,
+  "tris": 360,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ },
+ "R4E_EnvWallCorner": {
+  "outlines": 1,
+  "tris": 424,
+  "reimport": {
+   ".fbx": true,
+   ".glb": true
+  }
+ }
+}

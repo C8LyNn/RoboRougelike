@@ -1,0 +1,161 @@
+{
+ "id": "R4E_EnvWallCorner",
+ "module": "EnvWallCorner",
+ "catalog_number": 903,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Naroznik muru",
+ "function_pl": "Naroznik 90 stopni laczacy dwa segmenty muru.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvWallCorner_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 748,
+   "vertices": 416,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvWallCorner_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 148,
+  "vertices": 80,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 748,
+ "triangles_lod1": 148,
+ "shells": 21,
+ "bounds_m": [
+  [
+   -0.17,
+   -0.16,
+   0.0
+  ],
+  [
+   0.27,
+   0.27,
+   1.098
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.275,
+   -0.275,
+   0.0
+  ],
+  [
+   0.275,
+   0.275,
+   1.1
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Plate_Light",
+  "Glow_amber",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0002,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_amber",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Plate_Light",
+    "Glow_amber",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvWallCorner_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvWallCorner.blend": {
+   "sha256": "52627d396db46d6d2230655f7707d160ac8ba13f09aec6dd7107ba363599430d",
+   "bytes": 104000
+  },
+  "R4E_EnvWallCorner.fbx": {
+   "sha256": "4a853ebe1d3cb0317d01c200fc88dcdaed3064571a57550375590d6672f5a645",
+   "bytes": 32652
+  },
+  "R4E_EnvWallCorner.glb": {
+   "sha256": "3050dfe5c08c59ae92b87df9f22580abf64fd980411598889f24e47d3ec7e042",
+   "bytes": 47848
+  },
+  "R4E_EnvWallCorner_LOD1.fbx": {
+   "sha256": "e2af38706152e8ef99cadb07b94709d2995aa01030ff668b4eaca4a6c4fdc139",
+   "bytes": 21420
+  },
+  "R4E_EnvWallCorner_LOD1.glb": {
+   "sha256": "5d8496f6eab9cb9966056b38452b1c14a6500d34717740d9a613675f905fdb71",
+   "bytes": 14212
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

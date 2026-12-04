@@ -1,0 +1,201 @@
+{
+ "id": "R4X_AreaEMP",
+ "module": "AreaEMP",
+ "catalog_number": 27,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "EMP obszarowy",
+ "function_pl": "Impuls EMP razacy wszystko dookola.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_AreaEMP_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 3080,
+   "vertices": 1558,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_AreaEMP_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 990,
+  "vertices": 505,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 3080,
+ "triangles_lod1": 990,
+ "shells": 20,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "Armor_Dark",
+  "Armor_Gunmetal",
+  "Armor_Plate_Light",
+  "Glow_blue",
+  "Steel_Light"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3080,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_blue",
+    "Steel_Light"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 3080,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "Armor_Dark",
+    "Armor_Gunmetal",
+    "Armor_Plate_Light",
+    "Glow_blue",
+    "Steel_Light"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_AreaEMP_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 06 R41 Modular Tech - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_AreaEMP.blend": {
+   "sha256": "87d2fc5ec7effb8d6df2ef6ec2d50153c182dbec2e4a50d060ca581f1946d109",
+   "bytes": 155248
+  },
+  "R4X_AreaEMP.fbx": {
+   "sha256": "f434c9010facd27140589bdf570119250a594236b0cd9438b7946af619991d94",
+   "bytes": 82268
+  },
+  "R4X_AreaEMP.glb": {
+   "sha256": "b4574d3734f16ae455f710fa8501d2a5f7727e803c8c32a92d6cab1664a72ce3",
+   "bytes": 120132
+  },
+  "R4X_AreaEMP_LOD1.fbx": {
+   "sha256": "183d897ef669209d35a7c76b6b042cab22cbc400965d995205b423c2c24590e9",
+   "bytes": 43884
+  },
+  "R4X_AreaEMP_LOD1.glb": {
+   "sha256": "5c1740f9a1a827f72a2a31360176678bb433fc1584130dbaa5e9dc32a7b1b34b",
+   "bytes": 64592
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

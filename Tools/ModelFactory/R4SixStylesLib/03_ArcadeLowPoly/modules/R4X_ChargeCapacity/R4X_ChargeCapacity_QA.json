@@ -1,0 +1,205 @@
+{
+ "id": "R4X_ChargeCapacity",
+ "module": "ChargeCapacity",
+ "catalog_number": 34,
+ "catalog_group": "D",
+ "wave": 2,
+ "name_pl": "Pojemnosc ladunkow",
+ "function_pl": "Pasywnie zwieksza maksymalna liczbe ladunkow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_ChargeCapacity_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 952,
+   "vertices": 506,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_ChargeCapacity_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 688,
+  "vertices": 374,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 952,
+ "triangles_lod1": 688,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.255
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_blue",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  0.25,
+  0.45,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 952,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_blue",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 952,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_blue",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_ChargeCapacity_34front.jpg",
+  "R4X_ChargeCapacity_34rear.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_ChargeCapacity.blend": {
+   "sha256": "719b30428049577bedc8c28a8be70293bbc1faa4e55b4477b5b10e9d3ccf87eb",
+   "bytes": 113895
+  },
+  "R4X_ChargeCapacity.fbx": {
+   "sha256": "d69af6a91190081c1cef57e1a41837ebb2826a689732ff116345d15a33fa9383",
+   "bytes": 40924
+  },
+  "R4X_ChargeCapacity.glb": {
+   "sha256": "0229b1cdf0bd5ae66c7eab69f156bfe826f26d9d90a0219eddad5bd41e2abc7e",
+   "bytes": 74780
+  },
+  "R4X_ChargeCapacity_LOD1.fbx": {
+   "sha256": "b09a30054c5313c436979dfc4909ce542d263a73b28ee71c2dc582ffa315e788",
+   "bytes": 33468
+  },
+  "R4X_ChargeCapacity_LOD1.glb": {
+   "sha256": "dc8057d5a07c9ee1bdebc99e89d0887c049d101d122905d243ef63686d595317",
+   "bytes": 57780
+  }
+ },
+ "seconds": 1.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

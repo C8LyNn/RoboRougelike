@@ -1,0 +1,534 @@
+{
+ "tag": "s3",
+ "vehicle": "V4_HeavyArmoured",
+ "n_parts": 36,
+ "n_free": 0,
+ "missing_kinds": [],
+ "n_pairs": 72,
+ "pairs_pass": true,
+ "mounted_on_port": {
+  "track_L": true,
+  "track_R": true,
+  "track_L2": true,
+  "track_R2": true,
+  "gun": true,
+  "pd_L": true,
+  "pd_R": true
+ },
+ "overlaps": [],
+ "ground_probe_z": {
+  "track_L": -0.966,
+  "track_R": -0.966,
+  "track_L2": -0.966,
+  "track_R2": -0.966
+ },
+ "ground_ok": true,
+ "triangles": 152368,
+ "pairs": [
+  {
+   "a": "glacis_-2:Port_back_000",
+   "b": "c_-2_0_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-2:Port_down_0-10",
+   "b": "track_L2:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-2:Port_right_000_part",
+   "b": "glacis_-1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-1:Port_back_000",
+   "b": "c_-1_0_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_-1:Port_right_000_part",
+   "b": "glacis_0:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_0:Port_back_000",
+   "b": "c_0_0_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_0:Port_right_000_part",
+   "b": "glacis_1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_1:Port_back_000",
+   "b": "c_1_0_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_1:Port_right_000_part",
+   "b": "glacis_2:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_2:Port_back_000",
+   "b": "c_2_0_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "glacis_2:Port_down_0-10",
+   "b": "track_R2:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_0_0:Port_back_000",
+   "b": "c_-2_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_0_0:Port_down_000",
+   "b": "track_L:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_0_0:Port_right_000",
+   "b": "c_-1_0_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_0_0:Socket_Mount",
+   "b": "track_L:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_1_0:Port_back_000",
+   "b": "c_-2_2_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_1_0:Port_right_000",
+   "b": "c_-1_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_2_0:Port_right_000",
+   "b": "c_-1_2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_2_0:Port_up_000",
+   "b": "pd_L:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-2_2_0:Port_up_000",
+   "b": "pd_L:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_0_0:Port_back_000",
+   "b": "c_-1_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_0_0:Port_right_000",
+   "b": "c_0_0_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_0_0:Port_up_000",
+   "b": "r0_1_-1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_0_0:Port_up_000",
+   "b": "r0_1_-1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_1_0:Port_back_000",
+   "b": "c_-1_2_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_1_0:Port_right_000",
+   "b": "c_0_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_1_0:Port_up_000",
+   "b": "r1_1_-1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_1_0:Port_up_000",
+   "b": "r1_1_-1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_2_0:Port_right_000",
+   "b": "c_0_2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_2_0:Port_up_000",
+   "b": "r2_1_-1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_-1_2_0:Port_up_000",
+   "b": "r2_1_-1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_0_0:Port_back_000",
+   "b": "c_0_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_0_0:Port_right_000",
+   "b": "c_1_0_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_0_0:Port_up_000",
+   "b": "r0_1_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_0_0:Port_up_000",
+   "b": "r0_1_0:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_1_0:Port_back_000",
+   "b": "c_0_2_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_1_0:Port_right_000",
+   "b": "c_1_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_1_0:Port_up_000",
+   "b": "r1_1_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_1_0:Port_up_000",
+   "b": "r1_1_0:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_2_0:Port_right_000",
+   "b": "c_1_2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_2_0:Port_up_000",
+   "b": "r2_1_0:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_0_2_0:Port_up_000",
+   "b": "r2_1_0:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_0_0:Port_back_000",
+   "b": "c_1_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_0_0:Port_right_000",
+   "b": "c_2_0_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_0_0:Port_up_000",
+   "b": "r0_1_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_0_0:Port_up_000",
+   "b": "r0_1_1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_1_0:Port_back_000",
+   "b": "c_1_2_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_1_0:Port_right_000",
+   "b": "c_2_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_1_0:Port_up_000",
+   "b": "r1_1_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_1_0:Port_up_000",
+   "b": "r1_1_1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_2_0:Port_right_000",
+   "b": "c_2_2_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_2_0:Port_up_000",
+   "b": "r2_1_1:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_1_2_0:Port_up_000",
+   "b": "r2_1_1:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_0_0:Port_back_000",
+   "b": "c_2_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_0_0:Port_down_000",
+   "b": "track_R:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_0_0:Socket_Mount",
+   "b": "track_R:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_1_0:Port_back_000",
+   "b": "c_2_2_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_2_0:Port_up_000",
+   "b": "pd_R:Port_down_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "c_2_2_0:Port_up_000",
+   "b": "pd_R:Socket_Mount",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r0_1_-1:Port_back_000",
+   "b": "r1_1_-1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r0_1_-1:Port_right_000_part",
+   "b": "r0_1_0:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r0_1_0:Port_back_000",
+   "b": "r1_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r0_1_0:Port_right_000_part",
+   "b": "r0_1_1:Port_left_000_part",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r0_1_1:Port_back_000",
+   "b": "r1_1_1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_-1:Port_back_000",
+   "b": "r2_1_-1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_-1:Port_right_000",
+   "b": "r1_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_0:Port_back_000",
+   "b": "r2_1_0:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_0:Port_right_000",
+   "b": "r1_1_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_0:Port_up_000",
+   "b": "gun:Socket_Mount_Bottom",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r1_1_1:Port_back_000",
+   "b": "r2_1_1:Port_forward_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r2_1_-1:Port_right_000",
+   "b": "r2_1_0:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  },
+  {
+   "a": "r2_1_0:Port_right_000",
+   "b": "r2_1_1:Port_left_000",
+   "gap_mm": 30.0,
+   "tangential_mm": 0.0,
+   "PASS": true
+  }
+ ],
+ "PASS": true
+}

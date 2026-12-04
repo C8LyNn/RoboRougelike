@@ -1,0 +1,182 @@
+{
+ "id": "R4E_EnvPlatform2x2",
+ "module": "EnvPlatform2x2",
+ "catalog_number": 905,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Platforma 2x2",
+ "function_pl": "Podest na nogach (2x2 komorki, wysokosc 1 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvPlatform2x2_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 636,
+   "vertices": 340,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvPlatform2x2_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 524,
+  "vertices": 284,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 636,
+ "triangles_lod1": 524,
+ "shells": 11,
+ "bounds_m": [
+  [
+   -0.549,
+   -0.549,
+   0.0
+  ],
+  [
+   0.549,
+   0.549,
+   0.56
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.55,
+   0.0
+  ],
+  [
+   0.55,
+   0.55,
+   0.58
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S5_base",
+  "S5_dark",
+  "S5_ink",
+  "S5_metal"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0001,
+   "meshes": 1,
+   "triangles": 636,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink",
+    "S5_metal"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 636,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S5_base",
+    "S5_dark",
+    "S5_ink",
+    "S5_metal"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvPlatform2x2_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 05 Comic Outline - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvPlatform2x2.blend": {
+   "sha256": "92a95f2fcc753d7a1866ce71f79618738b62fac3ecc85df68289e34e2ff3b75f",
+   "bytes": 110251
+  },
+  "R4E_EnvPlatform2x2.fbx": {
+   "sha256": "ca4090dbeb14bd7d06ab5dbbd433ea556e39f99f6612823296d25990e760a97d",
+   "bytes": 49164
+  },
+  "R4E_EnvPlatform2x2.glb": {
+   "sha256": "414b70f2735b0b42cfbd0f9ee2582ad63a2e6f7d478a21b647e53b88e0f79929",
+   "bytes": 86784
+  },
+  "R4E_EnvPlatform2x2_LOD1.fbx": {
+   "sha256": "ae380eb370ae3c7095f908683ac1ea44a5e2b70b52fd83d44f4d09f7f8e945f5",
+   "bytes": 28876
+  },
+  "R4E_EnvPlatform2x2_LOD1.glb": {
+   "sha256": "650389db0f4a7304ca500311d203c5fd330f47609941b7a8e0b76ed654cb7c30",
+   "bytes": 43124
+  }
+ },
+ "seconds": 1.2,
+ "blender": "5.3.0",
+ "s7_outline": {
+  "objects": [
+   "R4E_EnvPlatform2x2_Body_Outline"
+  ],
+  "width_m": 0.01,
+  "material": "S5_outline (back-face culled)",
+  "triangles": 636,
+  "reimport": {
+   ".fbx": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   },
+   ".glb": {
+    "meshes": 2,
+    "outlines": 1,
+    "PASS": true
+   }
+  },
+  "note": "render-only contour shells, children of their nodes; not part of the envelope / contact / topology checks of the body"
+ },
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "R4E_EnvGate3x3",
+ "module": "EnvGate3x3",
+ "catalog_number": 908,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Brama",
+ "function_pl": "Rama bramy / przejscia (3 komorki szerokosci, 3 wysokosci).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvGate3x3_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 1052,
+   "vertices": 584,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvGate3x3_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 396,
+  "vertices": 216,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1052,
+ "triangles_lod1": 396,
+ "shells": 29,
+ "bounds_m": [
+  [
+   -0.82,
+   -0.225,
+   0.0
+  ],
+  [
+   0.82,
+   0.22,
+   1.62
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.8250000000000001,
+   -0.275,
+   0.0
+  ],
+  [
+   0.8250000000000001,
+   0.275,
+   1.65
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S2_base",
+  "S2_dark",
+  "S2_edge",
+  "S2_glow_red",
+  "S2_metal",
+  "S2_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0003,
+   "meshes": 1,
+   "triangles": 1052,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_metal",
+    "S2_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 1052,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S2_base",
+    "S2_dark",
+    "S2_edge",
+    "S2_glow_red",
+    "S2_metal",
+    "S2_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvGate3x3_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 02 Brutal Industrial - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvGate3x3.blend": {
+   "sha256": "0e3b15b61f1c97805c04370d9f9ceb509cc459c901f429f32f2347a5b35aeedc",
+   "bytes": 111118
+  },
+  "R4E_EnvGate3x3.fbx": {
+   "sha256": "c791589385a7e9035f440c25c64f632d99caa14db704e65f9ac87d0fefa08445",
+   "bytes": 38028
+  },
+  "R4E_EnvGate3x3.glb": {
+   "sha256": "78e549250ec0613051475395e923cbcd724ef7e10e3d40925c5142ebf443ae1e",
+   "bytes": 74076
+  },
+  "R4E_EnvGate3x3_LOD1.fbx": {
+   "sha256": "4011a9fdaf064cf845900cd91785e541a3c7b6b29c303ac4fba7efd11a9ff45b",
+   "bytes": 26012
+  },
+  "R4E_EnvGate3x3_LOD1.glb": {
+   "sha256": "1a672153264d1e0da485529b3ce678f916e7aed6976e2062a9728d89b3325cbb",
+   "bytes": 35384
+  }
+ },
+ "seconds": 2.0,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

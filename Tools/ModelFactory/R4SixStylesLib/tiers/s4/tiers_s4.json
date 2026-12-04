@@ -1,0 +1,125 @@
+{
+ "style": "4",
+ "rule": "tiers = material sets over the same meshes; geometry, nodes, pivots, dimensions unchanged",
+ "remaps": {
+  "T2": {
+   "alt": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "olive": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "primer": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "rust": [
+    [
+     0.03,
+     0.022,
+     0.016
+    ],
+    0.4,
+    0.9
+   ]
+  },
+  "T3": {
+   "alt": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "olive": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "primer": [
+    [
+     0.185,
+     0.042,
+     0.028
+    ],
+    0.3,
+    0.8
+   ],
+   "rust": [
+    [
+     1.0,
+     0.36,
+     0.03
+    ],
+    0.0,
+    0.3,
+    1.0
+   ],
+   "groove": [
+    [
+     1.0,
+     0.36,
+     0.03
+    ],
+    0.0,
+    0.3,
+    1.0
+   ],
+   "bare": [
+    [
+     0.75,
+     0.76,
+     0.78
+    ],
+    1.0,
+    0.1
+   ],
+   "base": [
+    [
+     0.3,
+     0.035,
+     0.022
+    ],
+    0.4,
+    0.45
+   ]
+  }
+ },
+ "renders": [
+  "R4W_Heavy_s4_T1.jpg",
+  "R4W_Heavy_s4_T2.jpg",
+  "R4W_Heavy_s4_T3.jpg",
+  "R4M_HoverEngine_s4_T1.jpg",
+  "R4M_HoverEngine_s4_T2.jpg",
+  "R4M_HoverEngine_s4_T3.jpg",
+  "R4X_RepairPulse_s4_T1.jpg",
+  "R4X_RepairPulse_s4_T2.jpg",
+  "R4X_RepairPulse_s4_T3.jpg",
+  "R4B_BigCube2_s4_T1.jpg",
+  "R4B_BigCube2_s4_T2.jpg",
+  "R4B_BigCube2_s4_T3.jpg"
+ ]
+}
