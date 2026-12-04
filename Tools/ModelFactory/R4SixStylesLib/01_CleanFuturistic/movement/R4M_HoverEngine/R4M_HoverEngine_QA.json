@@ -1,0 +1,1133 @@
+{
+ "id": "R4M_HoverEngine",
+ "kind": "R3PartKind.HoverEngine",
+ "game_name": "Hover (MOV007)",
+ "blender": "5.3.0",
+ "started": "2026-12-04 11:22:28",
+ "failures": [],
+ "notes": [
+  "Thrust direction: exhaust -Y (down), lift +Y; louvres are visual vanes, not a vectoring mechanic.",
+  "S7 style library variant: S7 01 Clean Futuristic (style layer s7layer.py over the unchanged builder; contract identical to the source part)"
+ ],
+ "meshes": [
+  {
+   "object": "R4M_HoverEngine_Housing",
+   "verts": 2712,
+   "triangles": 5412,
+   "shells": 11,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.027425,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.005,
+    0.005,
+    0.992,
+    0.995
+   ],
+   "materials": [
+    "S1_base",
+    "S1_dark",
+    "S1_plate",
+    "S1_metal",
+    "S1_groove",
+    "S1_team",
+    "S1_glow",
+    "S1_hazard"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Rotor",
+   "verts": 359,
+   "triangles": 714,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000491,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.003,
+    0.003,
+    0.99,
+    0.997
+   ],
+   "materials": [
+    "S1_metal",
+    "S1_base",
+    "S1_team"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Vane_1",
+   "verts": 92,
+   "triangles": 180,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000107,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.9,
+    0.998
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_metal",
+    "S1_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Vane_2",
+   "verts": 92,
+   "triangles": 180,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.0002,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.459,
+    0.999
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_metal",
+    "S1_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Vane_3",
+   "verts": 92,
+   "triangles": 180,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000233,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.397,
+    0.999
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_metal",
+    "S1_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Vane_4",
+   "verts": 92,
+   "triangles": 180,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.0002,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.459,
+    0.999
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_metal",
+    "S1_dark"
+   ],
+   "ok": true
+  },
+  {
+   "object": "R4M_HoverEngine_Vane_5",
+   "verts": 92,
+   "triangles": 180,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000107,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.002,
+    0.002,
+    0.9,
+    0.998
+   ],
+   "materials": [
+    "S1_plate",
+    "S1_metal",
+    "S1_dark"
+   ],
+   "ok": true
+  }
+ ],
+ "fx_meshes": [
+  {
+   "object": "Hover_ThrustGlow",
+   "verts": 96,
+   "triangles": 188,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.000861,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.516,
+    0.999
+   ],
+   "materials": [
+    "S1_glow"
+   ],
+   "ok": true
+  },
+  {
+   "object": "Hover_PulseRing",
+   "verts": 192,
+   "triangles": 384,
+   "shells": 1,
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "duplicate_verts": 0,
+   "nonmanifold_samples_blender": [],
+   "inconsistent_normals": 0,
+   "signed_volume_m3": 0.00019,
+   "uv_layers": 1,
+   "uv_bounds": [
+    0.001,
+    0.001,
+    0.546,
+    0.999
+   ],
+   "materials": [
+    "S1_flash"
+   ],
+   "ok": true
+  }
+ ],
+ "triangles_total": 7026,
+ "triangles_fx": 572,
+ "triangles_r41_reference": 11452,
+ "topology_PASS": true,
+ "palette": {
+  "material_area_share": {
+   "S1_base": 0.3646,
+   "S1_dark": 0.3483,
+   "S1_plate": 0.1329,
+   "S1_metal": 0.0614,
+   "S1_team": 0.041,
+   "S1_groove": 0.0233,
+   "S1_glow": 0.0233,
+   "S1_hazard": 0.0053
+  },
+  "family_share": {
+   "style_base": 0.3646,
+   "style_dark": 0.3483,
+   "style_glow": 0.0233,
+   "style_groove": 0.0233,
+   "style_hazard": 0.0053,
+   "style_metal": 0.0614,
+   "style_plate": 0.1329,
+   "style_team": 0.041
+  },
+  "r41_family_share": {
+   "1_dark_gunmetal": 0.7913,
+   "2_light_steel": 0.1229,
+   "3_team_red": 0.0247,
+   "4_hazard_yellow": 0.0015,
+   "T_technical": 0.0595
+  },
+  "bands": {},
+  "in_band": {},
+  "violations": [],
+  "PASS": true,
+  "PASS_policy": "movement: locked materials/PBR enforced, family bands reported (not enforced, issue #940)"
+ },
+ "contract": {
+  "R4M_HoverEngine_ROOT": {
+   "position_file": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": null
+  },
+  "Socket_Mount": {
+   "position_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "parent": "R4M_HoverEngine_ROOT"
+  },
+  "Thruster_Nozzle": {
+   "position_file": [
+    0.0,
+    -0.317,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4M_HoverEngine_ROOT"
+  },
+  "GroundProbe": {
+   "position_file": [
+    0.0,
+    -0.319,
+    -0.0
+   ],
+   "forward_file": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "parent": "R4M_HoverEngine_ROOT"
+  },
+  "unity_axes": "file/Unity: +Z forward, +Y up, meters; Yaw about local Y, Pitch about local X"
+ },
+ "sweep": {
+  "failures": [],
+  "mount_cell": [
+   0,
+   0,
+   0
+  ],
+  "static_bounds_file": [
+   [
+    -0.262,
+    -0.319,
+    -0.262
+   ],
+   [
+    0.262,
+    0.26,
+    0.262
+   ]
+  ],
+  "static_cells": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "housing_bounds_file": [
+   [
+    -0.262,
+    -0.319,
+    -0.262
+   ],
+   [
+    0.262,
+    0.26,
+    0.262
+   ]
+  ],
+  "housing_inside_mount_cell": false,
+  "housing_policy": "duct shroud bottom at -0.317 m (runtime pod disc reaches below the cell; PARTSIZE #141)",
+  "moving_sweep": {
+   "bounds_file": [
+    [
+     -0.262,
+     -0.3273,
+     -0.262
+    ],
+    [
+     0.262,
+     0.26,
+     0.262
+    ]
+   ],
+   "cells": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "neighbour_cells_entered": [
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "frames": 113
+  },
+  "ground_contact": {
+   "note": "no ground contact: HoverLiftPod holds Model.HoverHeightMeters below GroundProbe (runtime value, unchanged)"
+  },
+  "collision_envelope": {
+   "runtime": "Unity cylinder d 0.52, h 0.166 at (0,-0.234,0)",
+   "duct_outer_radius_m": 0.262,
+   "duct_bottom_y": -0.319,
+   "duct_top_y": -0.1457,
+   "radius_dev_mm": 2.0,
+   "bottom_dev_mm": -2.0,
+   "PASS": true
+  },
+  "clearance_min_mm": {
+   "R4M_HoverEngine_Rotor|R4M_HoverEngine_Housing": 2.0,
+   "R4M_HoverEngine_Vane_3|R4M_HoverEngine_Rotor": 43.41,
+   "R4M_HoverEngine_Vane_1|R4M_HoverEngine_Housing": 6.73
+  },
+  "quarter_turns": {
+   "X90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "X180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "X270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "Y90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Y270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z90": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "Z180": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "Z270": {
+    "housing_inside_cell": false,
+    "static_cells": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mirror_X": {
+   "static_bounds_file": [
+    [
+     -0.262,
+     -0.319,
+     -0.262
+    ],
+    [
+     0.262,
+     0.26,
+     0.262
+    ]
+   ],
+   "socket_file": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "socket_mirrored_file": [
+    -0.0,
+    0.26,
+    -0.0
+   ],
+   "note": "L/R variant = parent scale X -1 (Unity flips winding for negative scale); geometry is closed so lighting stays correct"
+  },
+  "floating_shells": {
+   "R4M_HoverEngine_Housing": {
+    "shells": 11,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Rotor": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Vane_1": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Vane_2": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Vane_3": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Vane_4": {
+    "shells": 1,
+    "isolated": 0
+   },
+   "R4M_HoverEngine_Vane_5": {
+    "shells": 1,
+    "isolated": 0
+   }
+  },
+  "nodes_file": {
+   "R4M_HoverEngine_ROOT": {
+    "position": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Socket_Mount": {
+    "position": [
+     0.0,
+     0.26,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "Thruster_Nozzle": {
+    "position": [
+     0.0,
+     -0.317,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     -1.0,
+     -0.0
+    ]
+   },
+   "GroundProbe": {
+    "position": [
+     0.0,
+     -0.319,
+     -0.0
+    ],
+    "z_axis": [
+     0.0,
+     -1.0,
+     -0.0
+    ]
+   }
+  }
+ },
+ "animation_clash": {
+  "frames_checked": 113,
+  "pairs": [
+   [
+    "R4M_HoverEngine_Rotor",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_1",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_2",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_3",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_4",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_5",
+    "R4M_HoverEngine_Housing"
+   ],
+   [
+    "R4M_HoverEngine_Vane_1",
+    "R4M_HoverEngine_Rotor"
+   ],
+   [
+    "R4M_HoverEngine_Vane_2",
+    "R4M_HoverEngine_Rotor"
+   ],
+   [
+    "R4M_HoverEngine_Vane_3",
+    "R4M_HoverEngine_Rotor"
+   ],
+   [
+    "R4M_HoverEngine_Vane_4",
+    "R4M_HoverEngine_Rotor"
+   ],
+   [
+    "R4M_HoverEngine_Vane_5",
+    "R4M_HoverEngine_Rotor"
+   ],
+   [
+    "R4M_HoverEngine_Vane_1",
+    "R4M_HoverEngine_Vane_2"
+   ],
+   [
+    "R4M_HoverEngine_Vane_2",
+    "R4M_HoverEngine_Vane_3"
+   ],
+   [
+    "R4M_HoverEngine_Vane_3",
+    "R4M_HoverEngine_Vane_4"
+   ],
+   [
+    "R4M_HoverEngine_Vane_4",
+    "R4M_HoverEngine_Vane_5"
+   ]
+  ],
+  "collisions": 0,
+  "samples": [],
+  "per_pair": {},
+  "PASS": true
+ },
+ "extra_checks": {},
+ "renders": [
+  "R4M_HoverEngine_34front.jpg",
+  "R4M_HoverEngine_HERO_eevee.jpg",
+  "R4M_HoverEngine_vs_R41_34front.jpg"
+ ],
+ "silhouettes": [
+  "R4M_HoverEngine_sil_side.png",
+  "R4M_HoverEngine_sil_front.png",
+  "R4M_HoverEngine_sil_top.png",
+  "R4M_HoverEngine_sil_gameplay.png"
+ ],
+ "video": "SKIPPED in the style library (timeline video not rendered; clips verified by animation_clash / movement_report)",
+ "lod1": {
+  "file": "R4M_HoverEngine_LOD1.fbx",
+  "triangles": 3512,
+  "method": "DECIMATE collapse 0.5 (automatic, not hand-authored)"
+ },
+ "fbx_reimport": {
+  "frames": [
+   1,
+   13,
+   25,
+   27,
+   39,
+   51,
+   53,
+   59,
+   65,
+   67,
+   73,
+   79,
+   81,
+   97,
+   113
+  ],
+  "worst": {
+   "pos_mm": 0.0001,
+   "rot_deg": 0.0,
+   "geom_mm": 0.0001,
+   "scale_err": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "per_frame": {
+   "1": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "13": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "25": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "27": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "39": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "51": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "53": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "59": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "65": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "67": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "73": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "79": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "81": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "97": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   },
+   "113": {
+    "pos_mm": 0.0001,
+    "rot_deg": 0.0,
+    "scale_err": 0.0,
+    "geom_mm": 0.0001,
+    "missing": [],
+    "parent_bad": []
+   }
+  },
+  "nodes_as_imported": {
+   "R4M_HoverEngine_ROOT": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null
+   },
+   "R4M_HoverEngine_Housing": {
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Rotor": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.212
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     205.714
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Vane_1": {
+    "loc": [
+     0.0,
+     -0.164,
+     -0.293
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Vane_2": {
+    "loc": [
+     0.0,
+     -0.082,
+     -0.293
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Vane_3": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.293
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Vane_4": {
+    "loc": [
+     0.0,
+     0.082,
+     -0.293
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "R4M_HoverEngine_Vane_5": {
+    "loc": [
+     0.0,
+     0.164,
+     -0.293
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "Hover_ThrustGlow": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.324
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "Hover_PulseRing": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.337
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "Socket_Mount": {
+    "loc": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "rot_deg": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "Thruster_Nozzle": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.317
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   },
+   "GroundProbe": {
+    "loc": [
+     0.0,
+     0.0,
+     -0.319
+    ],
+    "rot_deg": [
+     -180.0,
+     0.0,
+     0.0
+    ],
+    "parent": "R4M_HoverEngine_ROOT"
+   }
+  },
+  "PASS": true,
+  "thresholds": "pos<0.05mm rot<0.01deg geom<0.05mm, 0 missing, 0 parent changes (R41 v6.1 QA)"
+ },
+ "r41_compare": "rendered from real R41_Turret_v6.1.fbx (SHA verified)",
+ "glb_reimport": {
+  "rest_frame_worst": {
+   "pos_mm": 0.0,
+   "rot_deg": 0.0,
+   "scale_err": 0.0,
+   "geom_mm": 0.0,
+   "missing": [],
+   "parent_bad": []
+  },
+  "actions_imported": 8,
+  "PASS": true,
+  "note": "glTF importer; world-space comparison at frame 1"
+ },
+ "files": {
+  "R4M_HoverEngine.blend": {
+   "sha256": "fc47f474446bcdae3a31b5df04602c483e2a286fa30aac58dc90d59874aeaae4",
+   "bytes": 1440757
+  },
+  "R4M_HoverEngine.fbx": {
+   "sha256": "77a44fa1c6a6767d0d75d07f7dde0def7dbe2137640240d9d7ff57063a336df6",
+   "bytes": 443484
+  },
+  "R4M_HoverEngine.glb": {
+   "sha256": "88aafc3de7d52fd9b19ed241050de340c01eeb04785b5e7d1d944a3dff1bb09d",
+   "bytes": 361452
+  },
+  "R4M_HoverEngine_LOD1.fbx": {
+   "sha256": "02ffa08d11c503d159ca1aa13ed77d9b7be58cdcede173a728440f7d91f3a8a7",
+   "bytes": 184524
+  },
+  "R4M_HoverEngine_colliders.glb": {
+   "sha256": "e9dabf10b1c5769bc8eda8e164e7a06948b063fc574704a6647c17cad0ae0e71",
+   "bytes": 332436
+  }
+ },
+ "unity_import_test": "UNITY_NOT_RUN (Unity not available in this session)",
+ "unity_import_settings": "Scale Factor 1, Convert Units ON, Bake Axis Conversion ON, Animation: split clips by animation_manifest.json frame ranges (24 fps)",
+ "status": "BLENDER_PASS",
+ "seconds": 24.2,
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}
