@@ -1,0 +1,58 @@
+{
+ "series": "R4SixStylesLib (seria 2)",
+ "date": "2026-12-04",
+ "branch": "art/r4-six-styles-s1",
+ "pr": 1305,
+ "state": "PROPOSAL - art review, not integrated",
+ "styles": {
+  "1": "01_CleanFuturistic",
+  "2": "02_BrutalIndustrial",
+  "3": "03_ArcadeLowPoly",
+  "4": "04_GrittyIndustrial",
+  "5": "05_ComicOutline",
+  "6": "06_R41ModularTech"
+ },
+ "part_types": 148,
+ "models": 888,
+ "blender_pass": {
+  "1": 148,
+  "2": 148,
+  "3": 148,
+  "4": 148,
+  "5": 148,
+  "6": 148
+ },
+ "coverage_pct": {
+  "1": 100.0,
+  "2": 100.0,
+  "3": 100.0,
+  "4": 100.0,
+  "5": 100.0,
+  "6": 100.0
+ },
+ "style_06_note": "connectors, weapons, movement, wheels = accepted R41 originals (source libraries, unchanged); blocks and modules rebuilt",
+ "vehicles": {
+  "layouts": 8,
+  "styles": 6,
+  "pass": 48
+ },
+ "assembly_test": {
+  "s6": true,
+  "s3": true,
+  "s1": true,
+  "s4": true,
+  "s5": true,
+  "s2": true
+ },
+ "tiers": "PROPOSAL (material sets T1/T2/T3)",
+ "environment_kit": "experiment, 12 pieces x 6 styles, all BLENDER_PASS",
+ "unity": "UNITY_NOT_RUN",
+ "owner_rules": [
+  "ordinary construction blocks have no round couplings on their faces (2026-11-25, repeated 2026-12-04)"
+ ],
+ "not_done": [
+  "Unity import / prefab test",
+  "cel shading / outline shader in Unity",
+  "integration of any style into active prefabs (owner decision)"
+ ]
+}
