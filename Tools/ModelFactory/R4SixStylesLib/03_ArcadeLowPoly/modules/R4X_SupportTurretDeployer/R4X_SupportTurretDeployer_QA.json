@@ -1,0 +1,244 @@
+{
+ "id": "R4X_SupportTurretDeployer",
+ "module": "SupportTurretDeployer",
+ "catalog_number": 56,
+ "catalog_group": "F",
+ "wave": 3,
+ "name_pl": "Wyrzutnik wiezyczki wspierajacej",
+ "function_pl": "Rozstawia wiezyczke wzmacniajaca sojusznikow.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_SupportTurretDeployer_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 92,
+   "vertices": 48,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_SupportTurretDeployer_Pod",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 940,
+   "vertices": 486,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_SupportTurretDeployer_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 888,
+  "vertices": 462,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 1032,
+ "triangles_lod1": 888,
+ "shells": 13,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.24
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Pod": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": -0.03,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Pod"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_amber",
+  "S3_metal",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1032,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 1032,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_SupportTurretDeployer_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_SupportTurretDeployer.blend": {
+   "sha256": "9dc4aafc2aa97ee5d97d1017b65f7f9438c1d9971b9dff1e9ac0a1649c1b5db9",
+   "bytes": 116460
+  },
+  "R4X_SupportTurretDeployer.fbx": {
+   "sha256": "f3e4ee8c2f85712a35677afb2e59d7c18db6e6d7b845ccbb1a03348f3862a3d1",
+   "bytes": 98092
+  },
+  "R4X_SupportTurretDeployer.glb": {
+   "sha256": "2b3e02a5cefc587426744b7611663986783f49acc25006b792385da88207c698",
+   "bytes": 73124
+  },
+  "R4X_SupportTurretDeployer_LOD1.fbx": {
+   "sha256": "6acfcfbbecefbb7c3d8bb8ab48a35b1ed42c7dbe49cd1ec739d0fb8484890844",
+   "bytes": 41116
+  },
+  "R4X_SupportTurretDeployer_LOD1.glb": {
+   "sha256": "d60d244437f78640d273130e4dd785915208a89aa2eac893965e0032f4352662",
+   "bytes": 59452
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,198 @@
+{
+ "id": "R4X_MobilityBooster",
+ "module": "MobilityBooster",
+ "catalog_number": 20,
+ "catalog_group": "C",
+ "wave": 2,
+ "name_pl": "Wzmacniacz mobilnosci",
+ "function_pl": "Pasywnie zwieksza predkosc i zwrotnosc.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_MobilityBooster_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 776,
+   "vertices": 408,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_MobilityBooster_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 452,
+  "vertices": 246,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 776,
+ "triangles_lod1": 452,
+ "shells": 10,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.24
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_green",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  0.25,
+  1.0,
+  0.45
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 776,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_green",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 776,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_green",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_MobilityBooster_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_MobilityBooster.blend": {
+   "sha256": "0e13db1658a5d5bc0be44b407cbc55a903aa248b6e97f5d03db4d73b07a004e2",
+   "bytes": 107169
+  },
+  "R4X_MobilityBooster.fbx": {
+   "sha256": "d6bd041e64b46776791de6664204fefbfb70caf76d79dc4c25a7d9c7f9ee4a07",
+   "bytes": 35036
+  },
+  "R4X_MobilityBooster.glb": {
+   "sha256": "f44296f6b09cd303ba16d5604be289558205652952615e540042018b059b4930",
+   "bytes": 59108
+  },
+  "R4X_MobilityBooster_LOD1.fbx": {
+   "sha256": "9cd945ec42fc71d4ef657a61b2b6e65fcc02af63c25229c21496eb69c81be532",
+   "bytes": 26508
+  },
+  "R4X_MobilityBooster_LOD1.glb": {
+   "sha256": "60f9b4d0e0f5d78685d02189adb02b7a4e5842c53e21ff0ec7f612f31795663c",
+   "bytes": 38552
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

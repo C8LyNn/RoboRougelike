@@ -1,0 +1,52 @@
+{
+ "R4B_Wedge": [
+  "BLENDER_PASS",
+  [],
+  340
+ ],
+ "R4B_Beam2": [
+  "BLENDER_PASS",
+  [],
+  1216
+ ],
+ "R4B_Pyramid": [
+  "BLENDER_PASS",
+  [],
+  238
+ ],
+ "R4B_Dome": [
+  "BLENDER_PASS",
+  [],
+  1740
+ ],
+ "R4B_Cone": [
+  "BLENDER_PASS",
+  [],
+  332
+ ],
+ "R4B_HexColumn": [
+  "BLENDER_PASS",
+  [],
+  260
+ ],
+ "R4B_OctColumn": [
+  "BLENDER_PASS",
+  [],
+  384
+ ],
+ "R4B_RoundTop": [
+  "BLENDER_PASS",
+  [],
+  386
+ ],
+ "R4B_CoveEdge": [
+  "BLENDER_PASS",
+  [],
+  396
+ ],
+ "R4B_Tee4": [
+  "BLENDER_PASS",
+  [],
+  2186
+ ]
+}

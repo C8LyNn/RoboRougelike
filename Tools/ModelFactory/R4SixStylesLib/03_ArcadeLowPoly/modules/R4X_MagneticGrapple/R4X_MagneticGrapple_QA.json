@@ -1,0 +1,241 @@
+{
+ "id": "R4X_MagneticGrapple",
+ "module": "MagneticGrapple",
+ "catalog_number": 13,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Chwytak magnetyczny",
+ "function_pl": "Przyciaga robota do celu / cel do robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dir": "back",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "partial",
+   "half": [
+    0.25,
+    0.25
+   ],
+   "offset": [
+    0.0,
+    -0.07273
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 2,
+ "contact_mask_local_proposal": 40,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  },
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "back",
+   "kind": "partial",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_MagneticGrapple_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 748,
+   "vertices": 392,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_MagneticGrapple_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 556,
+  "vertices": 296,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 748,
+ "triangles_lod1": 556,
+ "shells": 9,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.154
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "FX_Grapple"
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_red",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 748,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_MagneticGrapple_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_MagneticGrapple.blend": {
+   "sha256": "2471d0ac6a0fe0fa77d3785556b7cb8e1176e722cc380eb058f0c4d217c54e21",
+   "bytes": 108458
+  },
+  "R4X_MagneticGrapple.fbx": {
+   "sha256": "d6c04d5af75cdf6c91463921b7ae960ecf8713408f8c19560f9cfdd64ec5493e",
+   "bytes": 38492
+  },
+  "R4X_MagneticGrapple.glb": {
+   "sha256": "585084713fbf97ce675d0ef375347ed2c920612a5a371dc90fda0442e948c860",
+   "bytes": 56360
+  },
+  "R4X_MagneticGrapple_LOD1.fbx": {
+   "sha256": "07b4edc1a83fb37d1ab5ae0a062819850ff8462f84a7c904a06c0c1aee8b1c78",
+   "bytes": 30988
+  },
+  "R4X_MagneticGrapple_LOD1.glb": {
+   "sha256": "23123f0cc9c89de00febcfa6e0e13b71c39f4b8a5398f9120649d3d58365628e",
+   "bytes": 43240
+  }
+ },
+ "seconds": 0.6,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

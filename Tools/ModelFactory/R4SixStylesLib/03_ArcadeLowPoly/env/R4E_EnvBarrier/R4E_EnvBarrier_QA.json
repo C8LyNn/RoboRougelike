@@ -1,0 +1,161 @@
+{
+ "id": "R4E_EnvBarrier",
+ "module": "EnvBarrier",
+ "catalog_number": 907,
+ "catalog_group": "E",
+ "wave": 1,
+ "name_pl": "Bariera",
+ "function_pl": "Przeszkoda / bariera betonowa (2 komorki).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4E_EnvBarrier_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 320,
+   "vertices": 168,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4E_EnvBarrier_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 200,
+  "vertices": 108,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 320,
+ "triangles_lod1": 200,
+ "shells": 4,
+ "bounds_m": [
+  [
+   -0.546,
+   -0.2406,
+   0.0
+  ],
+  [
+   0.546,
+   0.2406,
+   0.6
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.55,
+   -0.275,
+   0.0
+  ],
+  [
+   0.55,
+   0.275,
+   0.62
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {},
+ "animation": null,
+ "animation_sweep": {
+  "frames": 0,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_amber",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 320,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 1,
+   "triangles": 320,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 0,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4E_EnvBarrier_34front.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "P7 environment kit piece (experiment): set dressing only, no ports, no mechanics",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4E_EnvBarrier.blend": {
+   "sha256": "5ec540acc8e1ec7d3b013060f7305a3ff06083559556109cbce8ae940951c0aa",
+   "bytes": 97841
+  },
+  "R4E_EnvBarrier.fbx": {
+   "sha256": "55aa023709725280cc4c9aff83929a6fa668c3582e9c090e7921e026e5f6938f",
+   "bytes": 26524
+  },
+  "R4E_EnvBarrier.glb": {
+   "sha256": "73df37ebdfeb7814348a880dbe451aaa648b0a252b870f2aa4ab06a983a7e77a",
+   "bytes": 27400
+  },
+  "R4E_EnvBarrier_LOD1.fbx": {
+   "sha256": "c8c1fb370a633536a6c7d401e288d1ff2eb8eb5b0c120ee21d00aa7d8b5d7da3",
+   "bytes": 22668
+  },
+  "R4E_EnvBarrier_LOD1.glb": {
+   "sha256": "6f3e247c895f2602e106281cec4ce4ae210ca205955fc06f1240b24bf3bb93a7",
+   "bytes": 19300
+  }
+ },
+ "seconds": 1.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

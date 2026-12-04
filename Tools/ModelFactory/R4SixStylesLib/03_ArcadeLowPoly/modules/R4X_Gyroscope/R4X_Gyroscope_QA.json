@@ -1,0 +1,302 @@
+{
+ "id": "R4X_Gyroscope",
+ "module": "Gyroscope",
+ "catalog_number": 12,
+ "catalog_group": "B",
+ "wave": 1,
+ "name_pl": "Zyroskop",
+ "function_pl": "Stabilizuje i prostuje robota.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_Gyroscope_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 276,
+   "vertices": 148,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_Gyroscope_RingOuter",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 112,
+   "vertices": 56,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_Gyroscope_RingInner",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 96,
+   "vertices": 48,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_Gyroscope_Rotor",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 144,
+   "vertices": 76,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_Gyroscope_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 580,
+  "vertices": 304,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 628,
+ "triangles_lod1": 580,
+ "shells": 9,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.213
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "RingOuter": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "amount": 25,
+    "frames": 48
+   }
+  },
+  "RingInner": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 35,
+    "frames": 48
+   }
+  },
+  "Rotor": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "RingOuter",
+   "RingInner",
+   "Rotor"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_cyan",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  0.2,
+  0.8,
+  1.0
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 4,
+   "triangles": 628,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 7,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 4,
+   "triangles": 628,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_cyan",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_Gyroscope_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_Gyroscope.blend": {
+   "sha256": "c2ef1a3a01398d547cf5a25bcef899724344b7b1c22204f6dffce8efde69f9a9",
+   "bytes": 109828
+  },
+  "R4X_Gyroscope.fbx": {
+   "sha256": "ad880030fecf0a92efe79d5b5e2161cb1550a51b8a44c8481a06d334d934dbef",
+   "bytes": 99948
+  },
+  "R4X_Gyroscope.glb": {
+   "sha256": "a81e38f744df223be1cf09a56799c825da3ab0fe776399977d5d1d4d246be398",
+   "bytes": 52404
+  },
+  "R4X_Gyroscope_LOD1.fbx": {
+   "sha256": "212420dcccef2213b5811088025f636c4bb3f5246b7d1e3136f1b17a9792647b",
+   "bytes": 32428
+  },
+  "R4X_Gyroscope_LOD1.glb": {
+   "sha256": "1bc67370b1f4c0879f9908ab55e58d571617c9c0d5d77ca670bdce6bca8e115e",
+   "bytes": 41684
+  }
+ },
+ "seconds": 0.8,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

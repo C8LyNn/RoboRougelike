@@ -1,0 +1,247 @@
+{
+ "id": "R4X_DeployableAmplifier",
+ "module": "DeployableAmplifier",
+ "catalog_number": 43,
+ "catalog_group": "E",
+ "wave": 3,
+ "name_pl": "Rozstawiany wzmacniacz",
+ "function_pl": "Wyrzutnik wzmacniacza stawianego na ziemi (wersja montowana na robocie).",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [
+  {
+   "dir": "down",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "kind": "full",
+   "half": [
+    0.47,
+    0.47
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "mount_proposal": "down",
+ "contact_count": 1,
+ "contact_mask_local_proposal": 8,
+ "port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "lod1_port_contact_test": [
+  {
+   "flush_pct": 100.0,
+   "recessed_pct": 0.0,
+   "protruding": 0,
+   "missing": 0,
+   "dir": "down",
+   "kind": "full",
+   "PASS": true
+  }
+ ],
+ "meshes": [
+  {
+   "object": "R4X_DeployableAmplifier_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 340,
+   "vertices": 178,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4X_DeployableAmplifier_Horn",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 352,
+   "vertices": 180,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4X_DeployableAmplifier_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 548,
+  "vertices": 286,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 692,
+ "triangles_lod1": 548,
+ "shells": 8,
+ "bounds_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.2246
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   -0.26
+  ],
+  [
+   0.26,
+   0.26,
+   0.26
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Horn": {
+   "pivot": [
+    0.0,
+    0.0,
+    -0.02
+   ],
+   "anim": {
+    "type": "swing",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "amount": 10,
+    "frames": 48
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Horn"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [
+  "Deploy_Out"
+ ],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_amber",
+  "S3_metal",
+  "S3_plate",
+  "S3_sec"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.62,
+  0.1
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 692,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 6,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 692,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_amber",
+    "S3_metal",
+    "S3_plate",
+    "S3_sec"
+   ]
+  }
+ },
+ "renders": [
+  "R4X_DeployableAmplifier_34front.jpg"
+ ],
+ "world_object": false,
+ "notes": [
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4X_DeployableAmplifier.blend": {
+   "sha256": "9ddc18d14974a2a341ede6f9c79333f9eb4ea19e295b2ed4f802a3fe40e7b694",
+   "bytes": 110489
+  },
+  "R4X_DeployableAmplifier.fbx": {
+   "sha256": "338d8969cd9fcc6275e4c1d45cc4216e8e96b05c6fb55d492dde1f3c7a620d2f",
+   "bytes": 91644
+  },
+  "R4X_DeployableAmplifier.glb": {
+   "sha256": "6e3cacfd26206352a4307399707ca2874e4d0a5ac77d1fca9ffc385e6d81fe60",
+   "bytes": 51416
+  },
+  "R4X_DeployableAmplifier_LOD1.fbx": {
+   "sha256": "59f09c96e3821cd4dd7df4a2813cb3fb64300620f0251df3c07b388e4440d2fc",
+   "bytes": 34892
+  },
+  "R4X_DeployableAmplifier_LOD1.glb": {
+   "sha256": "aaa2f2c79ae43575089405ac0fd30e9deb7afe5f7bb6d423d592b5364bf9a4f4",
+   "bytes": 38196
+  }
+ },
+ "seconds": 13.3,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,206 @@
+{
+ "id": "R4D_ExplosiveTrap",
+ "module": "ExplosiveTrap",
+ "catalog_number": 101,
+ "catalog_group": "T",
+ "wave": 3,
+ "name_pl": "Pulapka wybuchowa",
+ "function_pl": "Wybucha, gdy wrog wejdzie w zasieg.",
+ "status": "BLENDER_PASS",
+ "failures": [],
+ "unity": "UNITY_NOT_RUN",
+ "windows_player": "WINDOWS_PLAYER_NOT_RUN",
+ "cells": [
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "ports_proposal": [],
+ "mount_proposal": "down",
+ "contact_count": 0,
+ "contact_mask_local_proposal": 0,
+ "port_contact_test": [],
+ "lod1_port_contact_test": [],
+ "meshes": [
+  {
+   "object": "R4D_ExplosiveTrap_Body",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 816,
+   "vertices": 434,
+   "uv": true,
+   "ok": true
+  },
+  {
+   "object": "R4D_ExplosiveTrap_Lamp",
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "zero_area_faces": 0,
+   "inconsistent_normals": 0,
+   "triangles": 36,
+   "vertices": 20,
+   "uv": true,
+   "ok": true
+  }
+ ],
+ "mesh_lod1": {
+  "object": "R4D_ExplosiveTrap_LOD1",
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "inconsistent_normals": 0,
+  "triangles": 852,
+  "vertices": 454,
+  "uv": true,
+  "ok": true
+ },
+ "triangles": 852,
+ "triangles_lod1": 852,
+ "shells": 15,
+ "bounds_m": [
+  [
+   -0.246,
+   -0.2163,
+   0.0
+  ],
+  [
+   0.246,
+   0.2163,
+   0.16
+  ]
+ ],
+ "envelope_m": [
+  [
+   -0.26,
+   -0.26,
+   0.0
+  ],
+  [
+   0.26,
+   0.26,
+   0.3
+  ]
+ ],
+ "inside_envelope": true,
+ "movable_nodes": {
+  "Lamp": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "anim": {
+    "type": "slide",
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "amount": 0.015,
+    "frames": 24
+   }
+  }
+ },
+ "animation": {
+  "clip": "Active",
+  "fps": 24,
+  "frames": [
+   1,
+   49
+  ],
+  "loop": true,
+  "nodes": [
+   "Lamp"
+  ],
+  "glb_mode": "SCENE"
+ },
+ "animation_sweep": {
+  "frames": 25,
+  "max_outside_mm": 0.0
+ },
+ "function_empties": [],
+ "materials": [
+  "S3_base",
+  "S3_dark",
+  "S3_glow_red",
+  "S3_metal",
+  "S3_plate"
+ ],
+ "glow_rgb": [
+  1.0,
+  0.18,
+  0.12
+ ],
+ "reimport": {
+  ".fbx": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 852,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 3,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_plate"
+   ]
+  },
+  ".glb": {
+   "PASS": true,
+   "body_bounds_dev_mm": 0.0,
+   "meshes": 2,
+   "triangles": 852,
+   "world_scale_dev": 0.0,
+   "empties_missing": [],
+   "actions": 1,
+   "materials": [
+    "S3_base",
+    "S3_dark",
+    "S3_glow_red",
+    "S3_metal",
+    "S3_plate"
+   ]
+  }
+ },
+ "renders": [
+  "R4D_ExplosiveTrap_34front.jpg",
+  "R4D_ExplosiveTrap_34rear.jpg"
+ ],
+ "world_object": true,
+ "notes": [
+  "world object deployed by R4X_ExplosiveTrapDeployer; origin on the ground, footprint inside one 0.55 m cell",
+  "S7 03 Arcade Low-Poly - recipe of R4ModulesSleek1x1/modules.py (unchanged) built with the style kit s7mkit"
+ ],
+ "files": {
+  "R4D_ExplosiveTrap.blend": {
+   "sha256": "553acaa7b0ee45177340503dc4e5798c8dd442be03a6f55d96923b140be5312b",
+   "bytes": 107178
+  },
+  "R4D_ExplosiveTrap.fbx": {
+   "sha256": "e38ef0a34ebc88441b2426038dcb3b0722e472ed0cb5f670b6a56704b11560c7",
+   "bytes": 66652
+  },
+  "R4D_ExplosiveTrap.glb": {
+   "sha256": "213d453ee7d3c79b0dae7c5afc4c681d70028ba56d80ac30668f42bf54b65e5f",
+   "bytes": 59488
+  },
+  "R4D_ExplosiveTrap_LOD1.fbx": {
+   "sha256": "8c4e79e64893a5df178a765722bd2437cb4cf4ba9e65e7c5e21337c4cead70a5",
+   "bytes": 38540
+  },
+  "R4D_ExplosiveTrap_LOD1.glb": {
+   "sha256": "b34d337a31e4817a642f5a395bddcfc2b2a2668b85addf76c157743ebfcd175c",
+   "bytes": 57232
+  }
+ },
+ "seconds": 0.7,
+ "blender": "5.3.0",
+ "post_export_note": "after the Blender step: local absolute paths removed from FBX texture references (same-length byte substitution) and from JPG metadata; the hashes describe the delivered files"
+}

@@ -1,0 +1,114 @@
+{
+ "R4C_ROD_SHORT": [
+  "BLENDER_PASS",
+  [],
+  1518
+ ],
+ "R4C_ROD_STANDARD": [
+  "BLENDER_PASS",
+  [],
+  1926
+ ],
+ "R4C_ROD_LONG": [
+  "BLENDER_PASS",
+  [],
+  2682
+ ],
+ "R4C_ROD_ARC_SHORT": [
+  "BLENDER_PASS",
+  [],
+  1860
+ ],
+ "R4C_ROD_ARC_LONG": [
+  "BLENDER_PASS",
+  [],
+  2380
+ ],
+ "R4C_ROD_DIAG_2D_SHORT": [
+  "BLENDER_PASS",
+  [],
+  2576
+ ],
+ "R4C_ROD_DIAG_2D_LONG": [
+  "BLENDER_PASS",
+  [],
+  3088
+ ],
+ "R4C_ROD_DIAG_3D": [
+  "BLENDER_PASS",
+  [],
+  4108
+ ],
+ "R4C_ROD_CROSS": [
+  "BLENDER_PASS",
+  [],
+  6624
+ ],
+ "R4C_ROD_PLUS": [
+  "BLENDER_PASS",
+  [],
+  3980
+ ],
+ "R4C_ROD_FRAME": [
+  "BLENDER_PASS",
+  [],
+  7072
+ ],
+ "R4C_ROD_T": [
+  "BLENDER_PASS",
+  [],
+  3856
+ ],
+ "R4C_STRUT_SHORT": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  3564
+ ],
+ "R4C_STRUT_STANDARD": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  4550
+ ],
+ "R4C_STRUT_LONG": [
+  "BLENDER_PASS",
+  [],
+  6126
+ ],
+ "R4C_STRUT_ARC": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  5580
+ ],
+ "R4C_STRUT_DIAG_2D": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  5118
+ ],
+ "R4C_STRUT_DIAG_3D": [
+  "BLENDER_PASS",
+  [],
+  5116
+ ],
+ "R4C_STRUT_CROSS": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  10446
+ ],
+ "R4C_STRUT_RAMP": [
+  "HOLD",
+  [
+   "topology"
+  ],
+  8842
+ ]
+}
